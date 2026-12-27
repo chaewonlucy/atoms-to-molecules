@@ -5,17 +5,19 @@ import { go } from '../lib/route'
 import { useStore } from '../lib/store'
 import { B, DeepSwitch, Fact, Formula, Icon, KnowButton, Page, Roman, Speak, T, useLabel } from '../components/ui'
 import { SecretParts, WordParts } from '../components/Reading'
+import { AtomFacts, AtomShells } from '../components/Atom'
 
 const SIZES = [44, 58, 74, 92]
 // Lanthanides and actinides sit in two rows of their own under the table.
 const place = (e: Element) =>
   e.category === 'lanthanide' ? { row: 9, col: e.n - 57 + 3 } : e.category === 'actinide' ? { row: 10, col: e.n - 89 + 3 } : { row: e.period, col: e.group! }
 
-export function ElementTabs({ here }: { here: 'table' | 'cards' }) {
+export function ElementTabs({ here }: { here: 'table' | 'cards' | 'atoms' }) {
   return (
-    <div className="flex gap-2">
+    <div className="flex flex-wrap gap-2">
       <a href="#/elements" className="btn" aria-current={here === 'table' ? 'page' : undefined}><T k="table.title" /></a>
       <a href="#/cards" className="btn" aria-current={here === 'cards' ? 'page' : undefined}><T k="table.cards" /></a>
+      <a href="#/atoms" className="btn" aria-current={here === 'atoms' ? 'page' : undefined}><T k="atom.tab" /></a>
     </div>
   )
 }
@@ -173,7 +175,7 @@ function GroupPanel({ g }: { g: ElementGroup }) {
         </div>
       </section>
       <DeepSwitch />
-      {deep && <Points items={g.deep} />}
+      {deep && <><Points items={g.deep} /><a href="#/atoms" className="btn justify-self-start"><T k="atom.open" /></a></>}
       <section>
         <h3 className="text-xl"><T k="grp.members" /></h3>
         <div className="mt-2 flex flex-wrap gap-2">{g.members.map((e) => <a key={e.n} href={`#/elements/${e.n}`} className="btn"><b>{e.symbol}</b><B v={e.name} /></a>)}</div>
@@ -202,11 +204,14 @@ function ElementPanel({ e }: { e: Element }) {
       <dl className="grid grid-cols-2 gap-3">
         <Fact k="el.number">{e.n}</Fact>
         <Fact k="el.category"><a href={`#/elements/group/${e.category}`} className="row inline-flex min-h-11 items-center gap-1 text-navy underline"><T k={`cat.${e.category}`} /><Icon name="next" size={18} /></a>{e.predicted && <span className="mt-1 block text-sm font-normal text-soft"><T k="table.predicted" /></span>}</Fact>
-        <Fact k="el.protons">{e.n}</Fact>
-        <Fact k="el.electrons">{e.n}</Fact>
         <Fact k="el.period">{e.period}</Fact>
         <Fact k="el.group">{e.group ?? <T k="el.noGroup" />}</Fact>
       </dl>
+      <section>
+        <h3 className="text-xl"><T k="atom.panel" /></h3>
+        <div className="mt-2 grid items-center gap-4 sm:grid-cols-2"><AtomShells e={e} /><AtomFacts e={e} /></div>
+        <a href="#/atoms" className="btn mt-3"><T k="atom.open" /></a>
+      </section>
       <dl><Fact k="el.flame"><Flame id={e.flame} /></Fact></dl>
       <section>
         <h3 className="text-xl"><T k={e.n >= 99 ? 'el.about' : 'el.uses'} /></h3>
