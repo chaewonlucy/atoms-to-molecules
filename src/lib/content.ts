@@ -4,6 +4,7 @@ import moleculeData from '../data/molecules.json'
 import koreanData from '../data/korean.json'
 import geometryData from '../data/geometry.json'
 import hanjaData from '../data/hanja.json'
+import groupData from '../data/groups.json'
 import enUi from '../locales/en/ui.json'
 import koUi from '../locales/ko/ui.json'
 import enElements from '../locales/en/elements.json'
@@ -16,6 +17,8 @@ import enGeometry from '../locales/en/geometry.json'
 import koGeometry from '../locales/ko/geometry.json'
 import enHanja from '../locales/en/hanja.json'
 import koHanja from '../locales/ko/hanja.json'
+import enGroups from '../locales/en/groups.json'
+import koGroups from '../locales/ko/groups.json'
 import { fill } from './josa'
 
 export interface Bi { en: string; ko: string }
@@ -50,6 +53,21 @@ export const elements: Element[] = elementData.map((e) => {
 })
 export const elementByNumber = new Map(elements.map((e) => [e.n, e]))
 export const elementBySymbol = new Map(elements.map((e) => [e.symbol, e]))
+
+interface GroupText { place: string; state: string; summary: string; traits: string[]; watch: string[]; deep: string[]; name: string; parts: string[]; familiar?: string }
+/** What the elements of one category have in common. */
+export const elementGroups = new Map(groupData.map((g) => {
+  const e = (enGroups as Record<string, GroupText>)[g.id], k = (koGroups as Record<string, GroupText>)[g.id]
+  const one = (f: 'place' | 'state' | 'summary' | 'name'): Bi => ({ en: e[f], ko: k[f] })
+  return [g.id as Category, {
+    id: g.id as Category, showFlames: g.showFlames, oldKo: g.oldKo, members: elements.filter((x) => x.category === g.id),
+    place: one('place'), state: one('state'), summary: one('summary'), name: one('name'),
+    traits: pairs(e.traits, k.traits), watch: pairs(e.watch, k.watch), deep: pairs(e.deep, k.deep),
+    parts: g.parts.map((p, i) => ({ ...p, meaning: { en: e.parts[i], ko: k.parts[i] } })),
+    familiar: g.familiar && e.familiar && k.familiar ? { ...g.familiar, meaning: { en: e.familiar, ko: k.familiar } } : null,
+  }]
+}))
+export type ElementGroup = NonNullable<ReturnType<typeof elementGroups.get>>
 
 export type Polarity = 'polar' | 'non' | 'near'
 export interface Molecule {

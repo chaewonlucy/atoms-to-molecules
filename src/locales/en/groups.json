@@ -1,0 +1,252 @@
+{
+ "alkali": {
+  "place": "Column 1, below hydrogen",
+  "state": "Solid",
+  "summary": "Soft, shiny metals that react very easily with other things.",
+  "traits": [
+   "They are soft for metals. You could cut most of them with a knife.",
+   "They react strongly with water. This makes hydrogen gas and an alkaline solution, and it can start a fire. Only trained people should do it.",
+   "They react with air too, so they are never found as pure metal in nature. Labs often store them in oil."
+  ],
+  "watch": [
+   "Hydrogen is also in column 1, but it is a nonmetal.",
+   "Francium is radioactive and extremely rare, so scientists know much less about it."
+  ],
+  "deep": [
+   "Each atom has 1 valence electron. It loses that electron easily and becomes a 1+ ion, such as Na⁺.",
+   "Going down the column, the outer electron is farther from the nucleus and easier to lose. So the metals generally become more reactive."
+  ],
+  "name": "\"Alkali\" comes from an Arabic word for the ashes of plants. People long ago got alkaline substances from those ashes. Korean borrowed the sound of the word and added its own word for metal.",
+  "parts": [
+   "alkali",
+   "metal"
+  ],
+  "familiar": "precious metal, such as gold or silver"
+ },
+ "alkaline": {
+  "place": "Column 2",
+  "state": "Solid",
+  "summary": "Shiny, silvery metals that react easily, but less than alkali metals do.",
+  "traits": [
+   "They are shiny and silvery white when their surface is clean.",
+   "Calcium, strontium and barium react with cold water. They react less strongly than the alkali metals next to them.",
+   "In nature they are always joined with other elements. For example, calcium is in bones, shells and limestone."
+  ],
+  "watch": [
+   "Beryllium does not react with water the way the others do, and magnesium reacts very slowly with cold water.",
+   "Radium is radioactive."
+  ],
+  "deep": [
+   "Each atom has 2 valence electrons. It usually loses both and becomes a 2+ ion, such as Mg²⁺ or Ca²⁺.",
+   "Going down the column, the outer electrons are easier to lose, so the metals generally become more reactive."
+  ],
+  "name": "Long ago, chemists used the word \"earth\" for substances that did not dissolve in water and could stand strong heat. The oxides of these metals were called alkaline earths. The middle syllable of the Korean name also means earth.",
+  "parts": [
+   "alkali",
+   "soil, earth",
+   "metal"
+  ],
+  "familiar": "Saturday. Its first syllable is the same earth"
+ },
+ "transition": {
+  "place": "Columns 3 to 12, in the middle",
+  "state": "Solid, except liquid mercury",
+  "summary": "The big block of metals in the middle. Many are strong and useful, like iron and copper.",
+  "traits": [
+   "Most are hard and strong, and melt only at high temperatures.",
+   "They carry heat and electricity well. Copper is used in electric wires.",
+   "Many of them make colorful compounds.",
+   "Some help a reaction go faster without being used up. A helper like this is called a catalyst."
+  ],
+  "watch": [
+   "Mercury is a liquid at room temperature.",
+   "Some books do not count zinc, cadmium and mercury as transition metals.",
+   "Elements 104 to 112 are made in labs. Only tiny amounts have been made, so much about them is unknown."
+  ],
+  "deep": [
+   "Going across the block, electrons are being added to d orbitals.",
+   "Many can form more than one ion, such as Fe²⁺ and Fe³⁺."
+  ],
+  "name": "\"Transition\" means moving from one thing to another. These metals are the bridge between the left side and the right side of the table. The Korean name says the same thing.",
+  "parts": [
+   "turn, roll",
+   "move, shift",
+   "metal"
+  ],
+  "familiar": "moving from one place to another"
+ },
+ "otherMetal": {
+  "place": "Columns 13 to 16",
+  "state": "Solid",
+  "summary": "Metals to the right of the transition metals. Many are softer and easier to melt.",
+  "traits": [
+   "Many are softer than transition metals.",
+   "They usually melt at lower temperatures. Gallium can melt in the warmth of your hand.",
+   "They are often mixed with other metals. Tin and copper together make bronze."
+  ],
+  "watch": [
+   "This is a group for leftovers, so its members are less alike. Books use different names and different lists for it.",
+   "Lead and thallium are poisonous. Polonium is radioactive.",
+   "Elements 113 to 116 are made in labs, and only a few atoms at a time. Scientists are still finding out what they are like."
+  ],
+  "deep": [
+   "Their outer electrons are in s and p orbitals.",
+   "Some can form two kinds of ions, such as Sn²⁺ and Sn⁴⁺.",
+   "Many English books call them post-transition metals."
+  ],
+  "name": "The first part of the Korean name means \"the others\". It is a word you often see at the end of a list, like \"other\" in English.",
+  "parts": [
+   "that, it",
+   "other",
+   "metal"
+  ],
+  "familiar": "another person, someone else"
+ },
+ "metalloid": {
+  "place": "A stair-step line in columns 13 to 16",
+  "state": "Solid",
+  "summary": "Elements in between metals and nonmetals. They are a little like both.",
+  "traits": [
+   "Many shine like a metal but break easily like a nonmetal.",
+   "They usually carry electricity better than nonmetals but not as well as metals.",
+   "Silicon and germanium are semiconductors. People can control how electricity flows in them, so they are used in computer chips."
+  ],
+  "watch": [
+   "Scientists do not all agree on which elements belong here. This app lists six.",
+   "Arsenic is poisonous."
+  ],
+  "deep": [
+   "When they bond, they often share electrons instead of forming simple ions.",
+   "Adding a tiny amount of another element changes how well a semiconductor carries electricity. This is called doping."
+  ],
+  "name": "The ending \"-oid\" means \"like\", so a metalloid is \"like a metal\". The first syllable of the Korean name means almost, or next in rank.",
+  "parts": [
+   "almost, next to",
+   "metal"
+  ],
+  "familiar": "semifinal, the match just before the final"
+ },
+ "nonmetal": {
+  "place": "Upper right, plus hydrogen at the upper left",
+  "state": "Gas or solid",
+  "summary": "Elements that are not metals. Most of your body is made of them.",
+  "traits": [
+   "Most do not carry heat or electricity well.",
+   "The solid ones do not bend like metal. They break or crumble.",
+   "At room temperature, hydrogen, nitrogen and oxygen are gases. Carbon, phosphorus, sulfur and selenium are solids.",
+   "Oxygen, carbon, hydrogen and nitrogen make up most of your body."
+  ],
+  "watch": [
+   "Carbon in the form of graphite does carry electricity.",
+   "Halogens and noble gases are nonmetals too. This app shows them as their own groups."
+  ],
+  "deep": [
+   "They tend to gain electrons, as in O²⁻, or share electrons with other nonmetals. Sharing makes molecules such as H₂O.",
+   "They usually have higher electronegativity than metals."
+  ],
+  "name": "Both names say what these elements are not. \"Non-\" means not, and so does the first syllable of the Korean name.",
+  "parts": [
+   "not",
+   "metal"
+  ],
+  "familiar": "emergency exit, for times that are not ordinary"
+ },
+ "halogen": {
+  "place": "Column 17",
+  "state": "Gas, liquid or solid",
+  "summary": "Very reactive nonmetals that join with metals to make salts.",
+  "traits": [
+   "They react with metals to make salts. Sodium and chlorine make table salt.",
+   "Two atoms of the same kind join to make a molecule, such as F₂ or Cl₂.",
+   "At room temperature, fluorine and chlorine are gases, bromine is a liquid and iodine is a solid.",
+   "The pure elements are harmful to people. In small, controlled amounts, chlorine can kill germs in water."
+  ],
+  "watch": [
+   "Astatine is radioactive and extremely rare.",
+   "Only a few atoms of tennessine have been made. Scientists do not yet know if it acts like the others."
+  ],
+  "deep": [
+   "Each atom has 7 valence electrons. It gains 1 more and becomes a 1− ion, such as Cl⁻.",
+   "Going down the column, they become less reactive. This is the opposite of the alkali metals."
+  ],
+  "name": "\"Halogen\" was made from Greek words and means \"salt maker\". Korean borrowed the sound, so this name has no Hanja.",
+  "parts": []
+ },
+ "noble": {
+  "place": "Column 18, the last column",
+  "state": "Gas",
+  "summary": "Gases that almost never react with anything.",
+  "traits": [
+   "They have no color and no smell.",
+   "They rarely join with other atoms, so each atom usually stays alone.",
+   "They glow when electricity passes through them in a tube. That is how neon signs work."
+  ],
+  "watch": [
+   "Xenon and krypton can form compounds in special conditions.",
+   "Radon is radioactive.",
+   "Only a few atoms of oganesson have been made. Scientists think it may not be a gas."
+  ],
+  "deep": [
+   "The outer shell is full: 2 electrons for helium and 8 for the others. That is why they hardly react.",
+   "Going down the column, the boiling point goes up."
+  ],
+  "name": "In English they are \"noble\" because they hardly ever mix with others. The Korean name simply says \"not active gas\".",
+  "parts": [
+   "not",
+   "activity",
+   "air",
+   "body, form"
+  ],
+  "familiar": "activity, being active"
+ },
+ "lanthanide": {
+  "place": "The first row under the table, 57 to 71",
+  "state": "Solid",
+  "summary": "Silvery metals that are so alike that they are hard to separate.",
+  "traits": [
+   "They are fairly soft, silvery metals.",
+   "Many lose their shine in air. Europium, lanthanum and cerium change quickly.",
+   "They act so much alike that separating them is difficult.",
+   "Some are used in strong magnets, lasers and colored lights."
+  ],
+  "watch": [
+   "Promethium is radioactive, and almost none is found in nature.",
+   "They are also called rare earth elements, but most of them are not very rare."
+  ],
+  "deep": [
+   "Going across the row, electrons are mostly being added to 4f orbitals.",
+   "Most form 3+ ions. Some can also form others, such as Ce⁴⁺ or Eu²⁺."
+  ],
+  "name": "The row is named after its first element, lanthanum. The last syllable of the Korean name means family, so it is \"the lanthanum family\".",
+  "parts": [
+   "lanthanum",
+   "family, group"
+  ],
+  "familiar": "family"
+ },
+ "actinide": {
+  "place": "The second row under the table, 89 to 103",
+  "state": "Solid",
+  "summary": "Metals that are all radioactive. Most were first made by scientists.",
+  "traits": [
+   "All of them are radioactive. Their atoms change into other atoms and give off radiation.",
+   "Only thorium and uranium are found in nature in large amounts. Most of the others are made by people.",
+   "The ones we can see are silvery metals that lose their shine in air.",
+   "Uranium is used as fuel in nuclear power plants."
+  ],
+  "watch": [
+   "Not all of them change at the same speed. Thorium and uranium change so slowly that they are still here from when Earth formed.",
+   "The last few have been made only in tiny amounts, so nobody has seen a piece of them."
+  ],
+  "deep": [
+   "Going across the row, electrons are mostly being added to 5f orbitals.",
+   "The early ones can form several kinds of ions. Uranium can be 3+ to 6+ in compounds. Most of the later ones prefer 3+."
+  ],
+  "name": "The row is named after its first element, actinium. The last syllable of the Korean name means family, so it is \"the actinium family\".",
+  "parts": [
+   "actinium",
+   "family, group"
+  ],
+  "familiar": "family"
+ }
+}

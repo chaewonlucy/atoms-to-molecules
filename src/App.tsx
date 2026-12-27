@@ -32,7 +32,7 @@ function Screen({ route }: { route: string[] }) {
   const [a, b, c] = route
   switch (a) {
     case undefined: return <Home />
-    case 'elements': return <Elements open={b ? Number(b) : null} />
+    case 'elements': return <Elements open={b && b !== 'group' ? Number(b) : null} group={b === 'group' ? c : undefined} />
     case 'cards': return <Cards key={b} trickyFirst={b === 'tricky'} />
     case 'molecules': return b ? <MoleculeDetail key={b} id={b} /> : <MoleculeList />
     case 'korean': return b === 'roots' && c ? <RootDetail key={c} char={c} /> : <Korean tab={b} focus={c} />

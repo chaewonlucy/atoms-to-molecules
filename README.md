@@ -35,6 +35,7 @@ GitHub 없이 하려면 이 폴더에서 `npx vercel`을 실행하고 안내를 
 |---|---|
 | 버튼, 안내 문구 | `src/locales/en/ui.json`, `src/locales/ko/ui.json` |
 | 원소 이름과 쓰임 | `src/locales/*/elements.json` |
+| 원소 종류별 공통 특징 | `src/locales/*/groups.json`, 이름의 한자는 `src/data/groups.json` |
 | 불꽃색, 분류 같은 사실 | `src/data/elements.json` |
 | 분자 이름과 설명 | `src/locales/*/molecules.json` |
 | 안전 표시, 분자식 | `src/data/molecules.json` |

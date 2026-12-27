@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState } from 'react'
-import { CATEGORIES, elementByNumber, elements, moleculesWith, secretFor, t, type Category, type Element, type UiKey } from '../lib/content'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { CATEGORIES, elementByNumber, elementGroups, elements, moleculesWith, secretFor, t, type Bi, type Category, type Element, type ElementGroup, type UiKey } from '../lib/content'
 import { CATEGORY_STYLE, FLAME_COLOR } from '../lib/colors'
 import { go } from '../lib/route'
 import { useStore } from '../lib/store'
 import { B, DeepSwitch, Fact, Formula, Icon, KnowButton, Page, Roman, Speak, T, useLabel } from '../components/ui'
-import { SecretParts } from '../components/Reading'
+import { SecretParts, WordParts } from '../components/Reading'
 
 const SIZES = [44, 58, 74, 92]
 // Lanthanides and actinides sit in two rows of their own under the table.
@@ -20,9 +20,13 @@ export function ElementTabs({ here }: { here: 'table' | 'cards' }) {
   )
 }
 
-export default function Elements({ open }: { open: number | null }) {
+export default function Elements({ open, group }: { open: number | null; group?: string }) {
   const lang = useStore((s) => s.lang)
   const [cat, setCat] = useState<Category | null>(null)
+  const openGroup = elementGroups.get(group as Category)
+  // The table keeps showing the group whose page was opened last.
+  if (openGroup && cat !== openGroup.id) setCat(openGroup.id)
+  const chosen = cat && elementGroups.get(cat)
   const [zoom, setZoom] = useState(() => (window.innerWidth >= 1150 ? 1 : window.innerWidth >= 700 ? 1 : 0))
   const label = useLabel()
   const size = SIZES[zoom]
@@ -46,6 +50,7 @@ export default function Elements({ open }: { open: number | null }) {
             )
           })}
         </div>
+        <div aria-live="polite">{chosen && <GroupIntro g={chosen} />}</div>
       </section>
       <div className="flex items-center gap-2" role="group" aria-label={label(t('table.zoomLabel'))}>
         <button type="button" className="btn" disabled={zoom === 0} onClick={() => setZoom(zoom - 1)}><Icon name="minus" /><T k="table.zoomOut" /></button>
@@ -74,6 +79,7 @@ export default function Elements({ open }: { open: number | null }) {
         </div>
       </div>
       {open !== null && elementByNumber.has(open) && <ElementPanel e={elementByNumber.get(open)!} />}
+      {openGroup && <GroupPanel g={openGroup} />}
     </Page>
   )
 }
@@ -85,70 +91,147 @@ const Config = ({ text }: { text: string }) => (
   })}</span>
 )
 
-function ElementPanel({ e }: { e: Element }) {
+/** Full-screen on phones, a window on larger screens. Prev and next stay inside the panel. */
+function Panel({ id, label, close, prev, next, children }: { id: string | number; label: string; close: string; prev: string | null; next: string | null; children: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null)
+  useEffect(() => { const d = ref.current!; if (!d.open) d.showModal(); return () => d.close() }, [])
+  useEffect(() => { ref.current!.querySelector('[data-scroll]')!.scrollTop = 0 }, [id])
+  return (
+    <dialog ref={ref} onCancel={(ev) => { ev.preventDefault(); go(close) }} onClick={(ev) => { if (ev.target === ref.current) go(close) }} aria-label={label}
+      className="m-auto h-dvh max-h-none w-full max-w-none overflow-hidden bg-white p-0 text-ink backdrop:bg-ink/60 sm:h-[min(92dvh,56rem)] sm:max-w-2xl sm:rounded-[1.75rem]">
+      <div className="flex h-full flex-col">
+        <div className="flex items-center gap-2 border-b-[1.5px] border-line p-3">
+          <button type="button" className="btn !px-3" disabled={!prev} onClick={() => prev && go(prev)}><Icon name="back" /><T k="common.prev" /></button>
+          <button type="button" className="btn !px-3" disabled={!next} onClick={() => next && go(next)}><T k="common.next" /><Icon name="next" /></button>
+          <button type="button" className="btn ml-auto !px-3" onClick={() => go(close)}><Icon name="close" /><T k="common.close" /></button>
+        </div>
+        <div data-scroll className="grid flex-1 content-start gap-5 overflow-y-auto p-5">{children}</div>
+      </div>
+    </dialog>
+  )
+}
+
+/** Shown above the table while one group is chosen. */
+function GroupIntro({ g }: { g: ElementGroup }) {
+  const s = CATEGORY_STYLE[g.id]
+  return (
+    <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-2xl border-2 p-4" style={{ background: s.bg, borderColor: s.edge }}>
+      <div className="min-w-0 flex-1 basis-64">
+        <h3 className="text-xl"><T k={`cat.${g.id}`} /></h3>
+        <p className="mt-1 text-lg"><B v={g.summary} /></p>
+      </div>
+      <a href={`#/elements/group/${g.id}`} className="btn btn-main"><T k="grp.see" /><Icon name="next" /></a>
+    </div>
+  )
+}
+
+const Points = ({ items }: { items: Bi[] }) => (
+  <ul className="mt-2 grid gap-2">{items.map((v) => <li key={v.en} className="rounded-2xl border-[1.5px] border-line px-4 py-3 text-lg"><B v={v} /></li>)}</ul>
+)
+
+function GroupPanel({ g }: { g: ElementGroup }) {
+  const deep = useStore((s) => s.deep)
+  const label = useLabel()
+  const s = CATEGORY_STYLE[g.id], name = t(`cat.${g.id}`), at = CATEGORIES.indexOf(g.id)
+  const to = (c: Category | undefined) => (c ? `/elements/group/${c}` : null)
+  const flames = g.showFlames ? g.members.filter((e) => e.flame) : []
+  return (
+    <Panel id={g.id} label={label(name)} close="/elements" prev={to(CATEGORIES[at - 1])} next={to(CATEGORIES[at + 1])}>
+      <div className="flex flex-wrap items-center gap-4 rounded-3xl border-2 p-4" style={{ background: s.bg, borderColor: s.edge }}>
+        <div className="min-w-0 flex-1 basis-48"><h2 className="text-3xl"><B v={name} /></h2><Roman ko={name.ko} /></div>
+        <Speak ko={name.ko} pair />
+        <p className="w-full text-xl font-bold"><B v={g.summary} /></p>
+      </div>
+      <section><h3 className="text-xl"><T k="grp.traits" /></h3><Points items={g.traits} /></section>
+      <section><h3 className="text-xl"><T k="grp.watch" /></h3><Points items={g.watch} /></section>
+      <dl className="grid grid-cols-2 gap-3">
+        <Fact k="grp.count"><T k="grp.countN" vars={{ n: g.members.length }} /></Fact>
+        <Fact k="grp.state"><B v={g.state} /></Fact>
+        <div className="col-span-2"><Fact k="grp.place"><B v={g.place} /></Fact></div>
+      </dl>
+      {flames.length > 0 && (
+        <section>
+          <h3 className="text-xl"><T k="grp.flames" /></h3>
+          <dl className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {flames.map((e) => <div key={e.n} className="rounded-2xl bg-page px-4 py-3"><dt className="font-bold"><B v={e.name} /></dt><dd className="mt-1"><Flame id={e.flame} /></dd></div>)}
+          </dl>
+        </section>
+      )}
+      <section>
+        <h3 className="text-xl"><T k="grp.name" /></h3>
+        <div className="mt-2 grid gap-3">
+          {g.parts.length > 0 && <WordParts parts={g.parts.map((p) => ({ ko: p.ko, hanja: p.hanja, en: p.meaning.en }))} />}
+          <p className="text-lg"><B v={g.name} /></p>
+          {g.familiar && (
+            <div className="rounded-2xl bg-page px-4 py-3">
+              <p className="text-sm text-soft"><T k="grp.familiar" /></p>
+              <p className="mt-1 text-lg"><b lang="ko">{g.familiar.ko}</b> <span lang="zh-Hant" className="text-soft">{g.familiar.hanja}</span></p>
+              <p><B v={g.familiar.meaning} /></p>
+            </div>
+          )}
+          {g.oldKo && <div className="rounded-2xl bg-page px-4 py-3"><p className="text-sm text-soft"><T k="grp.old" /></p><p lang="ko" className="mt-1 text-lg font-bold">{g.oldKo}</p></div>}
+        </div>
+      </section>
+      <DeepSwitch />
+      {deep && <Points items={g.deep} />}
+      <section>
+        <h3 className="text-xl"><T k="grp.members" /></h3>
+        <div className="mt-2 flex flex-wrap gap-2">{g.members.map((e) => <a key={e.n} href={`#/elements/${e.n}`} className="btn"><b>{e.symbol}</b><B v={e.name} /></a>)}</div>
+      </section>
+    </Panel>
+  )
+}
+
+function ElementPanel({ e }: { e: Element }) {
   const deep = useStore((s) => s.deep)
   const label = useLabel()
   const s = CATEGORY_STYLE[e.category]
   const mols = moleculesWith(e.symbol)
   const secret = secretFor(e.name.ko)
-  useEffect(() => { const d = ref.current!; if (!d.open) d.showModal(); return () => d.close() }, [])
-  useEffect(() => { ref.current!.querySelector('[data-scroll]')!.scrollTop = 0 }, [e.n])
-  const close = () => go('/elements')
   return (
-    <dialog ref={ref} onCancel={(ev) => { ev.preventDefault(); close() }} onClick={(ev) => { if (ev.target === ref.current) close() }} aria-label={label(e.name)}
-      className="m-auto h-dvh max-h-none w-full max-w-none overflow-hidden bg-white p-0 text-ink backdrop:bg-ink/60 sm:h-[min(92dvh,56rem)] sm:max-w-2xl sm:rounded-[1.75rem]">
-      <div className="flex h-full flex-col">
-        <div className="flex items-center gap-2 border-b-[1.5px] border-line p-3">
-          <button type="button" className="btn !px-3" disabled={e.n === 1} onClick={() => go(`/elements/${e.n - 1}`)}><Icon name="back" /><T k="common.prev" /></button>
-          <button type="button" className="btn !px-3" disabled={e.n === 118} onClick={() => go(`/elements/${e.n + 1}`)}><T k="common.next" /><Icon name="next" /></button>
-          <button type="button" className="btn ml-auto !px-3" onClick={close}><Icon name="close" /><T k="common.close" /></button>
+    <Panel id={e.n} label={label(e.name)} close="/elements" prev={e.n > 1 ? `/elements/${e.n - 1}` : null} next={e.n < 118 ? `/elements/${e.n + 1}` : null}>
+      <div className="flex flex-wrap items-center gap-4">
+        <div className="relative grid h-28 w-28 shrink-0 place-items-center rounded-3xl border-2 text-5xl font-extrabold" style={{ background: s.bg, borderColor: s.edge }}>
+          <span className="absolute left-3 top-1.5 text-base">{e.n}</span>{e.symbol}
         </div>
-        <div data-scroll className="grid flex-1 content-start gap-5 overflow-y-auto p-5">
-          <div className="flex flex-wrap items-center gap-4">
-            <div className="relative grid h-28 w-28 shrink-0 place-items-center rounded-3xl border-2 text-5xl font-extrabold" style={{ background: s.bg, borderColor: s.edge }}>
-              <span className="absolute left-3 top-1.5 text-base">{e.n}</span>{e.symbol}
-            </div>
-            <div className="min-w-0 flex-1 basis-48">
-              <h2 className="text-3xl"><B v={e.full} /></h2><Roman ko={e.name.ko} />
-            </div>
-            <Speak ko={e.name.ko} pair />
-          </div>
-          <dl className="grid grid-cols-2 gap-3">
-            <Fact k="el.number">{e.n}</Fact>
-            <Fact k="el.category"><T k={`cat.${e.category}`} />{e.predicted && <span className="mt-1 block text-sm font-normal text-soft"><T k="table.predicted" /></span>}</Fact>
-            <Fact k="el.protons">{e.n}</Fact>
-            <Fact k="el.electrons">{e.n}</Fact>
-            <Fact k="el.period">{e.period}</Fact>
-            <Fact k="el.group">{e.group ?? <T k="el.noGroup" />}</Fact>
-          </dl>
-          <dl><Fact k="el.flame"><Flame id={e.flame} /></Fact></dl>
-          <section>
-            <h3 className="text-xl"><T k={e.n >= 99 ? 'el.about' : 'el.uses'} /></h3>
-            <ul className="mt-2 grid gap-2">{e.uses.map((u) => <li key={u.en} className="rounded-2xl border-[1.5px] border-line px-4 py-3 text-lg"><B v={u} /></li>)}</ul>
-          </section>
-          <section>
-            <h3 className="text-xl"><T k="el.molecules" /></h3>
-            {mols.length ? (
-              <div className="mt-2 flex flex-wrap gap-2">{mols.map((m) => <a key={m.id} href={`#/molecules/${m.id}`} className="btn"><B v={m.name} /><Formula f={m.display} className="text-soft" /></a>)}</div>
-            ) : <p className="mt-2"><T k="el.noMolecules" /></p>}
-          </section>
-          <DeepSwitch />
-          {secret && <SecretParts s={secret} />}
-          {deep && (
-            <dl className="grid gap-3">
-              <Fact k="el.config"><Config text={e.config} /><Hint k="el.configHint" /></Fact>
-              <Fact k="el.valence">{e.valence ?? <T k="common.noData" />}<Hint k={e.valence ? 'el.valenceHint' : 'el.valenceOther'} /></Fact>
-              <Fact k="el.mass">{e.massNumberOnly ? <T k="el.massNumber" vars={{ n: e.mass }} /> : e.mass}</Fact>
-              <Fact k="el.electronegativity">{e.en ?? <T k="common.noData" />}<Hint k="el.enHint" /></Fact>
-            </dl>
-          )}
-          <div className="flex flex-wrap gap-2">
-            <KnowButton topic="elements" id={String(e.n)} />
-          </div>
+        <div className="min-w-0 flex-1 basis-48">
+          <h2 className="text-3xl"><B v={e.full} /></h2><Roman ko={e.name.ko} />
         </div>
+        <Speak ko={e.name.ko} pair />
       </div>
-    </dialog>
+      <dl className="grid grid-cols-2 gap-3">
+        <Fact k="el.number">{e.n}</Fact>
+        <Fact k="el.category"><a href={`#/elements/group/${e.category}`} className="row inline-flex min-h-11 items-center gap-1 text-navy underline"><T k={`cat.${e.category}`} /><Icon name="next" size={18} /></a>{e.predicted && <span className="mt-1 block text-sm font-normal text-soft"><T k="table.predicted" /></span>}</Fact>
+        <Fact k="el.protons">{e.n}</Fact>
+        <Fact k="el.electrons">{e.n}</Fact>
+        <Fact k="el.period">{e.period}</Fact>
+        <Fact k="el.group">{e.group ?? <T k="el.noGroup" />}</Fact>
+      </dl>
+      <dl><Fact k="el.flame"><Flame id={e.flame} /></Fact></dl>
+      <section>
+        <h3 className="text-xl"><T k={e.n >= 99 ? 'el.about' : 'el.uses'} /></h3>
+        <ul className="mt-2 grid gap-2">{e.uses.map((u) => <li key={u.en} className="rounded-2xl border-[1.5px] border-line px-4 py-3 text-lg"><B v={u} /></li>)}</ul>
+      </section>
+      <section>
+        <h3 className="text-xl"><T k="el.molecules" /></h3>
+        {mols.length ? (
+          <div className="mt-2 flex flex-wrap gap-2">{mols.map((m) => <a key={m.id} href={`#/molecules/${m.id}`} className="btn"><B v={m.name} /><Formula f={m.display} className="text-soft" /></a>)}</div>
+        ) : <p className="mt-2"><T k="el.noMolecules" /></p>}
+      </section>
+      <DeepSwitch />
+      {secret && <SecretParts s={secret} />}
+      {deep && (
+        <dl className="grid gap-3">
+          <Fact k="el.config"><Config text={e.config} /><Hint k="el.configHint" /></Fact>
+          <Fact k="el.valence">{e.valence ?? <T k="common.noData" />}<Hint k={e.valence ? 'el.valenceHint' : 'el.valenceOther'} /></Fact>
+          <Fact k="el.mass">{e.massNumberOnly ? <T k="el.massNumber" vars={{ n: e.mass }} /> : e.mass}</Fact>
+          <Fact k="el.electronegativity">{e.en ?? <T k="common.noData" />}<Hint k="el.enHint" /></Fact>
+        </dl>
+      )}
+      <div className="flex flex-wrap gap-2">
+        <KnowButton topic="elements" id={String(e.n)} />
+      </div>
+    </Panel>
   )
 }
 export const Hint = ({ k }: { k: UiKey }) => <span className="mt-1 block text-base font-normal text-soft"><T k={k} /></span>
