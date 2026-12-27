@@ -40,7 +40,7 @@ GitHub 없이 하려면 이 폴더에서 `npx vercel`을 실행하고 안내를 
 | 안전 표시, 분자식 | `src/data/molecules.json` |
 | 단어, 문장, 낱말의 비밀 | `src/locales/*/korean.json`, `src/data/korean.json` |
 | 한자어 가족 | 글자 묶음과 단어는 `src/data/hanja.json`, 뜻은 `src/locales/en/hanja.json`과 `src/locales/ko/hanja.json` |
-| 만든 사람 소개 | `about.makerText` (`src/locales/*/ui.json`), 인스타그램 주소는 `src/screens/About.tsx` |
+| 만든 사람 소개 | `teacher.*` (`src/locales/*/ui.json`), 인스타그램 주소는 `src/screens/Teacher.tsx` |
 | 기하 | `content/geometry/*.json`을 고친 뒤 `npm run import:geometry` |
 
 영어와 한국어는 항상 함께 고쳐 주세요. 한쪽이 빠지면 테스트가 알려 줘요.
