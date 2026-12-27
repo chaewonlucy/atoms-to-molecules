@@ -1,7 +1,8 @@
 import { t, type UiKey } from '../lib/content'
 import { Page, T } from '../components/ui'
 
-const CAREER: { title: UiKey; text: UiKey }[] = [
+const SECTIONS: { title: UiKey; text: UiKey }[] = [
+  { title: 'teacher.why', text: 'teacher.whyText' },
   { title: 'teacher.studied', text: 'teacher.studiedText' },
   { title: 'teacher.taught', text: 'teacher.taughtText' },
   { title: 'teacher.us', text: 'teacher.usText' },
@@ -12,7 +13,7 @@ export default function Teacher() {
     <Page title={t('teacher.title')} back="#/">
       <section className="card grid max-w-3xl gap-5 text-lg">
         <p><T k="teacher.intro" /></p>
-        {CAREER.map((c) => (
+        {SECTIONS.map((c) => (
           <div key={c.title} className="grid gap-1">
             <h2 className="text-xl"><T k={c.title} /></h2>
             <p><T k={c.text} /></p>
