@@ -512,6 +512,51 @@
     "chart"
    ],
    "text": "The name means \"chart of the repeating rule.\" Similar elements appear again and again in a pattern."
+  },
+  "proton": {
+   "word": "proton",
+   "text": "The first syllable is also in the Korean word for the Sun. Here it means plus (+). A proton is a \"tiny thing with a plus nature.\"",
+   "parts": [
+    "positive (+)",
+    "nature, quality",
+    "tiny thing"
+   ]
+  },
+  "neutron": {
+   "word": "neutron",
+   "text": "The first syllable means middle. A neutron is in the middle: not plus and not minus.",
+   "parts": [
+    "middle",
+    "nature, quality",
+    "tiny thing"
+   ]
+  },
+  "electron": {
+   "word": "electron",
+   "text": "The first syllable is also in the Korean words for electricity and telephone. An electron is a tiny thing with minus (-) charge.",
+   "parts": [
+    "electricity",
+    "tiny thing"
+   ]
+  },
+  "nucleus": {
+   "word": "nucleus",
+   "text": "The last syllable means a core, like the seed inside a fruit. The nucleus is the core of the atom.",
+   "parts": [
+    "origin",
+    "tiny thing",
+    "core, seed"
+   ]
+  },
+  "covalent-bond": {
+   "word": "covalent bond",
+   "text": "The first two syllables mean \"have together.\" Koreans use the same word for sharing a photo or a file. In a covalent bond, two atoms share electrons.",
+   "parts": [
+    "together",
+    "have",
+    "tie, join",
+    "combine"
+   ]
   }
  },
  "home": {

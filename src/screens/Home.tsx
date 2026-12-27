@@ -5,13 +5,14 @@ import { Icon, T, type IconName } from '../components/ui'
 // A patchwork of colored panels, one per activity.
 const PATCHES: { to: string; k: UiKey; hint: UiKey; icon: IconName; cls: string }[] = [
   { to: 'elements', k: 'nav.elements', hint: 'home.elementsHint', icon: 'elements', cls: 'bg-[#ffc93c] md:col-span-3' },
+  { to: 'atoms', k: 'atom.title', hint: 'home.atomsHint', icon: 'atom', cls: 'bg-[#c5e59b] md:col-span-3' },
   { to: 'molecules', k: 'nav.molecules', hint: 'home.moleculesHint', icon: 'molecules', cls: 'bg-[#ffb3a6] md:col-span-3' },
   { to: 'korean/l1', k: 'home.korean', hint: 'home.koreanHint', icon: 'korean', cls: 'bg-[#a9e3c3] md:col-span-3' },
   { to: 'korean/roots', k: 'ko.roots', hint: 'home.rootsHint', icon: 'roots', cls: 'bg-[#ffe39a] md:col-span-3' },
   { to: 'geometry', k: 'nav.geometry', hint: 'home.geometryHint', icon: 'geometry', cls: 'bg-[#cdbcfb] md:col-span-3' },
   { to: 'quiz', k: 'nav.quiz', hint: 'home.quizHint', icon: 'quiz', cls: 'bg-[#a8d1ff] md:col-span-3' },
   { to: 'review', k: 'nav.review', hint: 'home.reviewHint', icon: 'review', cls: 'bg-[#f9c4e0] md:col-span-3' },
-  { to: 'teacher', k: 'teacher.title', hint: 'home.teacherHint', icon: 'teacher', cls: 'bg-[#a5dfe3] md:col-span-3' },
+  { to: 'teacher', k: 'teacher.title', hint: 'home.teacherHint', icon: 'teacher', cls: 'bg-[#a5dfe3] col-span-2 md:col-span-6' },
 ]
 const BARS: { topic: Topic; k: UiKey; total: number; color: string }[] = [
   { topic: 'elements', k: 'progress.elements', total: elements.length, color: '#b98500' },

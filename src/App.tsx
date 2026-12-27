@@ -6,6 +6,7 @@ import { dismissVoiceWarning, stopSpeaking, useVoiceWarning } from './lib/speech
 import { Icon, Page, T, useLabel, type IconName } from './components/ui'
 import Home from './screens/Home'
 import Elements from './screens/Elements'
+import Atoms from './screens/Atoms'
 import Cards from './screens/Cards'
 import { MoleculeList, MoleculeDetail } from './screens/Molecules'
 import Korean from './screens/Korean'
@@ -17,7 +18,7 @@ import About from './screens/About'
 import Teacher from './screens/Teacher'
 
 const NAV: { path: string; icon: IconName; match: string[] }[] = [
-  { path: 'elements', icon: 'elements', match: ['elements', 'cards'] },
+  { path: 'elements', icon: 'elements', match: ['elements', 'cards', 'atoms'] },
   { path: 'molecules', icon: 'molecules', match: ['molecules'] },
   { path: 'korean', icon: 'korean', match: ['korean'] },
   { path: 'geometry', icon: 'geometry', match: ['geometry'] },
@@ -33,6 +34,7 @@ function Screen({ route }: { route: string[] }) {
   switch (a) {
     case undefined: return <Home />
     case 'elements': return <Elements open={b && b !== 'group' ? Number(b) : null} group={b === 'group' ? c : undefined} />
+    case 'atoms': return <Atoms />
     case 'cards': return <Cards key={b} trickyFirst={b === 'tricky'} />
     case 'molecules': return b ? <MoleculeDetail key={b} id={b} /> : <MoleculeList />
     case 'korean': return b === 'roots' && c ? <RootDetail key={c} char={c} /> : <Korean tab={b} focus={c} />

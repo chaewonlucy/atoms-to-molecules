@@ -37,6 +37,8 @@ GitHub 없이 하려면 이 폴더에서 `npx vercel`을 실행하고 안내를 
 | 원소 이름과 쓰임 | `src/locales/*/elements.json` |
 | 원소 종류별 공통 특징 | `src/locales/*/groups.json`, 이름의 한자는 `src/data/groups.json` |
 | 불꽃색, 분류 같은 사실 | `src/data/elements.json` |
+| 중성자 수 (가장 흔한 동위 원소의 질량수) | `src/data/isotopes.json` |
+| 원자 구조, 단계 설명 | `atom.*`, `shell.*`, `join.*`, `lv.*` (`src/locales/*/ui.json`) |
 | 분자 이름과 설명 | `src/locales/*/molecules.json` |
 | 안전 표시, 분자식 | `src/data/molecules.json` |
 | 단어, 문장, 낱말의 비밀 | `src/locales/*/korean.json`, `src/data/korean.json` |
@@ -57,6 +59,7 @@ npm test
 ## 자료
 
 - 원소 수치: Python 패키지 `mendeleev`. 전기음성도는 자료마다 값이 다른 71번 이후 원소와 테크네튬에는 넣지 않았어요.
+- 동위 원소: `mendeleev`의 자연 존재 비율. 전자 껍질은 전자 배치에서, 분자의 단계 이유는 3D 모형의 원자와 결합에서 자동으로 세요.
 - 3D 모형: 작은 분자는 측정된 결합 길이와 각도, 나머지는 RDKit 계산(`scripts/build_structures.py`), C60은 코드로 생성. `npm run fetch:pubchem`으로 PubChem 자료를 받을 수 있지만 지금은 쓰지 않아요.
 - 불꽃색: 두 자료(Wikipedia Flame test, webmineral.com)의 내용이 같은 원소만 넣었어요.
 - 한자: libhangul 한자어 목록과 Unicode Unihan으로 확인했어요.

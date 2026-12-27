@@ -208,7 +208,18 @@
   "模": "copy a shape",
   "型": "mold, type",
   "實": "real",
-  "驗": "test"
+  "驗": "test",
+  "集": "gather",
+  "格": "standard, character",
+  "女": "female",
+  "男": "male",
+  "太": "very big",
+  "夕": "evening",
+  "曆": "calendar",
+  "共": "together",
+  "有": "have",
+  "通": "pass through",
+  "感": "feel"
  },
  "words": {
   "수영": "swimming",
@@ -418,6 +429,22 @@
   "평행": "parallel",
   "평일": "weekday",
   "평균": "average",
-  "노력": "effort"
+  "노력": "effort",
+  "양성자": "proton",
+  "중성자": "neutron",
+  "중학교": "middle school",
+  "중간": "the middle",
+  "집중": "concentration, focus",
+  "성격": "personality",
+  "성질": "property (what something is like)",
+  "여성": "woman, female",
+  "남성": "man, male",
+  "태양": "the Sun",
+  "석양": "setting sun",
+  "양력": "solar calendar",
+  "공유": "sharing",
+  "공통": "in common",
+  "공동": "done together, joint",
+  "공감": "empathy"
  }
 }

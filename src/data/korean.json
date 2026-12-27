@@ -619,6 +619,91 @@
      "hanja": "表"
     }
    ]
+  },
+  {
+   "id": "proton",
+   "parts": [
+    {
+     "ko": "양",
+     "hanja": "陽"
+    },
+    {
+     "ko": "성",
+     "hanja": "性"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    }
+   ]
+  },
+  {
+   "id": "neutron",
+   "parts": [
+    {
+     "ko": "중",
+     "hanja": "中"
+    },
+    {
+     "ko": "성",
+     "hanja": "性"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    }
+   ]
+  },
+  {
+   "id": "electron",
+   "parts": [
+    {
+     "ko": "전",
+     "hanja": "電"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    }
+   ]
+  },
+  {
+   "id": "nucleus",
+   "parts": [
+    {
+     "ko": "원",
+     "hanja": "原"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    },
+    {
+     "ko": "핵",
+     "hanja": "核"
+    }
+   ]
+  },
+  {
+   "id": "covalent-bond",
+   "parts": [
+    {
+     "ko": "공",
+     "hanja": "共"
+    },
+    {
+     "ko": "유",
+     "hanja": "有"
+    },
+    {
+     "ko": "결",
+     "hanja": "結"
+    },
+    {
+     "ko": "합",
+     "hanja": "合"
+    }
+   ]
   }
  ],
  "home": [

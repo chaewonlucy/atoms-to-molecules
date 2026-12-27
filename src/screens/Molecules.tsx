@@ -3,7 +3,9 @@ import {
   elementBySymbol, geometryLinks, homeItems, isomersOf, molarMass, moleculeById, molecules, secretFor, t, termById, type Molecule, type UiKey,
 } from '../lib/content'
 import { ATOM_COLOR } from '../lib/colors'
+import { emptyPlaces, dotDrawing, extraBonds, levelReason, midSentence } from '../lib/atoms'
 import { useStore } from '../lib/store'
+import { AtomShells, BondCount, FullShells, SharedDots } from '../components/Atom'
 import { AtomBall, B, DeepSwitch, Fact, Formula, Icon, KnowButton, Page, Roman, Speak, T, Tabs, useLabel } from '../components/ui'
 import { SecretParts } from '../components/Reading'
 import Model3D, { bondCounts, structureSource } from '../components/Model3D'
@@ -36,12 +38,14 @@ export function MoleculeList() {
         <h2 className="text-lg"><T k="mol.filter" /></h2>
         <div className="mt-2"><Tabs label={t('mol.filter')} value={el} onChange={setEl} items={[{ id: 'all', label: t('common.all') }, ...SYMBOLS.map((s) => ({ id: s, label: { en: `${s} · ${elementBySymbol.get(s)!.name.en}`, ko: `${s} · ${elementBySymbol.get(s)!.name.ko}` } }))]} /></div>
       </div>
+      <section className="rounded-2xl border-[1.5px] border-[#9db7e6] bg-[#eaf1ff] p-4"><h2 className="text-lg"><T k="lv.intro" /></h2><p className="mt-1"><T k="lv.introText" /></p></section>
       <p className="font-bold" aria-live="polite"><T k={found.length ? 'mol.count' : 'mol.empty'} vars={{ n: found.length }} /></p>
       {[1, 2, 3, 4, 5].map((n) => {
         const list = found.filter((m) => m.level === n)
         return list.length > 0 && (
           <section key={n}>
-            <h2 className="mb-3 text-2xl"><T k="common.level" vars={{ n }} /></h2>
+            <h2 className="text-2xl"><LevelName n={n} /></h2>
+            <p className="mb-3 mt-1 max-w-prose text-soft"><T k={`lv.${n}.rule` as UiKey} /></p>
             <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">{list.map((m) => <MoleculeCard key={m.id} m={m} />)}</div>
           </section>
         )
@@ -58,9 +62,51 @@ function MoleculeCard({ m }: { m: Molecule }) {
         <Formula f={m.display} className="text-2xl font-extrabold text-navy" />
         {known && <span className="text-good"><Icon name="check" /></span>}
       </span>
-      <span className="text-lg font-bold leading-tight"><B v={m.name} /></span>
+      <span className="text-lg font-bold leading-tight [overflow-wrap:anywhere]"><B v={m.name} /></span>
       <span className="flex flex-wrap gap-1">{Object.keys(m.atoms).map((s) => <AtomBall key={s} color={ATOM_COLOR[s]} size={26}>{s}</AtomBall>)}</span>
     </a>
+  )
+}
+
+/** "Level 1: The simplest molecules" */
+const LevelName = ({ n }: { n: number }) => {
+  const level = t('common.level', { n }), name = t(`lv.${n}` as UiKey)
+  return <B v={{ en: `${level.en}: ${name.en}`, ko: `${level.ko}: ${name.ko}` }} />
+}
+
+/** Says how the empty places decide the number of atoms or bonds. */
+export function HowMany({ m }: { m: Molecule }) {
+  const heavy = Object.keys(m.atoms).filter((s) => s !== 'H')
+  const main = elementBySymbol.get(heavy[0] ?? 'H')!, n = emptyPlaces(main)!
+  if (Object.keys(m.atoms).length === 1 && m.total === 2) return <p><T k={n === 1 ? 'join.pair1' : 'join.pair'} vars={{ name: midSentence(main.name), n }} /></p>
+  if (heavy.length === 1 && m.atoms[heavy[0]] === 1) return <p><T k={n === 1 ? 'join.hydride1' : 'join.hydride'} vars={{ name: main.name, n }} /></p>
+  return <p><T k="join.other" /></p>
+}
+
+function HowTheyJoin({ m }: { m: Molecule }) {
+  const label = useLabel()
+  const symbols = Object.keys(m.atoms), extra = extraBonds(m.id), drawn = dotDrawing(m.id) !== null
+  return (
+    <section className="card grid gap-4 text-lg" data-join={m.id}>
+      <h2 className="text-xl"><T k="join.title" /></h2>
+      <div className="grid gap-2">
+        <h3><T k="join.step1" /></h3>
+        {symbols.map((s) => <div key={s} className="flex items-center gap-3"><AtomShells e={elementBySymbol.get(s)!} className="w-24 shrink-0 !mx-0" /><p className="flex-1"><BondCount e={elementBySymbol.get(s)!} /></p></div>)}
+        <p className="text-sm text-soft"><T k="shell.legend" /></p>
+      </div>
+      <div className="grid gap-2">
+        <h3><T k="join.step2" /></h3>
+        <HowMany m={m} />
+        {drawn ? <><SharedDots id={m.id} label={label(m.name)} /><p className="text-sm text-soft"><T k="join.figure" /></p></> : <p><T k="join.big" /></p>}
+      </div>
+      <div className="grid gap-2">
+        <h3><T k="join.step3" /></h3>
+        <FullShells symbols={symbols.filter((s) => !extra.some((x) => x.symbol === s))} />
+        {extra.map((x) => <p key={x.symbol}><T k="join.more" vars={{ name: elementBySymbol.get(x.symbol)!.name, n: x.bonds, o: x.empty }} /></p>)}
+        {m.id === 'ozone' && <p><T k="join.ozone" /></p>}
+      </div>
+      <a href="#/atoms" className="btn justify-self-start"><T k="atom.open" /></a>
+    </section>
   )
 }
 
@@ -87,6 +133,11 @@ export function MoleculeDetail({ id }: { id: string }) {
         </div>
         <div className="grid gap-5">
           <p className="text-xl"><B v={m.desc} /></p>
+          <section className="rounded-2xl border-[1.5px] border-[#9db7e6] bg-[#eaf1ff] p-4">
+            <h2 className="text-lg"><T k="lv.why" vars={{ n: m.level }} /></h2>
+            <p className="mt-1 text-lg"><B v={levelReason(m).text} /></p>
+            <p className="mt-2 text-soft"><LevelName n={m.level} />{' '}<T k={`lv.${m.level}.rule` as UiKey} /></p>
+          </section>
           {m.hazards.length > 0 && (
             <section className="rounded-[1.25rem] border-2 border-[#e08a3e] bg-[#fff3e4] p-4">
               <h2 className="flex items-center gap-2 text-xl text-warn"><Icon name="warn" size={28} /><T k="mol.safety" /></h2>
@@ -98,6 +149,7 @@ export function MoleculeDetail({ id }: { id: string }) {
             <Fact k="mol.formula"><Formula f={m.display} className="text-3xl" /></Fact>
             <Fact k="mol.atoms"><T k="mol.atomsTotal" vars={{ n: m.total }} /></Fact>
           </dl>
+          <HowTheyJoin m={m} />
           <section className="card">
             <h2 className="text-xl"><T k="mol.build" /></h2>
             <p className="mt-1 text-soft"><T k="mol.buildHint" /></p>

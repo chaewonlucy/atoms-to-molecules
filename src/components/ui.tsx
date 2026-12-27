@@ -34,6 +34,7 @@ const PATHS = {
   check: <path d="M5 12.5l4.5 4.5L19 7.5" />,
   home: <path d="M4 11.5L12 5l8 6.5V20h-5.5v-5h-5v5H4z" />,
   elements: <><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" fill="currentColor" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></>,
+  atom: <><circle cx="12" cy="12" r="3" fill="currentColor" /><circle cx="12" cy="12" r="8.5" /><circle cx="18" cy="6" r="1.6" fill="currentColor" /><circle cx="6" cy="18" r="1.6" fill="currentColor" /></>,
   molecules: <><path d="M12 14L6.5 8M12 14l5.5-6" /><circle cx="12" cy="15.5" r="4.5" fill="currentColor" /><circle cx="6" cy="7" r="2.8" /><circle cx="18" cy="7" r="2.8" /></>,
   korean: <path d="M2 6.5h8v11M15 6.5v11h7M35 6.5h-7.5v11H35" />,
   roots: <><path d="M12 20v-6M12 14c-4 0-6-2.5-6-6M12 14c4 0 6-2.5 6-6M12 14V6" /><circle cx="6" cy="6" r="2" /><circle cx="12" cy="4.5" r="1.8" /><circle cx="18" cy="6" r="2" /></>,
