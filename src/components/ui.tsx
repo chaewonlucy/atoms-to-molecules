@@ -35,17 +35,20 @@ const PATHS = {
   home: <path d="M4 11.5L12 5l8 6.5V20h-5.5v-5h-5v5H4z" />,
   elements: <><rect x="4" y="4" width="7" height="7" rx="1.5" /><rect x="13" y="4" width="7" height="7" rx="1.5" fill="currentColor" /><rect x="4" y="13" width="7" height="7" rx="1.5" /><rect x="13" y="13" width="7" height="7" rx="1.5" /></>,
   molecules: <><path d="M12 14L6.5 8M12 14l5.5-6" /><circle cx="12" cy="15.5" r="4.5" fill="currentColor" /><circle cx="6" cy="7" r="2.8" /><circle cx="18" cy="7" r="2.8" /></>,
-  korean: <><path d="M5 6h7l-3.5 7M16 4v16M16 11h4" /><circle cx="8" cy="17.5" r="2.5" /></>,
+  korean: <path d="M2 6.5h8v11M15 6.5v11h7M35 6.5h-7.5v11H35" />,
   roots: <><path d="M12 20v-6M12 14c-4 0-6-2.5-6-6M12 14c4 0 6-2.5 6-6M12 14V6" /><circle cx="6" cy="6" r="2" /><circle cx="12" cy="4.5" r="1.8" /><circle cx="18" cy="6" r="2" /></>,
   geometry: <><path d="M4 19L12 5l8 14z" /><path d="M9 19a5 5 0 0 0-2.2-4.5" /></>,
   quiz: <><circle cx="12" cy="12" r="8.5" /><path d="M9.5 9.7a2.6 2.6 0 1 1 3.8 2.3c-.9.5-1.3 1-1.3 2M12 16.8v.2" /></>,
   review: <><path d="M5 12a7 7 0 1 0 2.2-5" /><path d="M4.5 4.5v4h4" /></>,
+  teacher: <><circle cx="12" cy="8" r="4" /><path d="M4.5 20a7.5 7.5 0 0 1 15 0" /></>,
   warn: <><path d="M12 4l9 16H3z" /><path d="M12 10v4.5M12 17.2v.2" /></>,
   reset: <><path d="M5 12a7 7 0 1 0 2.2-5" /><path d="M4.5 4.5v4h4" /></>,
 }
 export type IconName = keyof typeof PATHS
+// ㄱㄴㄷ needs a wider box than the square icons.
+const WIDE: Partial<Record<IconName, number>> = { korean: 37 }
 export const Icon = ({ name, size = 22 }: { name: IconName; size?: number }) => (
-  <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">{PATHS[name]}</svg>
+  <svg aria-hidden="true" width={(size * (WIDE[name] ?? 24)) / 24} height={size} viewBox={`0 0 ${WIDE[name] ?? 24} 24`} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">{PATHS[name]}</svg>
 )
 
 /** Speaker button. With pair, a second button reads slowly. */

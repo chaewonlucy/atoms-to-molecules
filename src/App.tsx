@@ -14,6 +14,7 @@ import { Formulas, GeometryList, GeometryUnit } from './screens/Geometry'
 import Quiz from './screens/Quiz'
 import Review from './screens/Review'
 import About from './screens/About'
+import Teacher from './screens/Teacher'
 
 const NAV: { path: string; icon: IconName; match: string[] }[] = [
   { path: 'elements', icon: 'elements', match: ['elements', 'cards'] },
@@ -22,6 +23,7 @@ const NAV: { path: string; icon: IconName; match: string[] }[] = [
   { path: 'geometry', icon: 'geometry', match: ['geometry'] },
   { path: 'quiz', icon: 'quiz', match: ['quiz'] },
   { path: 'review', icon: 'review', match: ['review'] },
+  { path: 'teacher', icon: 'teacher', match: ['teacher'] },
 ]
 // Language names are always written in their own language.
 const LANGS: { id: LangMode; label: string }[] = [{ id: 'en', label: 'English' }, { id: 'both', label: 'English + 한국어' }, { id: 'ko', label: '한국어' }]
@@ -37,6 +39,7 @@ function Screen({ route }: { route: string[] }) {
     case 'geometry': return b === 'formulas' ? <Formulas /> : b ? <GeometryUnit key={b} id={b} focus={c} /> : <GeometryList />
     case 'quiz': return <Quiz key={`${b}/${c}`} range={b} stage={c} />
     case 'review': return <Review />
+    case 'teacher': return <Teacher />
     case 'about': return <About />
     default: return <Page title={t('notFound.title')} back="#/">{null}</Page>
   }
@@ -82,12 +85,12 @@ export default function App() {
         </div>
       </header>
       <nav aria-label={label(t('nav.home'))} className="fixed inset-x-0 bottom-0 z-30 border-t-[1.5px] border-line bg-white pb-[env(safe-area-inset-bottom)] lg:static lg:border-b-[1.5px] lg:border-t-0">
-        <div className="mx-auto grid max-w-6xl grid-cols-6 lg:flex lg:gap-2 lg:px-4 lg:py-2">
+        <div className="mx-auto flex max-w-6xl lg:gap-2 lg:px-4 lg:py-2">
           {NAV.map((n) => {
             const on = n.match.includes(route[0])
             return (
               <a key={n.path} href={`#/${n.path}`} aria-current={on ? 'page' : undefined}
-                className={`flex min-h-16 flex-col items-center justify-center gap-0.5 px-0.5 text-center text-[0.75rem] font-bold leading-tight lg:min-h-12 lg:flex-row lg:gap-2 lg:rounded-xl lg:px-4 lg:text-base ${on ? 'bg-navy text-white' : 'text-ink'}`}>
+                className={`flex min-h-16 flex-auto flex-col items-center justify-center gap-0.5 px-0.5 text-center text-[0.62rem] min-[375px]:text-[0.75rem] font-bold leading-tight lg:min-h-12 lg:flex-none lg:flex-row lg:gap-2 lg:rounded-xl lg:px-4 lg:text-base ${on ? 'bg-navy text-white' : 'text-ink'}`}>
                 <Icon name={n.icon} /><T k={`nav.${n.path}` as UiKey} />
               </a>
             )

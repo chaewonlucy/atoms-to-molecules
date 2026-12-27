@@ -11,11 +11,6 @@ export default function About() {
         <h2 className="mt-2 text-xl"><T k="about.sources" /></h2>
         <ul className="grid gap-3">{FACTS.map((k) => <li key={k}><T k={k} /></li>)}</ul>
       </section>
-      <section className="card grid max-w-3xl gap-3 text-lg">
-        <h2 className="text-xl"><T k="about.maker" /></h2>
-        <p><T k="about.makerText" /></p>
-        <a className="btn justify-self-start" href="https://www.instagram.com/dailykoreanclass/" target="_blank" rel="noopener noreferrer" translate="no">Instagram: @dailykoreanclass</a>
-      </section>
     </Page>
   )
 }
