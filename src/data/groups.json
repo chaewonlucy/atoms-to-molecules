@@ -1,0 +1,200 @@
+[
+ {
+  "id": "alkali",
+  "showFlames": true,
+  "parts": [
+   {
+    "ko": "알칼리",
+    "hanja": null
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "귀금속",
+   "hanja": "貴金屬"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "alkaline",
+  "showFlames": true,
+  "parts": [
+   {
+    "ko": "알칼리",
+    "hanja": null
+   },
+   {
+    "ko": "토",
+    "hanja": "土"
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "토요일",
+   "hanja": "土曜日"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "transition",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "전",
+    "hanja": "轉"
+   },
+   {
+    "ko": "이",
+    "hanja": "移"
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "이동",
+   "hanja": "移動"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "otherMetal",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "기",
+    "hanja": "其"
+   },
+   {
+    "ko": "타",
+    "hanja": "他"
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "타인",
+   "hanja": "他人"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "metalloid",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "준",
+    "hanja": "準"
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "준결승",
+   "hanja": "準決勝"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "nonmetal",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "비",
+    "hanja": "非"
+   },
+   {
+    "ko": "금속",
+    "hanja": "金屬"
+   }
+  ],
+  "familiar": {
+   "ko": "비상구",
+   "hanja": "非常口"
+  },
+  "oldKo": null
+ },
+ {
+  "id": "halogen",
+  "showFlames": false,
+  "parts": [],
+  "familiar": null,
+  "oldKo": "할로겐"
+ },
+ {
+  "id": "noble",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "비",
+    "hanja": "非"
+   },
+   {
+    "ko": "활성",
+    "hanja": "活性"
+   },
+   {
+    "ko": "기",
+    "hanja": "氣"
+   },
+   {
+    "ko": "체",
+    "hanja": "體"
+   }
+  ],
+  "familiar": {
+   "ko": "활동",
+   "hanja": "活動"
+  },
+  "oldKo": "불활성 기체"
+ },
+ {
+  "id": "lanthanide",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "란타넘",
+    "hanja": null
+   },
+   {
+    "ko": "족",
+    "hanja": "族"
+   }
+  ],
+  "familiar": {
+   "ko": "가족",
+   "hanja": "家族"
+  },
+  "oldKo": "란탄족"
+ },
+ {
+  "id": "actinide",
+  "showFlames": false,
+  "parts": [
+   {
+    "ko": "악티늄",
+    "hanja": null
+   },
+   {
+    "ko": "족",
+    "hanja": "族"
+   }
+  ],
+  "familiar": {
+   "ko": "가족",
+   "hanja": "家族"
+  },
+  "oldKo": null
+ }
+]

@@ -7,7 +7,7 @@ import koreanData from '../src/data/korean.json'
 import geometryData from '../src/data/geometry.json'
 import koElements from '../src/locales/ko/elements.json'
 import koMolecules from '../src/locales/ko/molecules.json'
-import { CATEGORIES, sentences, stories, words, geometryLinks, termById, wordSets, rootByChar, roots, rootWords, secrets, soundsLike } from '../src/lib/content'
+import { CATEGORIES, sentences, stories, words, elementGroups, geometryLinks, termById, wordSets, rootByChar, roots, rootWords, secrets, soundsLike, t } from '../src/lib/content'
 import { termFigureIds } from '../src/components/TermFigure'
 import { figureIds } from '../src/components/Figure'
 import { FLAME_COLOR } from '../src/lib/colors'
@@ -57,6 +57,22 @@ describe('elements', () => {
       const n = e.config.split(' ').reduce((s, p) => s + (p.startsWith('[') ? core[p.slice(1, 3)] : Number(p.slice(2))), 0)
       expect(n, e.symbol).toBe(e.n)
     }
+  })
+})
+
+describe('element groups', () => {
+  it.each(CATEGORIES.map((c) => [c] as const))('%s has its shared features in both languages', (c) => {
+    const g = elementGroups.get(c)!
+    expect(g.members.length).toBeGreaterThan(5)
+    expect(g.traits.length).toBeGreaterThanOrEqual(3)
+    for (const v of [g.place, g.state, g.summary, g.name, ...g.traits, ...g.watch, ...g.deep, ...g.parts.map((p) => p.meaning)]) { expect(v.en).toBeTruthy(); expect(v.ko).toBeTruthy() }
+    for (const p of [...g.parts, ...(g.familiar ? [g.familiar] : [])]) if (p.hanja) expect([...p.hanja].length, p.ko).toBe([...p.ko].length)
+    // The syllable blocks spell the Korean name.
+    if (g.parts.length) expect(g.parts.map((p) => p.ko).join('')).toBe(t(`cat.${c}`).ko.replace(/ /g, ''))
+    if (g.familiar) expect(g.parts.some((p) => p.hanja && [...p.hanja].some((x) => g.familiar!.hanja.includes(x)))).toBe(true)
+  })
+  it('shows the same valence electrons the texts describe', () => {
+    for (const [c, n] of [['alkali', 1], ['alkaline', 2], ['halogen', 7]] as const) for (const e of elementGroups.get(c)!.members) if (e.valence) expect(e.valence, e.symbol).toBe(n)
   })
 })
 
