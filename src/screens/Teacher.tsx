@@ -4,7 +4,8 @@ import { Page, T } from '../components/ui'
 const CAREER: { title: UiKey; text: UiKey }[] = [
   { title: 'teacher.studied', text: 'teacher.studiedText' },
   { title: 'teacher.taught', text: 'teacher.taughtText' },
-  { title: 'teacher.worked', text: 'teacher.workedText' },
+  { title: 'teacher.us', text: 'teacher.usText' },
+  { title: 'teacher.korea', text: 'teacher.koreaText' },
 ]
 export default function Teacher() {
   return (
