@@ -1,0 +1,567 @@
+{
+ "glossary": {
+  "element": {
+   "word": "element",
+   "meaning": "a pure substance made of one kind of atom",
+   "example": "Gold is an element."
+  },
+  "atom": {
+   "word": "atom",
+   "meaning": "the tiny building block of all matter",
+   "example": "A gold ring has a huge number of atoms."
+  },
+  "molecule": {
+   "word": "molecule",
+   "meaning": "two or more atoms joined together",
+   "example": "One water molecule has three atoms."
+  },
+  "bond": {
+   "word": "bond",
+   "meaning": "what holds atoms together",
+   "example": "A double bond uses two sticks in our models."
+  },
+  "periodic-table": {
+   "word": "periodic table",
+   "meaning": "a chart of all the elements",
+   "example": "Find oxygen on the periodic table."
+  },
+  "metal": {
+   "word": "metal",
+   "meaning": "a material that is often shiny and carries electricity",
+   "example": "Copper is a metal."
+  },
+  "nonmetal": {
+   "word": "nonmetal",
+   "meaning": "an element that is not a metal",
+   "example": "Oxygen is a nonmetal."
+  },
+  "gas": {
+   "word": "gas",
+   "meaning": "matter that spreads out to fill its container",
+   "example": "Air is a mix of gases."
+  },
+  "liquid": {
+   "word": "liquid",
+   "meaning": "matter that flows and takes the shape of its container",
+   "example": "Milk is a liquid."
+  },
+  "solid": {
+   "word": "solid",
+   "meaning": "matter that keeps its own shape",
+   "example": "Ice is a solid."
+  },
+  "proton": {
+   "word": "proton",
+   "meaning": "a tiny part of an atom with a positive charge",
+   "example": "Carbon has six protons."
+  },
+  "neutron": {
+   "word": "neutron",
+   "meaning": "a tiny part of an atom with no charge",
+   "example": "Neutrons are in the center of the atom."
+  },
+  "electron": {
+   "word": "electron",
+   "meaning": "a tiny part of an atom with a negative charge",
+   "example": "Electrons move around the center of the atom."
+  },
+  "nucleus": {
+   "word": "nucleus",
+   "meaning": "the center of an atom",
+   "example": "Protons are in the nucleus."
+  },
+  "symbol": {
+   "word": "symbol",
+   "meaning": "one or two letters that stand for an element",
+   "example": "The symbol for iron is Fe."
+  },
+  "formula": {
+   "word": "formula",
+   "meaning": "letters and numbers that show the atoms in a substance",
+   "example": "The formula for water is H₂O."
+  },
+  "matter": {
+   "word": "matter",
+   "meaning": "the stuff that everything is made of",
+   "example": "All matter is made of tiny particles."
+  },
+  "compound": {
+   "word": "compound",
+   "meaning": "a substance made of two or more elements joined together",
+   "example": "Water is a compound."
+  },
+  "mixture": {
+   "word": "mixture",
+   "meaning": "things mixed together but not joined by bonds",
+   "example": "Salt water is a mixture."
+  },
+  "reaction": {
+   "word": "reaction",
+   "meaning": "a change that makes new substances",
+   "example": "Burning is a chemical reaction."
+  },
+  "acid": {
+   "word": "acid",
+   "meaning": "a kind of substance; many weak ones taste sour",
+   "example": "Vinegar contains an acid."
+  },
+  "air": {
+   "word": "air",
+   "meaning": "the mix of gases around us",
+   "example": "Air is mostly nitrogen."
+  },
+  "temperature": {
+   "word": "temperature",
+   "meaning": "how hot or cold something is",
+   "example": "The temperature of ice water is about 32°F (0°C)."
+  },
+  "solution": {
+   "word": "solution",
+   "meaning": "a mixture where one thing is evenly dissolved in another",
+   "example": "Sugar water is a solution."
+  },
+  "melt": {
+   "word": "melt",
+   "meaning": "to change from a solid to a liquid",
+   "example": "The ice melts."
+  },
+  "freeze": {
+   "word": "freeze",
+   "meaning": "to change from a liquid to a solid",
+   "example": "The water freezes."
+  },
+  "boil": {
+   "word": "boil",
+   "meaning": "to change quickly from a liquid to a gas, with bubbles",
+   "example": "The water boils."
+  },
+  "burn": {
+   "word": "burn",
+   "meaning": "to react with oxygen and give off heat and light",
+   "example": "The candle burns."
+  },
+  "experiment": {
+   "word": "experiment",
+   "meaning": "a test to find something out",
+   "example": "Let's do an experiment."
+  },
+  "model": {
+   "word": "model",
+   "meaning": "something that shows what a real thing is like",
+   "example": "This is a model of a water molecule."
+  }
+ },
+ "sentences": {
+  "water": {
+   "text": "Water is made of hydrogen and oxygen.",
+   "glosses": [
+    "water",
+    "hydrogen",
+    "oxygen"
+   ]
+  },
+  "rust": {
+   "text": "Iron rusts.",
+   "glosses": [
+    "iron",
+    "rust"
+   ]
+  },
+  "balloon": {
+   "text": "Helium balloons rise into the sky.",
+   "glosses": [
+    "helium",
+    "balloon"
+   ]
+  },
+  "salt": {
+   "text": "Salt contains sodium and chlorine.",
+   "glosses": [
+    "salt",
+    "sodium",
+    "chlorine"
+   ]
+  },
+  "diamond": {
+   "text": "Diamond is made of carbon.",
+   "glosses": [
+    "diamond",
+    "carbon"
+   ]
+  },
+  "plants": {
+   "text": "In sunlight, plants take in carbon dioxide and give off oxygen.",
+   "glosses": [
+    "plant",
+    "carbon dioxide",
+    "to take in, absorb",
+    "oxygen"
+   ]
+  },
+  "copper": {
+   "text": "Copper carries electricity well.",
+   "glosses": [
+    "copper",
+    "electricity"
+   ]
+  },
+  "ice": {
+   "text": "Ice is the solid state of water.",
+   "glosses": [
+    "ice",
+    "solid",
+    "state"
+   ]
+  },
+  "steam": {
+   "text": "Water vapor is the gas state of water.",
+   "glosses": [
+    "water vapor",
+    "gas",
+    "state"
+   ]
+  },
+  "bonding": {
+   "text": "When atoms bond, they can make a molecule.",
+   "glosses": [
+    "atom",
+    "to bond, join",
+    "molecule"
+   ]
+  },
+  "breath": {
+   "text": "We need oxygen when we breathe.",
+   "glosses": [
+    "breath",
+    "oxygen"
+   ]
+  },
+  "mercury": {
+   "text": "Mercury is a liquid at room temperature.",
+   "glosses": [
+    "mercury",
+    "room temperature",
+    "liquid"
+   ]
+  },
+  "bones": {
+   "text": "Bones contain calcium.",
+   "glosses": [
+    "bone",
+    "calcium"
+   ]
+  },
+  "table": {
+   "text": "The periodic table has 118 elements.",
+   "glosses": [
+    "periodic table",
+    "element"
+   ]
+  },
+  "fuel": {
+   "text": "Methane burns easily.",
+   "glosses": [
+    "methane",
+    "fire"
+   ]
+  },
+  "ring": {
+   "text": "A benzene molecule has a ring shape.",
+   "glosses": [
+    "benzene",
+    "ring",
+    "shape"
+   ]
+  }
+ },
+ "stories": {
+  "water-molecule": {
+   "text": "A water molecule is very small. Two hydrogen atoms and one oxygen atom are joined together. Even one drop of water has a huge number of water molecules.",
+   "glosses": [
+    "molecule",
+    "hydrogen",
+    "oxygen",
+    "drop"
+   ]
+  },
+  "air": {
+   "text": "Air is a mix of gases. It has mostly nitrogen, and oxygen is second. We breathe the oxygen in air.",
+   "glosses": [
+    "air",
+    "gas",
+    "nitrogen",
+    "breath"
+   ]
+  },
+  "carbon": {
+   "text": "The graphite in pencils and diamond are both made of carbon. But their atoms are arranged in different ways. That is why graphite is soft and diamond is very hard.",
+   "glosses": [
+    "pencil lead",
+    "graphite",
+    "carbon",
+    "shape",
+    "hard, strong"
+   ]
+  },
+  "rust": {
+   "text": "When iron meets oxygen and water, rust forms. Rust is reddish brown. Paint can help stop rust.",
+   "glosses": [
+    "iron",
+    "rust",
+    "red",
+    "paint"
+   ]
+  },
+  "states": {
+   "text": "Water becomes ice when it gets cold and water vapor when it gets hot. The state changes, but the water molecules are still water molecules.",
+   "glosses": [
+    "ice",
+    "water vapor",
+    "state",
+    "the same, unchanged"
+   ]
+  },
+  "ozone": {
+   "text": "Ozone is a molecule made of three oxygen atoms. Ozone high in the sky blocks ultraviolet light from the sun. But ozone near the ground can be harmful.",
+   "glosses": [
+    "ozone",
+    "molecule",
+    "ultraviolet light",
+    "near"
+   ]
+  },
+  "sugar": {
+   "text": "Glucose is a sugar that gives our bodies energy. It is made of carbon, hydrogen, and oxygen. Plants use sunlight to make glucose.",
+   "glosses": [
+    "glucose",
+    "energy",
+    "sugar",
+    "carbon"
+   ]
+  },
+  "ball": {
+   "text": "Buckminsterfullerene is made of 60 carbon atoms. Its pentagons and hexagons join to look like a soccer ball.",
+   "glosses": [
+    "carbon",
+    "pentagon",
+    "hexagon",
+    "soccer ball"
+   ]
+  }
+ },
+ "secrets": {
+  "hydrogen": {
+   "word": "hydrogen",
+   "parts": [
+    "water",
+    "element"
+   ],
+   "text": "Hydrogen makes water when it burns. The English name also comes from Greek words for \"water maker.\""
+  },
+  "oxygen": {
+   "word": "oxygen",
+   "parts": [
+    "acid",
+    "element"
+   ],
+   "text": "The name means \"acid element.\" Long ago, scientists thought every acid needed oxygen. We now know that is not true."
+  },
+  "nitrogen": {
+   "word": "nitrogen",
+   "parts": [
+    "block",
+    "element"
+   ],
+   "text": "The first part means \"to block.\" Things cannot breathe or burn in nitrogen alone."
+  },
+  "carbon": {
+   "word": "carbon",
+   "parts": [
+    "charcoal",
+    "element"
+   ],
+   "text": "Charcoal is mostly carbon, so this name means \"charcoal element.\""
+  },
+  "chlorine": {
+   "word": "chlorine",
+   "parts": [
+    "salt",
+    "element"
+   ],
+   "text": "Table salt has chlorine in it, so this name means \"salt element.\" Fun fact: 염소 is also the Korean word for \"goat\"!"
+  },
+  "boron": {
+   "word": "boron",
+   "parts": [
+    "borax",
+    "element"
+   ],
+   "text": "Borax is a white powder that contains boron. The name means \"borax element.\""
+  },
+  "mercury": {
+   "word": "mercury",
+   "parts": [
+    "water",
+    "silver"
+   ],
+   "text": "Mercury is a shiny liquid metal, so its name means \"water silver.\""
+  },
+  "platinum": {
+   "word": "platinum",
+   "parts": [
+    "white",
+    "gold"
+   ],
+   "text": "Platinum is a silvery-white metal. Its Korean name means \"white gold,\" but it is a different element from gold."
+  },
+  "element": {
+   "word": "element",
+   "parts": [
+    "origin",
+    "element"
+   ],
+   "text": "원 means \"first\" or \"origin.\" 소 is the same 소 you see in 수소 and 산소."
+  },
+  "atom": {
+   "word": "atom",
+   "parts": [
+    "origin",
+    "small thing"
+   ],
+   "text": "자 is used in the names of many tiny things: 원자 (atom), 분자 (molecule), 전자 (electron)."
+  },
+  "molecule": {
+   "word": "molecule",
+   "parts": [
+    "divide",
+    "small thing"
+   ],
+   "text": "분 means \"to divide.\" A molecule is a small piece you get when you divide a substance."
+  },
+  "gas": {
+   "word": "gas",
+   "parts": [
+    "air",
+    "body"
+   ],
+   "text": "체 appears in all three states: 기체 (gas), 액체 (liquid), 고체 (solid)."
+  },
+  "liquid": {
+   "word": "liquid",
+   "parts": [
+    "fluid",
+    "body"
+   ],
+   "text": "액 means \"fluid.\" You can also see it in 용액 (solution)."
+  },
+  "solid": {
+   "word": "solid",
+   "parts": [
+    "firm",
+    "body"
+   ],
+   "text": "고 means \"firm\" or \"hard.\" A solid keeps its shape."
+  },
+  "bond": {
+   "word": "bond",
+   "parts": [
+    "tie",
+    "join"
+   ],
+   "text": "결 means \"to tie\" and 합 means \"to join.\" A bond ties atoms together."
+  },
+  "carbon-dioxide": {
+   "word": "carbon dioxide",
+   "parts": [
+    "two",
+    "oxygen",
+    "change into",
+    "carbon"
+   ],
+   "text": "The name tells you what is inside: two oxygen atoms joined to carbon."
+  },
+  "glucose": {
+   "word": "glucose",
+   "parts": [
+    "grape",
+    "sugar"
+   ],
+   "text": "The name means \"grape sugar.\" Grapes have a lot of glucose."
+  },
+  "fructose": {
+   "word": "fructose",
+   "parts": [
+    "fruit",
+    "sugar"
+   ],
+   "text": "The name means \"fruit sugar.\" Fruit and honey have a lot of it."
+  },
+  "lactic-acid": {
+   "word": "lactic acid",
+   "parts": [
+    "milk (native Korean word)",
+    "acid"
+   ],
+   "text": "This name mixes a native Korean word and a Sino-Korean word. Lactic acid was first found in sour milk."
+  },
+  "periodic-table": {
+   "word": "periodic table",
+   "parts": [
+    "cycle",
+    "rule",
+    "chart"
+   ],
+   "text": "The name means \"chart of the repeating rule.\" Similar elements appear again and again in a pattern."
+  }
+ },
+ "home": {
+  "kimchi": {
+   "text": "Lactic acid forms as kimchi ferments.",
+   "more": "Tiny living things called bacteria turn sugar into lactic acid. That makes kimchi taste sour."
+  },
+  "vinegar": {
+   "text": "Vinegar tastes sour because of acetic acid.",
+   "more": "People add vinegar to cold noodles and salads."
+  },
+  "seaweed": {
+   "text": "Seaweed soup has iodine in it.",
+   "more": "Our bodies use a small amount of iodine to work well."
+  },
+  "salt": {
+   "text": "Salt is made of sodium and chlorine.",
+   "more": "The two elements join and become the salt we eat."
+  },
+  "soda": {
+   "text": "The bubbles in soda are carbon dioxide.",
+   "more": "Open the bottle and listen. The gas is coming out!"
+  },
+  "foil": {
+   "text": "Kitchen foil is made of aluminum.",
+   "more": "It is thin, light, and easy to fold."
+  },
+  "spoon": {
+   "text": "A silver spoon can turn dark.",
+   "more": "Silver reacts with sulfur in the air or in foods like eggs."
+  },
+  "pan": {
+   "text": "A cast-iron pan can rust if it stays wet.",
+   "more": "Dry it well after you wash it."
+  },
+  "ripe": {
+   "text": "A ripe banana can help other fruit ripen.",
+   "more": "The banana gives off a gas called ethylene."
+  },
+  "eggshell": {
+   "text": "Eggshells have a lot of calcium.",
+   "more": "Bones and teeth have calcium, too."
+  },
+  "sanitizer": {
+   "text": "Hand sanitizer feels cool because ethanol dries quickly.",
+   "more": "As ethanol dries, it takes heat away from your skin."
+  },
+  "yogurt": {
+   "text": "Yogurt has lactic acid, too.",
+   "more": "Kimchi and yogurt are different foods, but both can use helpful bacteria."
+  }
+ }
+}

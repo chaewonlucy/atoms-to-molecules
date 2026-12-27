@@ -1,0 +1,1954 @@
+[
+ {
+  "id": "lines-angles-1",
+  "unitId": "lines-angles",
+  "termId": "obtuse-angle",
+  "question": {
+   "en": "Which angle is obtuse?",
+   "ko": "둔각은 어느 것인가요?"
+  },
+  "choices": [
+   {
+    "en": "180°",
+    "ko": "180°"
+   },
+   {
+    "en": "45°",
+    "ko": "45°"
+   },
+   {
+    "en": "90°",
+    "ko": "90°"
+   },
+   {
+    "en": "120°",
+    "ko": "120°"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "120° is between 90° and 180°.",
+   "ko": "120°는 90°보다 크고 180°보다 작아요."
+  }
+ },
+ {
+  "id": "lines-angles-2",
+  "unitId": "lines-angles",
+  "termId": "line",
+  "question": {
+   "en": "Which one goes on forever in both directions?",
+   "ko": "양쪽으로 끝없이 늘어나는 것은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "point",
+    "ko": "점"
+   },
+   {
+    "en": "line",
+    "ko": "직선"
+   },
+   {
+    "en": "line segment",
+    "ko": "선분"
+   },
+   {
+    "en": "right angle",
+    "ko": "직각"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "A line has no ends.",
+   "ko": "직선은 끝이 없어요."
+  }
+ },
+ {
+  "id": "lines-angles-3",
+  "unitId": "lines-angles",
+  "termId": "point",
+  "question": {
+   "en": "What is “점” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “점”"
+  },
+  "choices": [
+   {
+    "en": "line segment",
+    "ko": "line segment"
+   },
+   {
+    "en": "line",
+    "ko": "line"
+   },
+   {
+    "en": "point",
+    "ko": "point"
+   },
+   {
+    "en": "acute angle",
+    "ko": "acute angle"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A point shows an exact spot. It has no size.",
+   "ko": "점은 정확한 위치를 나타내요. 크기는 없어요."
+  }
+ },
+ {
+  "id": "lines-angles-4",
+  "unitId": "lines-angles",
+  "termId": "line-segment",
+  "question": {
+   "en": "What is “선분” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “선분”"
+  },
+  "choices": [
+   {
+    "en": "obtuse angle",
+    "ko": "obtuse angle"
+   },
+   {
+    "en": "acute angle",
+    "ko": "acute angle"
+   },
+   {
+    "en": "right angle",
+    "ko": "right angle"
+   },
+   {
+    "en": "line segment",
+    "ko": "line segment"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "A line segment is a straight path between two points.",
+   "ko": "선분은 두 점을 곧게 이은 선이에요."
+  }
+ },
+ {
+  "id": "triangles-quadrilaterals-1",
+  "unitId": "triangles-quadrilaterals",
+  "termId": "square",
+  "question": {
+   "en": "Which statement is true?",
+   "ko": "맞는 말은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "Every triangle is a quadrilateral.",
+    "ko": "모든 삼각형은 사각형이에요."
+   },
+   {
+    "en": "Every rectangle is a square.",
+    "ko": "모든 직사각형은 정사각형이에요."
+   },
+   {
+    "en": "Every square is a rectangle.",
+    "ko": "모든 정사각형은 직사각형이에요."
+   },
+   {
+    "en": "Every rhombus is a square.",
+    "ko": "모든 마름모는 정사각형이에요."
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A square has four right angles, so it is a rectangle.",
+   "ko": "정사각형은 네 각이 모두 직각이라서 직사각형이에요."
+  }
+ },
+ {
+  "id": "triangles-quadrilaterals-2",
+  "unitId": "triangles-quadrilaterals",
+  "termId": "equilateral-triangle",
+  "question": {
+   "en": "How big is each angle in an equilateral triangle?",
+   "ko": "정삼각형의 한 각은 몇 도인가요?"
+  },
+  "choices": [
+   {
+    "en": "90°",
+    "ko": "90°"
+   },
+   {
+    "en": "120°",
+    "ko": "120°"
+   },
+   {
+    "en": "60°",
+    "ko": "60°"
+   },
+   {
+    "en": "45°",
+    "ko": "45°"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "180° ÷ 3 = 60°.",
+   "ko": "180° ÷ 3 = 60°예요."
+  }
+ },
+ {
+  "id": "triangles-quadrilaterals-3",
+  "unitId": "triangles-quadrilaterals",
+  "termId": "triangle",
+  "question": {
+   "en": "What is “삼각형” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “삼각형”"
+  },
+  "choices": [
+   {
+    "en": "equilateral triangle",
+    "ko": "equilateral triangle"
+   },
+   {
+    "en": "parallelogram",
+    "ko": "parallelogram"
+   },
+   {
+    "en": "quadrilateral",
+    "ko": "quadrilateral"
+   },
+   {
+    "en": "triangle",
+    "ko": "triangle"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "A triangle is a closed shape with three straight sides.",
+   "ko": "삼각형은 선분 세 개로 둘러싸인 도형이에요."
+  }
+ },
+ {
+  "id": "triangles-quadrilaterals-4",
+  "unitId": "triangles-quadrilaterals",
+  "termId": "isosceles-triangle",
+  "question": {
+   "en": "What is “이등변삼각형” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “이등변삼각형”"
+  },
+  "choices": [
+   {
+    "en": "isosceles triangle",
+    "ko": "isosceles triangle"
+   },
+   {
+    "en": "trapezoid",
+    "ko": "trapezoid"
+   },
+   {
+    "en": "rectangle",
+    "ko": "rectangle"
+   },
+   {
+    "en": "square",
+    "ko": "square"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "An isosceles triangle has at least two equal sides.",
+   "ko": "이등변삼각형은 두 변의 길이가 같은 삼각형이에요."
+  }
+ },
+ {
+  "id": "polygons-symmetry-1",
+  "unitId": "polygons-symmetry",
+  "termId": "perimeter",
+  "question": {
+   "en": "A square has sides of 5 cm. What is its perimeter?",
+   "ko": "한 변이 5 cm인 정사각형의 둘레는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "15 cm",
+    "ko": "15 cm"
+   },
+   {
+    "en": "10 cm",
+    "ko": "10 cm"
+   },
+   {
+    "en": "25 cm",
+    "ko": "25 cm"
+   },
+   {
+    "en": "20 cm",
+    "ko": "20 cm"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "Add four sides: 5 × 4 = 20.",
+   "ko": "네 변을 더하면 5 × 4 = 20이에요."
+  }
+ },
+ {
+  "id": "polygons-symmetry-2",
+  "unitId": "polygons-symmetry",
+  "termId": "line-symmetry",
+  "question": {
+   "en": "How many lines of symmetry does a square have?",
+   "ko": "정사각형의 대칭축은 몇 개인가요?"
+  },
+  "choices": [
+   {
+    "en": "4",
+    "ko": "4"
+   },
+   {
+    "en": "8",
+    "ko": "8"
+   },
+   {
+    "en": "1",
+    "ko": "1"
+   },
+   {
+    "en": "2",
+    "ko": "2"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "Two go through the sides and two go through the corners.",
+   "ko": "변의 가운데를 지나는 것이 2개, 꼭짓점을 지나는 것이 2개예요."
+  }
+ },
+ {
+  "id": "polygons-symmetry-3",
+  "unitId": "polygons-symmetry",
+  "termId": "polygon",
+  "question": {
+   "en": "What is “다각형” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “다각형”"
+  },
+  "choices": [
+   {
+    "en": "polygon",
+    "ko": "polygon"
+   },
+   {
+    "en": "line symmetry",
+    "ko": "line symmetry"
+   },
+   {
+    "en": "area",
+    "ko": "area"
+   },
+   {
+    "en": "perimeter",
+    "ko": "perimeter"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "A polygon is a closed flat shape with straight sides.",
+   "ko": "다각형은 선분으로만 둘러싸인 평면도형이에요."
+  }
+ },
+ {
+  "id": "polygons-symmetry-4",
+  "unitId": "polygons-symmetry",
+  "termId": "regular-polygon",
+  "question": {
+   "en": "What is “정다각형” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “정다각형”"
+  },
+  "choices": [
+   {
+    "en": "area",
+    "ko": "area"
+   },
+   {
+    "en": "perimeter",
+    "ko": "perimeter"
+   },
+   {
+    "en": "regular polygon",
+    "ko": "regular polygon"
+   },
+   {
+    "en": "line symmetry",
+    "ko": "line symmetry"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A regular polygon has equal sides and equal angles.",
+   "ko": "정다각형은 변의 길이와 각의 크기가 모두 같은 다각형이에요."
+  }
+ },
+ {
+  "id": "area-solids-1",
+  "unitId": "area-solids",
+  "termId": "base",
+  "question": {
+   "en": "A triangle has a base of 6 cm and a height of 4 cm. What is its area?",
+   "ko": "밑변이 6 cm, 높이가 4 cm인 삼각형의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "12 cm²",
+    "ko": "12 cm²"
+   },
+   {
+    "en": "24 cm²",
+    "ko": "24 cm²"
+   },
+   {
+    "en": "10 cm²",
+    "ko": "10 cm²"
+   },
+   {
+    "en": "20 cm²",
+    "ko": "20 cm²"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "6 × 4 ÷ 2 = 12.",
+   "ko": "6 × 4 ÷ 2 = 12예요."
+  }
+ },
+ {
+  "id": "area-solids-2",
+  "unitId": "area-solids",
+  "termId": "net",
+  "question": {
+   "en": "How many squares are in the net of a cube?",
+   "ko": "정육면체의 전개도에는 정사각형이 몇 개 있나요?"
+  },
+  "choices": [
+   {
+    "en": "6",
+    "ko": "6"
+   },
+   {
+    "en": "8",
+    "ko": "8"
+   },
+   {
+    "en": "12",
+    "ko": "12"
+   },
+   {
+    "en": "4",
+    "ko": "4"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "A cube has six faces.",
+   "ko": "정육면체는 면이 여섯 개예요."
+  }
+ },
+ {
+  "id": "area-solids-3",
+  "unitId": "area-solids",
+  "termId": "height",
+  "question": {
+   "en": "What is “높이” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “높이”"
+  },
+  "choices": [
+   {
+    "en": "height",
+    "ko": "height"
+   },
+   {
+    "en": "base (of a flat shape)",
+    "ko": "base (of a flat shape)"
+   },
+   {
+    "en": "pyramid",
+    "ko": "pyramid"
+   },
+   {
+    "en": "prism",
+    "ko": "prism"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "Height is the perpendicular distance from the base to the opposite side or point.",
+   "ko": "높이는 밑변에서 마주 보는 변이나 꼭짓점까지 수직으로 잰 거리예요."
+  }
+ },
+ {
+  "id": "area-solids-4",
+  "unitId": "area-solids",
+  "termId": "prism",
+  "question": {
+   "en": "What is “각기둥” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “각기둥”"
+  },
+  "choices": [
+   {
+    "en": "volume",
+    "ko": "volume"
+   },
+   {
+    "en": "pyramid",
+    "ko": "pyramid"
+   },
+   {
+    "en": "prism",
+    "ko": "prism"
+   },
+   {
+    "en": "surface area",
+    "ko": "surface area"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A prism is a solid with two parallel, matching polygon bases.",
+   "ko": "각기둥은 평행하고 합동인 두 다각형을 밑면으로 하는 입체도형이에요."
+  }
+ },
+ {
+  "id": "circles-1",
+  "unitId": "circles",
+  "termId": "radius",
+  "question": {
+   "en": "The diameter is 14 cm. What is the radius?",
+   "ko": "지름이 14 cm이면 반지름은 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "28 cm",
+    "ko": "28 cm"
+   },
+   {
+    "en": "14 cm",
+    "ko": "14 cm"
+   },
+   {
+    "en": "3.14 cm",
+    "ko": "3.14 cm"
+   },
+   {
+    "en": "7 cm",
+    "ko": "7 cm"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "The radius is half of the diameter.",
+   "ko": "반지름은 지름의 절반이에요."
+  }
+ },
+ {
+  "id": "circles-2",
+  "unitId": "circles",
+  "termId": "pi",
+  "question": {
+   "en": "What do you get when you divide the circumference by the diameter?",
+   "ko": "원주를 지름으로 나누면 무엇이 나오나요?"
+  },
+  "choices": [
+   {
+    "en": "pi",
+    "ko": "원주율"
+   },
+   {
+    "en": "angle",
+    "ko": "각"
+   },
+   {
+    "en": "radius",
+    "ko": "반지름"
+   },
+   {
+    "en": "area",
+    "ko": "넓이"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "This number is about 3.14 for every circle.",
+   "ko": "이 값은 모든 원에서 약 3.14예요."
+  }
+ },
+ {
+  "id": "circles-3",
+  "unitId": "circles",
+  "termId": "circle",
+  "question": {
+   "en": "What is “원” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “원”"
+  },
+  "choices": [
+   {
+    "en": "pi (π)",
+    "ko": "pi (π)"
+   },
+   {
+    "en": "circle",
+    "ko": "circle"
+   },
+   {
+    "en": "circumference",
+    "ko": "circumference"
+   },
+   {
+    "en": "radius",
+    "ko": "radius"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "A circle is all the points in a plane that are the same distance from the center.",
+   "ko": "원은 평면에서 한 점으로부터 같은 거리에 있는 점들로 이루어진 도형이에요."
+  }
+ },
+ {
+  "id": "circles-4",
+  "unitId": "circles",
+  "termId": "diameter",
+  "question": {
+   "en": "What is “지름” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “지름”"
+  },
+  "choices": [
+   {
+    "en": "diameter",
+    "ko": "diameter"
+   },
+   {
+    "en": "pi (π)",
+    "ko": "pi (π)"
+   },
+   {
+    "en": "radius",
+    "ko": "radius"
+   },
+   {
+    "en": "circle",
+    "ko": "circle"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "A diameter goes across the circle through the center.",
+   "ko": "지름은 원의 중심을 지나 원 위의 두 점을 이은 선분의 길이예요."
+  }
+ },
+ {
+  "id": "angle-pairs-scale-1",
+  "unitId": "angle-pairs-scale",
+  "termId": "supplementary-angles",
+  "question": {
+   "en": "Two angles are supplementary. One is 110°. What is the other?",
+   "ko": "두 각은 서로 보각이에요. 하나가 110°이면 다른 하나는 몇 도인가요?"
+  },
+  "choices": [
+   {
+    "en": "110°",
+    "ko": "110°"
+   },
+   {
+    "en": "70°",
+    "ko": "70°"
+   },
+   {
+    "en": "250°",
+    "ko": "250°"
+   },
+   {
+    "en": "20°",
+    "ko": "20°"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "180° − 110° = 70°.",
+   "ko": "180° − 110° = 70°예요."
+  }
+ },
+ {
+  "id": "angle-pairs-scale-2",
+  "unitId": "angle-pairs-scale",
+  "termId": "scale",
+  "question": {
+   "en": "On a map, 1 cm means 5 km. What does 4 cm mean?",
+   "ko": "지도에서 1 cm가 5 km를 나타내면 4 cm는 얼마를 나타내나요?"
+  },
+  "choices": [
+   {
+    "en": "54 km",
+    "ko": "54 km"
+   },
+   {
+    "en": "9 km",
+    "ko": "9 km"
+   },
+   {
+    "en": "4 km",
+    "ko": "4 km"
+   },
+   {
+    "en": "20 km",
+    "ko": "20 km"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "4 × 5 = 20.",
+   "ko": "4 × 5 = 20이에요."
+  }
+ },
+ {
+  "id": "angle-pairs-scale-3",
+  "unitId": "angle-pairs-scale",
+  "termId": "vertical-angles",
+  "question": {
+   "en": "What is “맞꼭지각” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “맞꼭지각”"
+  },
+  "choices": [
+   {
+    "en": "supplementary angles",
+    "ko": "supplementary angles"
+   },
+   {
+    "en": "vertical angles",
+    "ko": "vertical angles"
+   },
+   {
+    "en": "scale",
+    "ko": "scale"
+   },
+   {
+    "en": "coordinate plane",
+    "ko": "coordinate plane"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "Vertical angles are across from each other where two lines cross. They are equal.",
+   "ko": "맞꼭지각은 두 직선이 만날 때 서로 마주 보는 각이에요. 크기가 같아요."
+  }
+ },
+ {
+  "id": "angle-pairs-scale-4",
+  "unitId": "angle-pairs-scale",
+  "termId": "complementary-angles",
+  "question": {
+   "en": "What is “여각” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “여각”"
+  },
+  "choices": [
+   {
+    "en": "supplementary angles",
+    "ko": "supplementary angles"
+   },
+   {
+    "en": "scale",
+    "ko": "scale"
+   },
+   {
+    "en": "complementary angles",
+    "ko": "complementary angles"
+   },
+   {
+    "en": "coordinate plane",
+    "ko": "coordinate plane"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "Two angles are complementary when they add up to 90°.",
+   "ko": "두 각의 크기를 더해 90°가 되면 서로 여각이에요."
+  }
+ },
+ {
+  "id": "transformations-1",
+  "unitId": "transformations",
+  "termId": "reflection",
+  "question": {
+   "en": "Which move flips a figure over a line?",
+   "ko": "한 직선을 기준으로 도형을 뒤집는 이동은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "rotation",
+    "ko": "회전이동"
+   },
+   {
+    "en": "similarity",
+    "ko": "닮음"
+   },
+   {
+    "en": "reflection",
+    "ko": "대칭이동"
+   },
+   {
+    "en": "translation",
+    "ko": "평행이동"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A reflection works like a mirror.",
+   "ko": "대칭이동은 거울에 비친 것과 같아요."
+  }
+ },
+ {
+  "id": "transformations-2",
+  "unitId": "transformations",
+  "termId": "similarity",
+  "question": {
+   "en": "Which figures are always similar?",
+   "ko": "항상 닮음인 도형은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "two triangles",
+    "ko": "두 삼각형"
+   },
+   {
+    "en": "two squares",
+    "ko": "두 정사각형"
+   },
+   {
+    "en": "two rhombuses",
+    "ko": "두 마름모"
+   },
+   {
+    "en": "two rectangles",
+    "ko": "두 직사각형"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "All squares have the same shape.",
+   "ko": "정사각형은 모두 모양이 같아요."
+  }
+ },
+ {
+  "id": "transformations-3",
+  "unitId": "transformations",
+  "termId": "translation",
+  "question": {
+   "en": "What is “평행이동” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “평행이동”"
+  },
+  "choices": [
+   {
+    "en": "similarity",
+    "ko": "similarity"
+   },
+   {
+    "en": "congruence",
+    "ko": "congruence"
+   },
+   {
+    "en": "reflection",
+    "ko": "reflection"
+   },
+   {
+    "en": "translation",
+    "ko": "translation"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "A translation slides a figure without turning or flipping it.",
+   "ko": "평행이동은 도형을 돌리거나 뒤집지 않고 일정한 방향으로 옮기는 거예요."
+  }
+ },
+ {
+  "id": "transformations-4",
+  "unitId": "transformations",
+  "termId": "rotation",
+  "question": {
+   "en": "What is “회전이동” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “회전이동”"
+  },
+  "choices": [
+   {
+    "en": "translation",
+    "ko": "translation"
+   },
+   {
+    "en": "rotation",
+    "ko": "rotation"
+   },
+   {
+    "en": "similarity",
+    "ko": "similarity"
+   },
+   {
+    "en": "reflection",
+    "ko": "reflection"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "A rotation turns a figure around a point.",
+   "ko": "회전이동은 한 점을 중심으로 도형을 돌리는 거예요."
+  }
+ },
+ {
+  "id": "parallel-lines-angles-1",
+  "unitId": "parallel-lines-angles",
+  "termId": "interior-angle",
+  "question": {
+   "en": "What is the sum of the interior angles of a hexagon?",
+   "ko": "육각형의 내각의 합은 몇 도인가요?"
+  },
+  "choices": [
+   {
+    "en": "360°",
+    "ko": "360°"
+   },
+   {
+    "en": "1080°",
+    "ko": "1080°"
+   },
+   {
+    "en": "720°",
+    "ko": "720°"
+   },
+   {
+    "en": "540°",
+    "ko": "540°"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "(6 − 2) × 180° = 720°.",
+   "ko": "(6 − 2) × 180° = 720°예요."
+  }
+ },
+ {
+  "id": "parallel-lines-angles-2",
+  "unitId": "parallel-lines-angles",
+  "termId": "corresponding-angles",
+  "question": {
+   "en": "Two parallel lines are crossed by a line. One angle is 65°. What is its corresponding angle?",
+   "ko": "평행한 두 직선이 다른 직선과 만나요. 한 각이 65°이면 그 동위각은 몇 도인가요?"
+  },
+  "choices": [
+   {
+    "en": "115°",
+    "ko": "115°"
+   },
+   {
+    "en": "130°",
+    "ko": "130°"
+   },
+   {
+    "en": "25°",
+    "ko": "25°"
+   },
+   {
+    "en": "65°",
+    "ko": "65°"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "Corresponding angles are equal when the lines are parallel.",
+   "ko": "두 직선이 평행하면 동위각의 크기는 같아요."
+  }
+ },
+ {
+  "id": "parallel-lines-angles-3",
+  "unitId": "parallel-lines-angles",
+  "termId": "alternate-interior-angles",
+  "question": {
+   "en": "What is “엇각” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “엇각”"
+  },
+  "choices": [
+   {
+    "en": "alternate interior angles",
+    "ko": "alternate interior angles"
+   },
+   {
+    "en": "interior angle",
+    "ko": "interior angle"
+   },
+   {
+    "en": "exterior angle",
+    "ko": "exterior angle"
+   },
+   {
+    "en": "corresponding angles",
+    "ko": "corresponding angles"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "Alternate interior angles are between two lines, on opposite sides of the line that crosses them.",
+   "ko": "엇각은 두 직선 사이에서 서로 엇갈린 위치에 있는 각이에요."
+  }
+ },
+ {
+  "id": "parallel-lines-angles-4",
+  "unitId": "parallel-lines-angles",
+  "termId": "exterior-angle",
+  "question": {
+   "en": "What is “외각” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “외각”"
+  },
+  "choices": [
+   {
+    "en": "alternate interior angles",
+    "ko": "alternate interior angles"
+   },
+   {
+    "en": "corresponding angles",
+    "ko": "corresponding angles"
+   },
+   {
+    "en": "exterior angle",
+    "ko": "exterior angle"
+   },
+   {
+    "en": "interior angle",
+    "ko": "interior angle"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "An exterior angle is between one side of a polygon and the next side made longer.",
+   "ko": "외각은 다각형의 한 변과 이웃한 변의 연장선이 이루는 각이에요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-1",
+  "unitId": "pythagoras-round-solids",
+  "termId": "pythagorean-theorem",
+  "question": {
+   "en": "The two shorter sides of a right triangle are 5 and 12. How long is the hypotenuse?",
+   "ko": "직각을 낀 두 변이 5와 12인 직각삼각형의 빗변은 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "60",
+    "ko": "60"
+   },
+   {
+    "en": "7",
+    "ko": "7"
+   },
+   {
+    "en": "17",
+    "ko": "17"
+   },
+   {
+    "en": "13",
+    "ko": "13"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "25 + 144 = 169, and 13² = 169.",
+   "ko": "25 + 144 = 169이고 13² = 169예요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-2",
+  "unitId": "pythagoras-round-solids",
+  "termId": "cone",
+  "question": {
+   "en": "A cylinder has a volume of 90 cm³. What is the volume of a cone with the same base and height?",
+   "ko": "원기둥의 부피가 90 cm³예요. 밑면과 높이가 같은 원뿔의 부피는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "45 cm³",
+    "ko": "45 cm³"
+   },
+   {
+    "en": "30 cm³",
+    "ko": "30 cm³"
+   },
+   {
+    "en": "60 cm³",
+    "ko": "60 cm³"
+   },
+   {
+    "en": "270 cm³",
+    "ko": "270 cm³"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "The cone has 1/3 of the volume.",
+   "ko": "원뿔의 부피는 원기둥의 1/3이에요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-3",
+  "unitId": "pythagoras-round-solids",
+  "termId": "right-triangle",
+  "question": {
+   "en": "What is “직각삼각형” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “직각삼각형”"
+  },
+  "choices": [
+   {
+    "en": "sphere",
+    "ko": "sphere"
+   },
+   {
+    "en": "Pythagorean theorem",
+    "ko": "Pythagorean theorem"
+   },
+   {
+    "en": "right triangle",
+    "ko": "right triangle"
+   },
+   {
+    "en": "hypotenuse",
+    "ko": "hypotenuse"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "A right triangle has one right angle.",
+   "ko": "직각삼각형은 한 각이 직각인 삼각형이에요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-4",
+  "unitId": "pythagoras-round-solids",
+  "termId": "hypotenuse",
+  "question": {
+   "en": "What is “빗변” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “빗변”"
+  },
+  "choices": [
+   {
+    "en": "right triangle",
+    "ko": "right triangle"
+   },
+   {
+    "en": "hypotenuse",
+    "ko": "hypotenuse"
+   },
+   {
+    "en": "Pythagorean theorem",
+    "ko": "Pythagorean theorem"
+   },
+   {
+    "en": "sphere",
+    "ko": "sphere"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "The hypotenuse is the side across from the right angle.",
+   "ko": "빗변은 직각삼각형에서 직각과 마주 보는 변이에요."
+  }
+ },
+ {
+  "id": "proof-congruence-1",
+  "unitId": "proof-congruence",
+  "termId": "congruence-criteria",
+  "question": {
+   "en": "Which one does NOT always prove that two triangles are congruent?",
+   "ko": "두 삼각형이 합동임을 항상 보여 주지는 못하는 것은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "SSA",
+    "ko": "SSA"
+   },
+   {
+    "en": "SAS",
+    "ko": "SAS"
+   },
+   {
+    "en": "ASA",
+    "ko": "ASA"
+   },
+   {
+    "en": "SSS",
+    "ko": "SSS"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "With SSA, two different triangles can be possible.",
+   "ko": "SSA로는 서로 다른 삼각형 두 개가 나올 수 있어요."
+  }
+ },
+ {
+  "id": "proof-congruence-2",
+  "unitId": "proof-congruence",
+  "termId": "construction",
+  "question": {
+   "en": "Which tools do you use for a construction?",
+   "ko": "작도할 때 쓰는 도구는 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "calculator and ruler",
+    "ko": "계산기와 눈금 있는 자"
+   },
+   {
+    "en": "protractor and ruler",
+    "ko": "각도기와 눈금 있는 자"
+   },
+   {
+    "en": "scissors and tape",
+    "ko": "가위와 테이프"
+   },
+   {
+    "en": "compass and straightedge",
+    "ko": "컴퍼스와 눈금 없는 자"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "You do not measure with numbers in a construction.",
+   "ko": "작도에서는 눈금으로 길이를 재지 않아요."
+  }
+ },
+ {
+  "id": "proof-congruence-3",
+  "unitId": "proof-congruence",
+  "termId": "proof",
+  "question": {
+   "en": "What is “증명” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “증명”"
+  },
+  "choices": [
+   {
+    "en": "construction",
+    "ko": "construction"
+   },
+   {
+    "en": "proof",
+    "ko": "proof"
+   },
+   {
+    "en": "triangle congruence criteria",
+    "ko": "triangle congruence criteria"
+   },
+   {
+    "en": "theorem",
+    "ko": "theorem"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "A proof uses facts and logic to show that a statement is always true.",
+   "ko": "증명은 이미 아는 사실과 논리로 어떤 말이 항상 참임을 밝히는 거예요."
+  }
+ },
+ {
+  "id": "proof-congruence-4",
+  "unitId": "proof-congruence",
+  "termId": "theorem",
+  "question": {
+   "en": "What is “정리” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “정리”"
+  },
+  "choices": [
+   {
+    "en": "triangle congruence criteria",
+    "ko": "triangle congruence criteria"
+   },
+   {
+    "en": "construction",
+    "ko": "construction"
+   },
+   {
+    "en": "proof",
+    "ko": "proof"
+   },
+   {
+    "en": "theorem",
+    "ko": "theorem"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "A theorem is an important statement that has been proved.",
+   "ko": "정리는 증명된 명제 가운데 중요한 것이에요."
+  }
+ },
+ {
+  "id": "similarity-trigonometry-1",
+  "unitId": "similarity-trigonometry",
+  "termId": "scale-factor",
+  "question": {
+   "en": "A figure is made 3 times as long. How many times as large is its area?",
+   "ko": "도형의 길이를 모두 3배로 늘리면 넓이는 몇 배가 되나요?"
+  },
+  "choices": [
+   {
+    "en": "27",
+    "ko": "27"
+   },
+   {
+    "en": "3",
+    "ko": "3"
+   },
+   {
+    "en": "9",
+    "ko": "9"
+   },
+   {
+    "en": "6",
+    "ko": "6"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "3 × 3 = 9.",
+   "ko": "3 × 3 = 9예요."
+  }
+ },
+ {
+  "id": "similarity-trigonometry-2",
+  "unitId": "similarity-trigonometry",
+  "termId": "circumcenter",
+  "question": {
+   "en": "Which point is the same distance from all three vertices?",
+   "ko": "세 꼭짓점에서 같은 거리에 있는 점은 무엇인가요?"
+  },
+  "choices": [
+   {
+    "en": "midpoint of one side",
+    "ko": "한 변의 중점"
+   },
+   {
+    "en": "centroid",
+    "ko": "무게중심"
+   },
+   {
+    "en": "circumcenter",
+    "ko": "외심"
+   },
+   {
+    "en": "incenter",
+    "ko": "내심"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "It is the center of the circle through the vertices.",
+   "ko": "세 꼭짓점을 지나는 원의 중심이에요."
+  }
+ },
+ {
+  "id": "similarity-trigonometry-3",
+  "unitId": "similarity-trigonometry",
+  "termId": "trigonometric-ratio",
+  "question": {
+   "en": "What is “삼각비” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “삼각비”"
+  },
+  "choices": [
+   {
+    "en": "trigonometric ratio",
+    "ko": "trigonometric ratio"
+   },
+   {
+    "en": "incenter",
+    "ko": "incenter"
+   },
+   {
+    "en": "centroid",
+    "ko": "centroid"
+   },
+   {
+    "en": "circumcenter",
+    "ko": "circumcenter"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "A trigonometric ratio compares two sides of a right triangle. Sine, cosine, and tangent are examples.",
+   "ko": "삼각비는 직각삼각형에서 두 변의 길이의 비예요. 사인, 코사인, 탄젠트가 있어요."
+  }
+ },
+ {
+  "id": "similarity-trigonometry-4",
+  "unitId": "similarity-trigonometry",
+  "termId": "incenter",
+  "question": {
+   "en": "What is “내심” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “내심”"
+  },
+  "choices": [
+   {
+    "en": "trigonometric ratio",
+    "ko": "trigonometric ratio"
+   },
+   {
+    "en": "scale factor (similarity ratio)",
+    "ko": "scale factor (similarity ratio)"
+   },
+   {
+    "en": "centroid",
+    "ko": "centroid"
+   },
+   {
+    "en": "incenter",
+    "ko": "incenter"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "The incenter is where the three angle bisectors of a triangle meet. It is the center of the circle that touches all three sides from inside.",
+   "ko": "내심은 삼각형 세 내각의 이등분선이 만나는 점이에요. 안쪽에서 세 변에 닿는 원의 중심이에요."
+  }
+ },
+ {
+  "id": "circle-theorems-polyhedra-1",
+  "unitId": "circle-theorems-polyhedra",
+  "termId": "inscribed-angle",
+  "question": {
+   "en": "A central angle is 80°. What is the inscribed angle for the same arc?",
+   "ko": "중심각이 80°이면 같은 호에 대한 원주각은 몇 도인가요?"
+  },
+  "choices": [
+   {
+    "en": "100°",
+    "ko": "100°"
+   },
+   {
+    "en": "40°",
+    "ko": "40°"
+   },
+   {
+    "en": "80°",
+    "ko": "80°"
+   },
+   {
+    "en": "160°",
+    "ko": "160°"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "The inscribed angle is half of the central angle.",
+   "ko": "원주각은 중심각의 절반이에요."
+  }
+ },
+ {
+  "id": "circle-theorems-polyhedra-2",
+  "unitId": "circle-theorems-polyhedra",
+  "termId": "regular-polyhedron",
+  "question": {
+   "en": "How many convex regular polyhedra are there?",
+   "ko": "볼록한 정다면체는 모두 몇 가지인가요?"
+  },
+  "choices": [
+   {
+    "en": "6",
+    "ko": "6"
+   },
+   {
+    "en": "5",
+    "ko": "5"
+   },
+   {
+    "en": "4",
+    "ko": "4"
+   },
+   {
+    "en": "20",
+    "ko": "20"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "They have 4, 6, 8, 12, or 20 faces.",
+   "ko": "면이 4개, 6개, 8개, 12개, 20개인 것이 있어요."
+  }
+ },
+ {
+  "id": "circle-theorems-polyhedra-3",
+  "unitId": "circle-theorems-polyhedra",
+  "termId": "arc",
+  "question": {
+   "en": "What is “호” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “호”"
+  },
+  "choices": [
+   {
+    "en": "sector",
+    "ko": "sector"
+   },
+   {
+    "en": "arc",
+    "ko": "arc"
+   },
+   {
+    "en": "inscribed angle",
+    "ko": "inscribed angle"
+   },
+   {
+    "en": "central angle",
+    "ko": "central angle"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "An arc is a part of a circle between two points.",
+   "ko": "호는 원 위의 두 점 사이에 있는 원의 일부분이에요."
+  }
+ },
+ {
+  "id": "circle-theorems-polyhedra-4",
+  "unitId": "circle-theorems-polyhedra",
+  "termId": "chord",
+  "question": {
+   "en": "What is “현” in English?",
+   "ko": "이 말은 영어로 무엇인가요? “현”"
+  },
+  "choices": [
+   {
+    "en": "chord",
+    "ko": "chord"
+   },
+   {
+    "en": "sector",
+    "ko": "sector"
+   },
+   {
+    "en": "inscribed angle",
+    "ko": "inscribed angle"
+   },
+   {
+    "en": "arc",
+    "ko": "arc"
+   }
+  ],
+  "answerIndex": 0,
+  "explanation": {
+   "en": "A chord is a segment that joins two points on a circle.",
+   "ko": "현은 원 위의 두 점을 이은 선분이에요."
+  }
+ },
+ {
+  "id": "polygons-symmetry-5",
+  "unitId": "polygons-symmetry",
+  "termId": "area",
+  "question": {
+   "en": "A rectangle is 6 cm long and 4 cm wide. What is its area?",
+   "ko": "가로 6 cm, 세로 4 cm인 직사각형의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "10 cm²",
+    "ko": "10 cm²"
+   },
+   {
+    "en": "20 cm²",
+    "ko": "20 cm²"
+   },
+   {
+    "en": "24 cm²",
+    "ko": "24 cm²"
+   },
+   {
+    "en": "48 cm²",
+    "ko": "48 cm²"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "6 × 4 = 24.",
+   "ko": "6 × 4 = 24예요."
+  }
+ },
+ {
+  "id": "area-solids-5",
+  "unitId": "area-solids",
+  "termId": "base",
+  "question": {
+   "en": "A parallelogram has a base of 7 cm and a height of 4 cm. What is its area?",
+   "ko": "밑변 7 cm, 높이 4 cm인 평행사변형의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "11 cm²",
+    "ko": "11 cm²"
+   },
+   {
+    "en": "14 cm²",
+    "ko": "14 cm²"
+   },
+   {
+    "en": "22 cm²",
+    "ko": "22 cm²"
+   },
+   {
+    "en": "28 cm²",
+    "ko": "28 cm²"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "Base × height = 7 × 4 = 28.",
+   "ko": "밑변 × 높이 = 7 × 4 = 28이에요."
+  }
+ },
+ {
+  "id": "area-solids-6",
+  "unitId": "area-solids",
+  "termId": "height",
+  "question": {
+   "en": "A trapezoid has bases of 4 cm and 6 cm and a height of 3 cm. What is its area?",
+   "ko": "윗변 4 cm, 아랫변 6 cm, 높이 3 cm인 사다리꼴의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "13 cm²",
+    "ko": "13 cm²"
+   },
+   {
+    "en": "15 cm²",
+    "ko": "15 cm²"
+   },
+   {
+    "en": "30 cm²",
+    "ko": "30 cm²"
+   },
+   {
+    "en": "72 cm²",
+    "ko": "72 cm²"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "(4 + 6) × 3 ÷ 2 = 15.",
+   "ko": "(4 + 6) × 3 ÷ 2 = 15예요."
+  }
+ },
+ {
+  "id": "area-solids-7",
+  "unitId": "area-solids",
+  "termId": "surface-area",
+  "question": {
+   "en": "A cube has edges of 3 cm. What is its surface area?",
+   "ko": "한 모서리가 3 cm인 정육면체의 겉넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "9 cm²",
+    "ko": "9 cm²"
+   },
+   {
+    "en": "27 cm²",
+    "ko": "27 cm²"
+   },
+   {
+    "en": "36 cm²",
+    "ko": "36 cm²"
+   },
+   {
+    "en": "54 cm²",
+    "ko": "54 cm²"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "Each face is 9 cm², and 6 × 9 = 54.",
+   "ko": "한 면이 9 cm²이고 6 × 9 = 54예요."
+  }
+ },
+ {
+  "id": "area-solids-8",
+  "unitId": "area-solids",
+  "termId": "volume",
+  "question": {
+   "en": "A box is 5 cm long, 3 cm wide, and 2 cm tall. What is its volume?",
+   "ko": "가로 5 cm, 세로 3 cm, 높이 2 cm인 직육면체의 부피는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "10 cm³",
+    "ko": "10 cm³"
+   },
+   {
+    "en": "15 cm³",
+    "ko": "15 cm³"
+   },
+   {
+    "en": "30 cm³",
+    "ko": "30 cm³"
+   },
+   {
+    "en": "62 cm³",
+    "ko": "62 cm³"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "5 × 3 × 2 = 30.",
+   "ko": "5 × 3 × 2 = 30이에요."
+  }
+ },
+ {
+  "id": "area-solids-9",
+  "unitId": "area-solids",
+  "termId": "pyramid",
+  "question": {
+   "en": "A pyramid has a base area of 12 cm² and a height of 5 cm. What is its volume?",
+   "ko": "밑넓이 12 cm², 높이 5 cm인 각뿔의 부피는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "17 cm³",
+    "ko": "17 cm³"
+   },
+   {
+    "en": "20 cm³",
+    "ko": "20 cm³"
+   },
+   {
+    "en": "30 cm³",
+    "ko": "30 cm³"
+   },
+   {
+    "en": "60 cm³",
+    "ko": "60 cm³"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "12 × 5 ÷ 3 = 20.",
+   "ko": "12 × 5 ÷ 3 = 20이에요."
+  }
+ },
+ {
+  "id": "circles-5",
+  "unitId": "circles",
+  "termId": "pi",
+  "question": {
+   "en": "A circle has a radius of 5 cm. What is its area?",
+   "ko": "반지름이 5 cm인 원의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "5π cm²",
+    "ko": "5π cm²"
+   },
+   {
+    "en": "10π cm²",
+    "ko": "10π cm²"
+   },
+   {
+    "en": "20π cm²",
+    "ko": "20π cm²"
+   },
+   {
+    "en": "25π cm²",
+    "ko": "25π cm²"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "π × 5 × 5 = 25π.",
+   "ko": "π × 5 × 5 = 25π예요."
+  }
+ },
+ {
+  "id": "circles-6",
+  "unitId": "circles",
+  "termId": "circumference",
+  "question": {
+   "en": "A circle has a diameter of 10 cm. About how long is its circumference?",
+   "ko": "지름이 10 cm인 원의 원주는 약 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "13.1 cm",
+    "ko": "13.1 cm"
+   },
+   {
+    "en": "31.4 cm",
+    "ko": "31.4 cm"
+   },
+   {
+    "en": "62.8 cm",
+    "ko": "62.8 cm"
+   },
+   {
+    "en": "78.5 cm",
+    "ko": "78.5 cm"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "3.14 × 10 = 31.4.",
+   "ko": "3.14 × 10 = 31.4예요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-5",
+  "unitId": "pythagoras-round-solids",
+  "termId": "cylinder",
+  "question": {
+   "en": "A cylinder has a radius of 2 cm and a height of 5 cm. What is its volume?",
+   "ko": "반지름 2 cm, 높이 5 cm인 원기둥의 부피는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "10π cm³",
+    "ko": "10π cm³"
+   },
+   {
+    "en": "20π cm³",
+    "ko": "20π cm³"
+   },
+   {
+    "en": "28π cm³",
+    "ko": "28π cm³"
+   },
+   {
+    "en": "50π cm³",
+    "ko": "50π cm³"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "π × 2² × 5 = 20π.",
+   "ko": "π × 2² × 5 = 20π예요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-6",
+  "unitId": "pythagoras-round-solids",
+  "termId": "cylinder",
+  "question": {
+   "en": "You unfold a cylinder. What shape is the side?",
+   "ko": "원기둥을 펼치면 옆면은 어떤 모양인가요?"
+  },
+  "choices": [
+   {
+    "en": "a circle",
+    "ko": "원"
+   },
+   {
+    "en": "a triangle",
+    "ko": "삼각형"
+   },
+   {
+    "en": "a rectangle",
+    "ko": "직사각형"
+   },
+   {
+    "en": "a trapezoid",
+    "ko": "사다리꼴"
+   }
+  ],
+  "answerIndex": 2,
+  "explanation": {
+   "en": "The side opens into a rectangle. Its length is the circumference.",
+   "ko": "옆면은 직사각형이 돼요. 가로 길이는 원주와 같아요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-7",
+  "unitId": "pythagoras-round-solids",
+  "termId": "cone",
+  "question": {
+   "en": "A cone has a radius of 3 cm and a slant height of 4 cm. What is its surface area?",
+   "ko": "반지름 3 cm, 모선 4 cm인 원뿔의 겉넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "12π cm²",
+    "ko": "12π cm²"
+   },
+   {
+    "en": "21π cm²",
+    "ko": "21π cm²"
+   },
+   {
+    "en": "24π cm²",
+    "ko": "24π cm²"
+   },
+   {
+    "en": "36π cm²",
+    "ko": "36π cm²"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "π × 3² + π × 3 × 4 = 9π + 12π = 21π.",
+   "ko": "π × 3² + π × 3 × 4 = 9π + 12π = 21π예요."
+  }
+ },
+ {
+  "id": "pythagoras-round-solids-8",
+  "unitId": "pythagoras-round-solids",
+  "termId": "sphere",
+  "question": {
+   "en": "A sphere has a radius of 3 cm. What is its surface area?",
+   "ko": "반지름이 3 cm인 구의 겉넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "9π cm²",
+    "ko": "9π cm²"
+   },
+   {
+    "en": "12π cm²",
+    "ko": "12π cm²"
+   },
+   {
+    "en": "27π cm²",
+    "ko": "27π cm²"
+   },
+   {
+    "en": "36π cm²",
+    "ko": "36π cm²"
+   }
+  ],
+  "answerIndex": 3,
+  "explanation": {
+   "en": "4 × π × 3² = 36π.",
+   "ko": "4 × π × 3² = 36π예요."
+  }
+ },
+ {
+  "id": "circle-theorems-polyhedra-5",
+  "unitId": "circle-theorems-polyhedra",
+  "termId": "sector",
+  "question": {
+   "en": "A sector has a radius of 6 cm and a central angle of 60°. What is its area?",
+   "ko": "반지름 6 cm, 중심각 60°인 부채꼴의 넓이는 얼마인가요?"
+  },
+  "choices": [
+   {
+    "en": "2π cm²",
+    "ko": "2π cm²"
+   },
+   {
+    "en": "6π cm²",
+    "ko": "6π cm²"
+   },
+   {
+    "en": "12π cm²",
+    "ko": "12π cm²"
+   },
+   {
+    "en": "36π cm²",
+    "ko": "36π cm²"
+   }
+  ],
+  "answerIndex": 1,
+  "explanation": {
+   "en": "π × 36 × 60 ÷ 360 = 6π.",
+   "ko": "π × 36 × 60 ÷ 360 = 6π예요."
+  }
+ }
+]

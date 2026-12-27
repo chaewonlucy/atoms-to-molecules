@@ -1,0 +1,285 @@
+[
+ {
+  "moleculeId": "hydrogen",
+  "termIds": [
+   "line-segment"
+  ],
+  "text": {
+   "en": "Connect the two H atoms. You get one line segment.",
+   "ko": "수소 원자 두 개를 이으면 선분 하나가 돼요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "carbon-dioxide",
+  "termIds": [
+   "line",
+   "angle"
+  ],
+  "text": {
+   "en": "O, C, and O are in a straight line. The angle at C is 180°.",
+   "ko": "산소, 탄소, 산소가 한 직선 위에 있어요. 탄소에서 이루는 각은 180°예요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "hydrogen-cyanide",
+  "termIds": [
+   "line",
+   "angle"
+  ],
+  "text": {
+   "en": "H, C, and N are in a straight line, so the angle at C is 180°.",
+   "ko": "수소, 탄소, 질소가 한 직선 위에 있어요. 탄소에서 이루는 각은 180°예요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "acetylene",
+  "termIds": [
+   "line",
+   "angle"
+  ],
+  "text": {
+   "en": "All four atoms are in one straight line.",
+   "ko": "원자 네 개가 모두 한 직선 위에 있어요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "water",
+  "termIds": [
+   "obtuse-angle",
+   "isosceles-triangle",
+   "line-symmetry"
+  ],
+  "text": {
+   "en": "The angle at O is about 104.5°, so it is obtuse. The two O-H lengths are equal, so H, O, and H make an isosceles triangle.",
+   "ko": "산소에서 이루는 각은 약 104.5°로 둔각이에요. 산소와 두 수소 사이의 길이가 같아서 세 원자를 이으면 이등변삼각형이에요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "ozone",
+  "termIds": [
+   "obtuse-angle",
+   "isosceles-triangle"
+  ],
+  "text": {
+   "en": "Ozone is bent, not straight. Its angle is about 117°, which is obtuse.",
+   "ko": "오존은 곧지 않고 굽은 모양이에요. 각은 약 117°로 둔각이에요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "sulfur-dioxide",
+  "termIds": [
+   "obtuse-angle",
+   "isosceles-triangle"
+  ],
+  "text": {
+   "en": "The angle at S is about 119°, so it is obtuse. Joining the three atoms makes an isosceles triangle.",
+   "ko": "황에서 이루는 각은 약 119°로 둔각이에요. 세 원자를 이으면 이등변삼각형이에요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "ammonia",
+  "termIds": [
+   "pyramid",
+   "equilateral-triangle"
+  ],
+  "text": {
+   "en": "The three H atoms make an equilateral triangle. N sits above it, like the top of a short pyramid.",
+   "ko": "수소 세 개를 이으면 정삼각형이에요. 질소는 그 위에 있어서 낮은 삼각뿔의 꼭대기 같아요."
+  },
+  "accuracy": {
+   "en": "It is a triangular pyramid, but not a regular tetrahedron.",
+   "ko": "삼각뿔 모양이지만 정사면체는 아니에요."
+  }
+ },
+ {
+  "moleculeId": "methane",
+  "termIds": [
+   "regular-polyhedron",
+   "equilateral-triangle"
+  ],
+  "text": {
+   "en": "The four H atoms are the corners of a regular tetrahedron. C is at its center. The angle between two bonds is about 109.5°.",
+   "ko": "수소 네 개는 정사면체의 꼭짓점에 있고 탄소는 한가운데에 있어요. 두 결합이 이루는 각은 약 109.5°예요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "carbon-tetrachloride",
+  "termIds": [
+   "regular-polyhedron"
+  ],
+  "text": {
+   "en": "The four Cl atoms are the corners of a regular tetrahedron, with C at the center.",
+   "ko": "염소 네 개는 정사면체의 꼭짓점에 있고 탄소는 한가운데에 있어요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "chloroform",
+  "termIds": [
+   "regular-polyhedron",
+   "pyramid"
+  ],
+  "text": {
+   "en": "The atoms around C make a tetrahedron, but it is not regular. The C-H and C-Cl lengths are different.",
+   "ko": "탄소 둘레의 원자들은 사면체를 이루지만 정사면체는 아니에요. 수소까지의 길이와 염소까지의 길이가 달라요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "formaldehyde",
+  "termIds": [
+   "line-symmetry",
+   "isosceles-triangle"
+  ],
+  "text": {
+   "en": "All four atoms are in one plane. The line through C and O is a line of symmetry.",
+   "ko": "원자 네 개가 모두 한 평면에 있어요. 탄소와 산소를 지나는 직선이 대칭축이에요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "ethylene",
+  "termIds": [
+   "rectangle",
+   "line-symmetry"
+  ],
+  "text": {
+   "en": "All six atoms are in one plane. Join the four H atoms and you get a rectangle.",
+   "ko": "원자 여섯 개가 모두 한 평면에 있어요. 수소 네 개를 이으면 직사각형이 돼요."
+  },
+  "accuracy": {
+   "en": "This uses the centers of the atoms as points.",
+   "ko": "원자의 중심을 점으로 생각한 모양이에요."
+  }
+ },
+ {
+  "moleculeId": "benzene",
+  "termIds": [
+   "regular-polygon",
+   "interior-angle"
+  ],
+  "text": {
+   "en": "The six C atoms make a flat regular hexagon. Each angle is 120°.",
+   "ko": "탄소 여섯 개가 평평한 정육각형을 이뤄요. 각은 모두 120°예요."
+  },
+  "accuracy": {
+   "en": "The drawing shows single and double bonds, but the six C-C lengths are really equal.",
+   "ko": "그림에는 단일 결합과 이중 결합이 번갈아 있지만, 실제 탄소 사이의 길이는 모두 같아요."
+  }
+ },
+ {
+  "moleculeId": "cyclopropane",
+  "termIds": [
+   "equilateral-triangle"
+  ],
+  "text": {
+   "en": "The three C atoms make an equilateral triangle. Each angle is 60°.",
+   "ko": "탄소 세 개가 정삼각형을 이뤄요. 각은 모두 60°예요."
+  },
+  "accuracy": {
+   "en": "This is about the C atoms only. The H atoms are above and below the triangle.",
+   "ko": "탄소만 본 모양이에요. 수소는 삼각형의 위와 아래에 있어요."
+  }
+ },
+ {
+  "moleculeId": "cyclobutane",
+  "termIds": [
+   "square",
+   "quadrilateral"
+  ],
+  "text": {
+   "en": "We often draw it as a square. The real ring is bent, so it is not a flat square.",
+   "ko": "종이에는 정사각형으로 자주 그려요. 실제 고리는 접힌 모양이라 평평한 정사각형이 아니에요."
+  },
+  "accuracy": {
+   "en": "Its ring angles are about 88°, not 90°.",
+   "ko": "고리의 각은 90°가 아니라 약 88°예요."
+  }
+ },
+ {
+  "moleculeId": "cyclopentane",
+  "termIds": [
+   "polygon",
+   "regular-polygon"
+  ],
+  "text": {
+   "en": "We often draw it as a regular pentagon. The real ring is not flat.",
+   "ko": "종이에는 정오각형으로 자주 그려요. 실제 고리는 평평하지 않아요."
+  },
+  "accuracy": {
+   "en": "In its common envelope shape, one C atom is out of the plane of the other four.",
+   "ko": "봉투 모양이라고 부르는 구조에서는 탄소 하나가 나머지 넷의 평면에서 벗어나 있어요."
+  }
+ },
+ {
+  "moleculeId": "cyclohexane",
+  "termIds": [
+   "polygon",
+   "regular-polygon"
+  ],
+  "text": {
+   "en": "We often draw it as a hexagon, like benzene. The real ring is not flat. Its most stable shape is called a chair.",
+   "ko": "벤젠처럼 육각형으로 자주 그려요. 실제 고리는 평평하지 않아요. 가장 안정한 모양을 의자 모양이라고 해요."
+  },
+  "accuracy": {
+   "en": "Only benzene has the flat regular hexagon here.",
+   "ko": "둘 중 평평한 정육각형인 것은 벤젠이에요."
+  }
+ },
+ {
+  "moleculeId": "buckminsterfullerene",
+  "termIds": [
+   "regular-polygon",
+   "polygon"
+  ],
+  "text": {
+   "en": "It has 12 pentagons and 20 hexagons, like a classic soccer ball. That makes 60 corners and 90 edges.",
+   "ko": "오각형 12개와 육각형 20개로 되어 있어 축구공과 닮았어요. 꼭짓점은 60개, 모서리는 90개예요."
+  },
+  "accuracy": {
+   "en": "It uses two kinds of faces, so it is not a regular polyhedron.",
+   "ko": "면이 두 종류라서 정다면체는 아니에요."
+  }
+ }
+]

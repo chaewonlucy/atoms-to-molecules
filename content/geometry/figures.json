@@ -1,0 +1,38 @@
+[
+ {
+  "id": "angle-types",
+  "description": "Acute, right, and obtuse angle side by side, labeled 45°, 90°, 120°"
+ },
+ {
+  "id": "quadrilateral-family",
+  "description": "Nested groups: trapezoids contain parallelograms, which contain rectangles and rhombuses; squares are where those two overlap"
+ },
+ {
+  "id": "cube-net",
+  "description": "Cross-shaped net of six equal squares"
+ },
+ {
+  "id": "circle-parts",
+  "description": "Circle with center, one radius, and one diameter labeled"
+ },
+ {
+  "id": "transformations",
+  "description": "One right triangle shown slid, flipped over a line, and turned 90°"
+ },
+ {
+  "id": "parallel-transversal",
+  "description": "Two parallel lines cut by a third; one corresponding pair and one alternate interior pair marked"
+ },
+ {
+  "id": "pythagoras-squares",
+  "description": "3-4-5 right triangle with squares of area 9, 16, 25 on its sides"
+ },
+ {
+  "id": "triangle-centers",
+  "description": "Three equal scalene acute triangles showing the circumcenter with its circle, the incenter with its circle, and the centroid with its medians"
+ },
+ {
+  "id": "inscribed-angle",
+  "description": "Circle with a central angle of 100° and an inscribed angle of 50° on the same arc"
+ }
+]

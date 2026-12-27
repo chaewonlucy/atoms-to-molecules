@@ -1,0 +1,1414 @@
+{
+ "units": {
+  "lines-angles": {
+   "title": "Lines and Angles",
+   "goals": [
+    "Name points, lines, and angles.",
+    "Tell acute, right, and obtuse angles apart."
+   ]
+  },
+  "triangles-quadrilaterals": {
+   "title": "Triangles and Quadrilaterals",
+   "goals": [
+    "Sort triangles by their sides.",
+    "See how four-sided shapes are related."
+   ]
+  },
+  "polygons-symmetry": {
+   "title": "Polygons, Size, and Symmetry",
+   "goals": [
+    "Find perimeter and area.",
+    "Find lines of symmetry."
+   ]
+  },
+  "area-solids": {
+   "title": "Area and Solid Shapes",
+   "goals": [
+    "Find the area of triangles and four-sided shapes.",
+    "Find the volume and surface area of prisms and pyramids."
+   ]
+  },
+  "circles": {
+   "title": "Circles",
+   "goals": [
+    "Name the parts of a circle.",
+    "Find circumference and area."
+   ]
+  },
+  "angle-pairs-scale": {
+   "title": "Angle Pairs, Maps, and Scale",
+   "goals": [
+    "Find a missing angle.",
+    "Use coordinates and scale."
+   ]
+  },
+  "transformations": {
+   "title": "Moving and Resizing Shapes",
+   "goals": [
+    "Describe slides, flips, and turns.",
+    "Tell congruent and similar figures apart."
+   ]
+  },
+  "parallel-lines-angles": {
+   "title": "Parallel Lines and Polygon Angles",
+   "goals": [
+    "Use parallel lines to find angles.",
+    "Find the angle sum of a polygon."
+   ]
+  },
+  "pythagoras-round-solids": {
+   "title": "Pythagorean Theorem and Round Solids",
+   "goals": [
+    "Find a missing side of a right triangle.",
+    "Find the volume and surface area of round solids."
+   ]
+  },
+  "proof-congruence": {
+   "title": "Proof and Congruence",
+   "goals": [
+    "Explain why a statement is true.",
+    "Show that two triangles are congruent."
+   ]
+  },
+  "similarity-trigonometry": {
+   "title": "Similarity, Trigonometry, and Triangle Centers",
+   "goals": [
+    "Use ratios in right triangles.",
+    "Name three centers of a triangle."
+   ]
+  },
+  "circle-theorems-polyhedra": {
+   "title": "Circle Theorems and Regular Solids",
+   "goals": [
+    "Use central and inscribed angles.",
+    "Name the five regular polyhedra."
+   ]
+  }
+ },
+ "lessons": {
+  "naming-lines": {
+   "title": "Points and lines",
+   "body": [
+    "A line segment has two ends. A line has no ends.",
+    "Two lines can cross, or they can be parallel. If they cross at 90°, they are perpendicular."
+   ]
+  },
+  "naming-angles": {
+   "title": "Three kinds of angles",
+   "body": [
+    "Look at the corner of a sheet of paper. That is a right angle, 90°.",
+    "A smaller angle is acute. A bigger one, less than 180°, is obtuse."
+   ]
+  },
+  "triangle-sides": {
+   "title": "Look at the sides",
+   "body": [
+    "If two sides are equal, the triangle is isosceles. If all three are equal, it is equilateral.",
+    "So every equilateral triangle is also isosceles."
+   ]
+  },
+  "quadrilateral-family": {
+   "title": "The quadrilateral family",
+   "body": [
+    "One shape can have more than one name. A square is also a rectangle, a rhombus, and a parallelogram.",
+    "In this app, a parallelogram is also a trapezoid because it has at least one pair of parallel sides."
+   ]
+  },
+  "around-and-inside": {
+   "title": "Around and inside",
+   "body": [
+    "Perimeter is a length, so we use cm or inches. Area covers a surface, so we use square units.",
+    "A 3 cm by 4 cm rectangle has a perimeter of 14 cm and an area of 12 cm²."
+   ],
+   "formula": "Rectangle area = length × width"
+  },
+  "fold-and-match": {
+   "title": "Fold and match",
+   "body": [
+    "Fold a shape on a line. If both halves match, that line is a line of symmetry.",
+    "A regular polygon with 6 sides has 6 lines of symmetry."
+   ]
+  },
+  "parallelogram-area": {
+   "title": "Cut and slide",
+   "body": [
+    "Cut a triangle off one side and slide it to the other side. The parallelogram becomes a rectangle.",
+    "The area does not change. If the base is 5 cm and the height is 3 cm, the area is 5 × 3 = 15 cm²."
+   ],
+   "formula": "Parallelogram area = base × height"
+  },
+  "triangle-area": {
+   "title": "Half of a parallelogram",
+   "body": [
+    "Put two copies of a triangle together. They make a parallelogram.",
+    "That is why triangle area = 1/2 × base × height. The height must be perpendicular to the base."
+   ],
+   "formula": "Triangle area = base × height ÷ 2"
+  },
+  "trapezoid-area": {
+   "title": "Two trapezoids",
+   "body": [
+    "Turn a copy of the trapezoid upside down and join the two. They make a parallelogram. Its base is a + b.",
+    "If the bases are 3 cm and 5 cm and the height is 4 cm, the area is (3 + 5) × 4 ÷ 2 = 16 cm²."
+   ],
+   "formula": "Trapezoid area = (base 1 + base 2) × height ÷ 2"
+  },
+  "rhombus-area": {
+   "title": "A rhombus in a rectangle",
+   "body": [
+    "Draw a rectangle around the rhombus. The rhombus fills exactly half of it.",
+    "If the diagonals are 6 cm and 4 cm, the area is 6 × 4 ÷ 2 = 12 cm²."
+   ],
+   "formula": "Rhombus area = diagonal × other diagonal ÷ 2"
+  },
+  "unfold-a-solid": {
+   "title": "Unfold a solid",
+   "body": [
+    "Unfold a box to get its net. Add the area of every face to find the surface area.",
+    "Each face of a 2 cm cube is 2 × 2 = 4 cm². There are 6 faces, so the surface area is 24 cm²."
+   ],
+   "formula": "Surface area of a cube = 6 × side × side"
+  },
+  "box-volume": {
+   "title": "Fill it with cubes",
+   "body": [
+    "One layer has 4 × 3 = 12 small cubes. Two layers have 24. So the volume is 24 cm³.",
+    "For a box, this is the same as length × width × height."
+   ],
+   "formula": "Prism volume = base area × height"
+  },
+  "pyramid-volume": {
+   "title": "How much does a pyramid hold?",
+   "body": [
+    "The Great Pyramid in Egypt has the shape of a pyramid with a square base.",
+    "Three pyramids hold as much as one prism with the same base and height. With a 6 cm square base and a height of 4 cm: 36 × 4 ÷ 3 = 48 cm³."
+   ],
+   "formula": "Pyramid volume = base area × height ÷ 3"
+  },
+  "pyramid-surface": {
+   "title": "Unfold a pyramid",
+   "body": [
+    "A pyramid with a square base opens into one square and four triangles.",
+    "The square is 6 × 6 = 36. Each triangle is 6 × 5 ÷ 2 = 15. The total is 36 + 4 × 15 = 96 cm²."
+   ],
+   "formula": "Pyramid surface area = base area + side faces"
+  },
+  "circle-parts": {
+   "title": "Parts of a circle",
+   "body": [
+    "The radius goes from the center to the edge. The diameter is two radii long."
+   ]
+  },
+  "meet-pi": {
+   "title": "Meet pi",
+   "body": [
+    "Measure around a round lid. Then divide by its diameter. You get about 3.14 for a lid of any size."
+   ],
+   "formula": "Circumference = π × diameter"
+  },
+  "circle-area": {
+   "title": "Slice a circle",
+   "body": [
+    "Cut a circle into thin slices and line them up, point up, point down. With more slices, it looks more and more like a rectangle.",
+    "That rectangle is half the circumference (π × r) long and r tall. If r is 3 cm, the area is about 3.14 × 3 × 3 = 28.26 cm²."
+   ],
+   "formula": "Circle area = π × radius × radius"
+  },
+  "angle-partners": {
+   "title": "Angle partners",
+   "body": [
+    "When two lines cross, the angles across from each other are equal.",
+    "Complementary angles add up to 90°. Supplementary angles add up to 180°."
+   ]
+  },
+  "maps-and-scale": {
+   "title": "Maps and scale",
+   "body": [
+    "In (3, 2), the first number tells you how far to go right. The second tells you how far to go up.",
+    "If 1 cm on a map means 5 km, then 3 cm means 15 km."
+   ]
+  },
+  "slide-flip-turn": {
+   "title": "Slide, flip, turn",
+   "body": [
+    "Translations, reflections, and rotations do not change side lengths or angle sizes.",
+    "If these moves can place one figure exactly on another, the two figures are congruent."
+   ]
+  },
+  "same-shape": {
+   "title": "Same shape, different size",
+   "body": [
+    "Similar figures have equal matching angles. Their matching sides have the same ratio.",
+    "Congruent figures are also similar, with a ratio of 1 to 1."
+   ]
+  },
+  "crossing-parallel-lines": {
+   "title": "Crossing parallel lines",
+   "body": [
+    "When a line crosses two parallel lines, corresponding angles are equal. Alternate interior angles are equal too.",
+    "If the two lines are not parallel, these angles are not equal."
+   ]
+  },
+  "polygon-angle-sum": {
+   "title": "Angles in a polygon",
+   "body": [
+    "The angles of a triangle add up to 180°. A polygon with n sides can be cut into n − 2 triangles, so its angles add up to (n − 2) × 180°.",
+    "A hexagon gives 4 × 180° = 720°. Each angle of a regular hexagon is 120°."
+   ]
+  },
+  "right-triangle-sides": {
+   "title": "Three sides, one rule",
+   "body": [
+    "If the two shorter sides are a and b, and the hypotenuse is c, then a² + b² = c².",
+    "For sides 6 and 8: 36 + 64 = 100, so the hypotenuse is 10."
+   ]
+  },
+  "cylinder-cone-volume": {
+   "title": "Three cones, one cylinder",
+   "body": [
+    "A cylinder is like a stack of equal circles, so its volume is base area × height.",
+    "Three cones hold as much as one cylinder with the same base and height. If r is 3 cm and h is 4 cm, the cylinder is 36π cm³ and the cone is 12π cm³."
+   ],
+   "formula": "Cylinder: π × r² × h. Cone: π × r² × h ÷ 3"
+  },
+  "round-volumes": {
+   "title": "Compare round solids",
+   "body": [
+    "Take a cylinder, a cone, and a sphere with radius r. Make the cylinder and cone 2r tall. Their volumes are in the ratio 3 : 1 : 2.",
+    "So a sphere fills 2/3 of the cylinder around it. If r is 3 cm, its volume is 4/3 × π × 27 = 36π cm³."
+   ],
+   "formula": "Sphere volume = 4/3 × π × r³"
+  },
+  "cylinder-surface": {
+   "title": "Unfold a cylinder",
+   "body": [
+    "Peel the label off a can. It is a rectangle! Its length is the circumference, 2 × π × r.",
+    "Add the two circles. If r is 3 cm and h is 5 cm: 18π + 30π = 48π cm²."
+   ],
+   "formula": "Cylinder surface area = 2 × π × r² + 2 × π × r × h"
+  },
+  "cone-surface": {
+   "title": "Unfold a cone",
+   "body": [
+    "A cone opens into a circle and a part of a bigger circle. The letter l is the slant height, from the tip to the edge of the base.",
+    "If r is 3 cm and l is 5 cm: 9π + 15π = 24π cm²."
+   ],
+   "formula": "Cone surface area = π × r² + π × r × l"
+  },
+  "sphere-surface": {
+   "title": "Cover a ball",
+   "body": [
+    "The skin of a ball has the same area as four flat circles with the same radius.",
+    "If r is 5 cm, the surface area is 4 × π × 25 = 100π cm²."
+   ],
+   "formula": "Sphere surface area = 4 × π × r²"
+  },
+  "what-is-proof": {
+   "title": "What is a proof?",
+   "body": [
+    "Measuring a few examples is not a proof. A proof must work for every case.",
+    "Example: two crossing lines make angles a, b, and c in a row. a + b = 180° and b + c = 180°, so a = c."
+   ]
+  },
+  "triangle-shortcuts": {
+   "title": "Triangle shortcuts",
+   "body": [
+    "You do not need all six measurements. SSS, SAS, or ASA is enough to show congruence.",
+    "SSA does not always work, because two different triangles can fit the same measurements."
+   ]
+  },
+  "ratios-in-triangles": {
+   "title": "Ratios in right triangles",
+   "body": [
+    "Right triangles with the same acute angle are similar, so their side ratios are the same.",
+    "sin = opposite ÷ hypotenuse, cos = adjacent ÷ hypotenuse, tan = opposite ÷ adjacent."
+   ]
+  },
+  "triangle-centers": {
+   "title": "Three centers",
+   "body": [
+    "The circumcenter comes from perpendicular bisectors, the incenter from angle bisectors, and the centroid from medians.",
+    "In an equilateral triangle, all three are the same point."
+   ]
+  },
+  "angles-in-circles": {
+   "title": "Angles in a circle",
+   "body": [
+    "An inscribed angle is half of the central angle for the same arc.",
+    "So an angle inscribed in a half circle is always 90°."
+   ]
+  },
+  "sector-area": {
+   "title": "A slice of a circle",
+   "body": [
+    "A 90° sector is 90/360, or 1/4, of the circle. So its area is 1/4 of the circle too.",
+    "The arc works the same way: arc length = 2 × π × r × angle ÷ 360°. If r is 6 cm and the angle is 90°, the area is 9π cm² and the arc is 3π cm."
+   ],
+   "formula": "Sector area = π × r² × angle ÷ 360°"
+  },
+  "five-solids": {
+   "title": "Five regular solids",
+   "body": [
+    "They are the tetrahedron (4 faces), cube (6), octahedron (8), dodecahedron (12), and icosahedron (20).",
+    "For each one, vertices − edges + faces = 2."
+   ]
+  }
+ },
+ "terms": {
+  "point": {
+   "word": "point",
+   "definition": "A point shows an exact spot. It has no size.",
+   "example": "Two lines can cross at one point."
+  },
+  "line-segment": {
+   "word": "line segment",
+   "definition": "A line segment is a straight path between two points.",
+   "example": "Each side of a triangle is a line segment."
+  },
+  "line": {
+   "word": "line",
+   "definition": "A line is straight and goes on forever in both directions.",
+   "example": "One line goes through any two points."
+  },
+  "angle": {
+   "word": "angle",
+   "definition": "An angle is made by two rays that start at the same point.",
+   "example": "We measure an angle in degrees."
+  },
+  "right-angle": {
+   "word": "right angle",
+   "definition": "A right angle measures exactly 90°.",
+   "example": "The corner of a sheet of paper is a right angle."
+  },
+  "acute-angle": {
+   "word": "acute angle",
+   "definition": "An acute angle is greater than 0° and less than 90°.",
+   "example": "A 45° angle is acute."
+  },
+  "obtuse-angle": {
+   "word": "obtuse angle",
+   "definition": "An obtuse angle is greater than 90° and less than 180°.",
+   "example": "A 120° angle is obtuse."
+  },
+  "perpendicular": {
+   "word": "perpendicular",
+   "definition": "Two lines are perpendicular when they meet at a right angle.",
+   "example": "The sides of a square meet at right angles, so they are perpendicular."
+  },
+  "parallel": {
+   "word": "parallel",
+   "definition": "Parallel lines are in the same plane and never meet.",
+   "example": "Opposite sides of a rectangle are parallel."
+  },
+  "triangle": {
+   "word": "triangle",
+   "definition": "A triangle is a closed shape with three straight sides.",
+   "example": "A triangle has three angles."
+  },
+  "isosceles-triangle": {
+   "word": "isosceles triangle",
+   "definition": "An isosceles triangle has at least two equal sides.",
+   "example": "A triangle with sides 5, 5, and 3 is isosceles."
+  },
+  "equilateral-triangle": {
+   "word": "equilateral triangle",
+   "definition": "An equilateral triangle has three equal sides.",
+   "example": "Each angle in an equilateral triangle is 60°."
+  },
+  "quadrilateral": {
+   "word": "quadrilateral",
+   "definition": "A quadrilateral is a closed shape with four straight sides.",
+   "example": "Squares and trapezoids are quadrilaterals."
+  },
+  "trapezoid": {
+   "word": "trapezoid",
+   "definition": "A trapezoid is a quadrilateral with at least one pair of parallel sides. Some US books say exactly one pair.",
+   "example": "In this app, a parallelogram is also a trapezoid.",
+   "parentNote": "Korean textbooks count a parallelogram as a trapezoid. US books differ: some do, and some say exactly one pair of parallel sides. Check your child's textbook."
+  },
+  "parallelogram": {
+   "word": "parallelogram",
+   "definition": "A parallelogram has two pairs of parallel sides.",
+   "example": "Opposite sides of a parallelogram are equal."
+  },
+  "rectangle": {
+   "word": "rectangle",
+   "definition": "A rectangle has four right angles.",
+   "example": "Most phone screens look like rectangles."
+  },
+  "rhombus": {
+   "word": "rhombus",
+   "definition": "A rhombus has four equal sides.",
+   "example": "A square is a special rhombus."
+  },
+  "square": {
+   "word": "square",
+   "definition": "A square has four equal sides and four right angles.",
+   "example": "A square is also a rectangle."
+  },
+  "polygon": {
+   "word": "polygon",
+   "definition": "A polygon is a closed flat shape with straight sides.",
+   "example": "A circle is not a polygon."
+  },
+  "regular-polygon": {
+   "word": "regular polygon",
+   "definition": "A regular polygon has equal sides and equal angles.",
+   "example": "A regular hexagon has six equal sides."
+  },
+  "perimeter": {
+   "word": "perimeter",
+   "definition": "Perimeter is the distance around a shape.",
+   "example": "A square with side 3 cm has a perimeter of 12 cm."
+  },
+  "area": {
+   "word": "area",
+   "definition": "Area is the amount of flat space a shape covers.",
+   "example": "A 3 cm by 4 cm rectangle has an area of 12 square centimeters."
+  },
+  "line-symmetry": {
+   "word": "line symmetry",
+   "definition": "A shape has line symmetry if you can fold it so both halves match.",
+   "example": "A square has four lines of symmetry."
+  },
+  "base": {
+   "word": "base (of a flat shape)",
+   "definition": "The base is the side you measure the height from.",
+   "example": "Any side of a triangle can be the base."
+  },
+  "height": {
+   "word": "height",
+   "definition": "Height is the perpendicular distance from the base to the opposite side or point.",
+   "example": "Triangle area = 1/2 × base × height."
+  },
+  "net": {
+   "word": "net",
+   "definition": "A net is a flat pattern that folds into a solid.",
+   "example": "A net of a cube has six squares."
+  },
+  "prism": {
+   "word": "prism",
+   "definition": "A prism is a solid with two parallel, matching polygon bases.",
+   "example": "A cereal box is a rectangular prism.",
+   "parentNote": "Korean elementary books show only right prisms, with rectangle sides. Some US books also include slanted prisms, with parallelogram sides."
+  },
+  "pyramid": {
+   "word": "pyramid",
+   "definition": "A pyramid has one polygon base and triangle faces that meet at one point.",
+   "example": "The Great Pyramid in Egypt has a square base, so it has five faces."
+  },
+  "surface-area": {
+   "word": "surface area",
+   "definition": "Surface area is the total area of all the outside faces.",
+   "example": "A 1 cm cube has a surface area of 6 square centimeters."
+  },
+  "volume": {
+   "word": "volume",
+   "definition": "Volume is the amount of space a solid takes up.",
+   "example": "Volume of a box = length × width × height."
+  },
+  "circle": {
+   "word": "circle",
+   "definition": "A circle is all the points in a plane that are the same distance from the center.",
+   "example": "You can draw a circle with a compass."
+  },
+  "radius": {
+   "word": "radius",
+   "definition": "A radius goes from the center to the circle.",
+   "example": "If the diameter is 10 cm, the radius is 5 cm."
+  },
+  "diameter": {
+   "word": "diameter",
+   "definition": "A diameter goes across the circle through the center.",
+   "example": "The diameter is twice the radius."
+  },
+  "circumference": {
+   "word": "circumference",
+   "definition": "Circumference is the distance around a circle.",
+   "example": "Circumference = π × diameter."
+  },
+  "pi": {
+   "word": "pi (π)",
+   "definition": "Pi is the circumference divided by the diameter. It is about 3.14.",
+   "example": "Pi is the same for every circle."
+  },
+  "vertical-angles": {
+   "word": "vertical angles",
+   "definition": "Vertical angles are across from each other where two lines cross. They are equal.",
+   "example": "If one angle is 70°, its vertical angle is also 70°."
+  },
+  "complementary-angles": {
+   "word": "complementary angles",
+   "definition": "Two angles are complementary when they add up to 90°.",
+   "example": "30° and 60° are complementary."
+  },
+  "supplementary-angles": {
+   "word": "supplementary angles",
+   "definition": "Two angles are supplementary when they add up to 180°.",
+   "example": "110° and 70° are supplementary.",
+   "parentNote": "Some English-Korean word lists use 보각 for complementary angles too. In this app, 보각 means a sum of 180°."
+  },
+  "coordinate-plane": {
+   "word": "coordinate plane",
+   "definition": "A coordinate plane uses two number lines to show where points are.",
+   "example": "The point (3, 2) is 3 right and 2 up from the origin."
+  },
+  "scale": {
+   "word": "scale",
+   "definition": "A scale compares a length on a drawing to the real length.",
+   "example": "On a map, 1 cm may stand for 1 km."
+  },
+  "translation": {
+   "word": "translation",
+   "definition": "A translation slides a figure without turning or flipping it.",
+   "example": "Every point moves the same distance in the same direction.",
+   "parentNote": "In everyday English, translation means changing languages. In geometry, it means a slide."
+  },
+  "reflection": {
+   "word": "reflection",
+   "definition": "A reflection flips a figure over a line.",
+   "example": "The image is the same distance from the line as the original."
+  },
+  "rotation": {
+   "word": "rotation",
+   "definition": "A rotation turns a figure around a point.",
+   "example": "A 180° rotation is a half turn."
+  },
+  "congruence": {
+   "word": "congruence",
+   "definition": "Congruent figures have the same shape and the same size.",
+   "example": "Slides, flips, and turns make congruent figures."
+  },
+  "similarity": {
+   "word": "similarity",
+   "definition": "Similar figures have the same shape, but the size can be different.",
+   "example": "All squares are similar."
+  },
+  "corresponding-angles": {
+   "word": "corresponding angles",
+   "definition": "Corresponding angles are in the same position where a line crosses two other lines.",
+   "example": "If the two lines are parallel, corresponding angles are equal."
+  },
+  "alternate-interior-angles": {
+   "word": "alternate interior angles",
+   "definition": "Alternate interior angles are between two lines, on opposite sides of the line that crosses them.",
+   "example": "If the two lines are parallel, alternate interior angles are equal."
+  },
+  "interior-angle": {
+   "word": "interior angle",
+   "definition": "An interior angle is inside a polygon.",
+   "example": "The interior angles of a triangle add up to 180°."
+  },
+  "exterior-angle": {
+   "word": "exterior angle",
+   "definition": "An exterior angle is between one side of a polygon and the next side made longer.",
+   "example": "An exterior angle of a triangle equals the sum of the two far interior angles."
+  },
+  "right-triangle": {
+   "word": "right triangle",
+   "definition": "A right triangle has one right angle.",
+   "example": "A triangle with sides 3, 4, and 5 is a right triangle."
+  },
+  "hypotenuse": {
+   "word": "hypotenuse",
+   "definition": "The hypotenuse is the side across from the right angle.",
+   "example": "The hypotenuse is the longest side."
+  },
+  "pythagorean-theorem": {
+   "word": "Pythagorean theorem",
+   "definition": "In a right triangle, a² + b² = c², where c is the hypotenuse.",
+   "example": "3² + 4² = 5²",
+   "parentNote": "Students learn this in US 8th grade and in Korean middle school, 2nd year. Those are about the same age."
+  },
+  "cylinder": {
+   "word": "cylinder",
+   "definition": "A cylinder has two parallel, matching circle bases.",
+   "example": "Volume = π × r² × h."
+  },
+  "cone": {
+   "word": "cone",
+   "definition": "A cone has one circle base and one point at the top.",
+   "example": "A cone has 1/3 the volume of a cylinder with the same base and height."
+  },
+  "sphere": {
+   "word": "sphere",
+   "definition": "A sphere is all the points in space that are the same distance from the center.",
+   "example": "Volume = 4/3 × π × r³."
+  },
+  "proof": {
+   "word": "proof",
+   "definition": "A proof uses facts and logic to show that a statement is always true.",
+   "example": "We can prove that vertical angles are equal."
+  },
+  "theorem": {
+   "word": "theorem",
+   "definition": "A theorem is an important statement that has been proved.",
+   "example": "The Pythagorean theorem has many proofs."
+  },
+  "construction": {
+   "word": "construction",
+   "definition": "A construction is a drawing made with only a compass and a straightedge.",
+   "example": "You can construct a 60° angle by making an equilateral triangle."
+  },
+  "perpendicular-bisector": {
+   "word": "perpendicular bisector",
+   "definition": "A perpendicular bisector cuts a segment in half at a right angle.",
+   "example": "Every point on it is the same distance from both ends of the segment."
+  },
+  "congruence-criteria": {
+   "word": "triangle congruence criteria",
+   "definition": "These are shortcuts to show that two triangles are congruent, such as SSS, SAS, and ASA.",
+   "example": "SSS means that all three pairs of sides are equal."
+  },
+  "scale-factor": {
+   "word": "scale factor (similarity ratio)",
+   "definition": "The scale factor is the ratio of matching lengths in similar figures.",
+   "example": "If lengths double, area becomes 4 times as large."
+  },
+  "trigonometric-ratio": {
+   "word": "trigonometric ratio",
+   "definition": "A trigonometric ratio compares two sides of a right triangle. Sine, cosine, and tangent are examples.",
+   "example": "sin 30° = 1/2"
+  },
+  "circumcenter": {
+   "word": "circumcenter",
+   "definition": "The circumcenter is where the three perpendicular bisectors of a triangle meet. It is the center of the circle through all three vertices.",
+   "example": "The circumcenter is the same distance from all three vertices."
+  },
+  "incenter": {
+   "word": "incenter",
+   "definition": "The incenter is where the three angle bisectors of a triangle meet. It is the center of the circle that touches all three sides from inside.",
+   "example": "The incenter is the same distance from all three sides."
+  },
+  "centroid": {
+   "word": "centroid",
+   "definition": "The centroid is where the three medians of a triangle meet.",
+   "example": "The centroid divides each median in the ratio 2 to 1, starting from the vertex."
+  },
+  "arc": {
+   "word": "arc",
+   "definition": "An arc is a part of a circle between two points.",
+   "example": "A longer arc has a larger central angle in the same circle."
+  },
+  "chord": {
+   "word": "chord",
+   "definition": "A chord is a segment that joins two points on a circle.",
+   "example": "A diameter is the longest chord."
+  },
+  "central-angle": {
+   "word": "central angle",
+   "definition": "A central angle has its vertex at the center of a circle.",
+   "example": "A half circle has a central angle of 180°."
+  },
+  "inscribed-angle": {
+   "word": "inscribed angle",
+   "definition": "An inscribed angle has its vertex on the circle.",
+   "example": "It is half of the central angle for the same arc."
+  },
+  "tangent-line": {
+   "word": "tangent line",
+   "definition": "A tangent line touches a circle at exactly one point.",
+   "example": "A tangent is perpendicular to the radius at that point."
+  },
+  "sector": {
+   "word": "sector",
+   "definition": "A sector is the part of a circle between two radii and an arc.",
+   "example": "A slice of pizza looks like a sector."
+  },
+  "regular-polyhedron": {
+   "word": "regular polyhedron (Platonic solid)",
+   "definition": "A regular polyhedron has matching regular polygon faces, and the same number of faces meet at every vertex. There are only five convex ones.",
+   "example": "A cube is a regular polyhedron."
+  }
+ },
+ "quiz": {
+  "lines-angles-1": {
+   "question": "Which angle is obtuse?",
+   "choices": [
+    "180°",
+    "45°",
+    "90°",
+    "120°"
+   ],
+   "explanation": "120° is between 90° and 180°."
+  },
+  "lines-angles-2": {
+   "question": "Which one goes on forever in both directions?",
+   "choices": [
+    "point",
+    "line",
+    "line segment",
+    "right angle"
+   ],
+   "explanation": "A line has no ends."
+  },
+  "lines-angles-3": {
+   "question": "What is “점” in English?",
+   "choices": [
+    "line segment",
+    "line",
+    "point",
+    "acute angle"
+   ],
+   "explanation": "A point shows an exact spot. It has no size."
+  },
+  "lines-angles-4": {
+   "question": "What is “선분” in English?",
+   "choices": [
+    "obtuse angle",
+    "acute angle",
+    "right angle",
+    "line segment"
+   ],
+   "explanation": "A line segment is a straight path between two points."
+  },
+  "triangles-quadrilaterals-1": {
+   "question": "Which statement is true?",
+   "choices": [
+    "Every triangle is a quadrilateral.",
+    "Every rectangle is a square.",
+    "Every square is a rectangle.",
+    "Every rhombus is a square."
+   ],
+   "explanation": "A square has four right angles, so it is a rectangle."
+  },
+  "triangles-quadrilaterals-2": {
+   "question": "How big is each angle in an equilateral triangle?",
+   "choices": [
+    "90°",
+    "120°",
+    "60°",
+    "45°"
+   ],
+   "explanation": "180° ÷ 3 = 60°."
+  },
+  "triangles-quadrilaterals-3": {
+   "question": "What is “삼각형” in English?",
+   "choices": [
+    "equilateral triangle",
+    "parallelogram",
+    "quadrilateral",
+    "triangle"
+   ],
+   "explanation": "A triangle is a closed shape with three straight sides."
+  },
+  "triangles-quadrilaterals-4": {
+   "question": "What is “이등변삼각형” in English?",
+   "choices": [
+    "isosceles triangle",
+    "trapezoid",
+    "rectangle",
+    "square"
+   ],
+   "explanation": "An isosceles triangle has at least two equal sides."
+  },
+  "polygons-symmetry-1": {
+   "question": "A square has sides of 5 cm. What is its perimeter?",
+   "choices": [
+    "15 cm",
+    "10 cm",
+    "25 cm",
+    "20 cm"
+   ],
+   "explanation": "Add four sides: 5 × 4 = 20."
+  },
+  "polygons-symmetry-2": {
+   "question": "How many lines of symmetry does a square have?",
+   "choices": [
+    "4",
+    "8",
+    "1",
+    "2"
+   ],
+   "explanation": "Two go through the sides and two go through the corners."
+  },
+  "polygons-symmetry-3": {
+   "question": "What is “다각형” in English?",
+   "choices": [
+    "polygon",
+    "line symmetry",
+    "area",
+    "perimeter"
+   ],
+   "explanation": "A polygon is a closed flat shape with straight sides."
+  },
+  "polygons-symmetry-4": {
+   "question": "What is “정다각형” in English?",
+   "choices": [
+    "area",
+    "perimeter",
+    "regular polygon",
+    "line symmetry"
+   ],
+   "explanation": "A regular polygon has equal sides and equal angles."
+  },
+  "area-solids-1": {
+   "question": "A triangle has a base of 6 cm and a height of 4 cm. What is its area?",
+   "choices": [
+    "12 cm²",
+    "24 cm²",
+    "10 cm²",
+    "20 cm²"
+   ],
+   "explanation": "6 × 4 ÷ 2 = 12."
+  },
+  "area-solids-2": {
+   "question": "How many squares are in the net of a cube?",
+   "choices": [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "explanation": "A cube has six faces."
+  },
+  "area-solids-3": {
+   "question": "What is “높이” in English?",
+   "choices": [
+    "height",
+    "base (of a flat shape)",
+    "pyramid",
+    "prism"
+   ],
+   "explanation": "Height is the perpendicular distance from the base to the opposite side or point."
+  },
+  "area-solids-4": {
+   "question": "What is “각기둥” in English?",
+   "choices": [
+    "volume",
+    "pyramid",
+    "prism",
+    "surface area"
+   ],
+   "explanation": "A prism is a solid with two parallel, matching polygon bases."
+  },
+  "circles-1": {
+   "question": "The diameter is 14 cm. What is the radius?",
+   "choices": [
+    "28 cm",
+    "14 cm",
+    "3.14 cm",
+    "7 cm"
+   ],
+   "explanation": "The radius is half of the diameter."
+  },
+  "circles-2": {
+   "question": "What do you get when you divide the circumference by the diameter?",
+   "choices": [
+    "pi",
+    "angle",
+    "radius",
+    "area"
+   ],
+   "explanation": "This number is about 3.14 for every circle."
+  },
+  "circles-3": {
+   "question": "What is “원” in English?",
+   "choices": [
+    "pi (π)",
+    "circle",
+    "circumference",
+    "radius"
+   ],
+   "explanation": "A circle is all the points in a plane that are the same distance from the center."
+  },
+  "circles-4": {
+   "question": "What is “지름” in English?",
+   "choices": [
+    "diameter",
+    "pi (π)",
+    "radius",
+    "circle"
+   ],
+   "explanation": "A diameter goes across the circle through the center."
+  },
+  "angle-pairs-scale-1": {
+   "question": "Two angles are supplementary. One is 110°. What is the other?",
+   "choices": [
+    "110°",
+    "70°",
+    "250°",
+    "20°"
+   ],
+   "explanation": "180° − 110° = 70°."
+  },
+  "angle-pairs-scale-2": {
+   "question": "On a map, 1 cm means 5 km. What does 4 cm mean?",
+   "choices": [
+    "54 km",
+    "9 km",
+    "4 km",
+    "20 km"
+   ],
+   "explanation": "4 × 5 = 20."
+  },
+  "angle-pairs-scale-3": {
+   "question": "What is “맞꼭지각” in English?",
+   "choices": [
+    "supplementary angles",
+    "vertical angles",
+    "scale",
+    "coordinate plane"
+   ],
+   "explanation": "Vertical angles are across from each other where two lines cross. They are equal."
+  },
+  "angle-pairs-scale-4": {
+   "question": "What is “여각” in English?",
+   "choices": [
+    "supplementary angles",
+    "scale",
+    "complementary angles",
+    "coordinate plane"
+   ],
+   "explanation": "Two angles are complementary when they add up to 90°."
+  },
+  "transformations-1": {
+   "question": "Which move flips a figure over a line?",
+   "choices": [
+    "rotation",
+    "similarity",
+    "reflection",
+    "translation"
+   ],
+   "explanation": "A reflection works like a mirror."
+  },
+  "transformations-2": {
+   "question": "Which figures are always similar?",
+   "choices": [
+    "two triangles",
+    "two squares",
+    "two rhombuses",
+    "two rectangles"
+   ],
+   "explanation": "All squares have the same shape."
+  },
+  "transformations-3": {
+   "question": "What is “평행이동” in English?",
+   "choices": [
+    "similarity",
+    "congruence",
+    "reflection",
+    "translation"
+   ],
+   "explanation": "A translation slides a figure without turning or flipping it."
+  },
+  "transformations-4": {
+   "question": "What is “회전이동” in English?",
+   "choices": [
+    "translation",
+    "rotation",
+    "similarity",
+    "reflection"
+   ],
+   "explanation": "A rotation turns a figure around a point."
+  },
+  "parallel-lines-angles-1": {
+   "question": "What is the sum of the interior angles of a hexagon?",
+   "choices": [
+    "360°",
+    "1080°",
+    "720°",
+    "540°"
+   ],
+   "explanation": "(6 − 2) × 180° = 720°."
+  },
+  "parallel-lines-angles-2": {
+   "question": "Two parallel lines are crossed by a line. One angle is 65°. What is its corresponding angle?",
+   "choices": [
+    "115°",
+    "130°",
+    "25°",
+    "65°"
+   ],
+   "explanation": "Corresponding angles are equal when the lines are parallel."
+  },
+  "parallel-lines-angles-3": {
+   "question": "What is “엇각” in English?",
+   "choices": [
+    "alternate interior angles",
+    "interior angle",
+    "exterior angle",
+    "corresponding angles"
+   ],
+   "explanation": "Alternate interior angles are between two lines, on opposite sides of the line that crosses them."
+  },
+  "parallel-lines-angles-4": {
+   "question": "What is “외각” in English?",
+   "choices": [
+    "alternate interior angles",
+    "corresponding angles",
+    "exterior angle",
+    "interior angle"
+   ],
+   "explanation": "An exterior angle is between one side of a polygon and the next side made longer."
+  },
+  "pythagoras-round-solids-1": {
+   "question": "The two shorter sides of a right triangle are 5 and 12. How long is the hypotenuse?",
+   "choices": [
+    "60",
+    "7",
+    "17",
+    "13"
+   ],
+   "explanation": "25 + 144 = 169, and 13² = 169."
+  },
+  "pythagoras-round-solids-2": {
+   "question": "A cylinder has a volume of 90 cm³. What is the volume of a cone with the same base and height?",
+   "choices": [
+    "45 cm³",
+    "30 cm³",
+    "60 cm³",
+    "270 cm³"
+   ],
+   "explanation": "The cone has 1/3 of the volume."
+  },
+  "pythagoras-round-solids-3": {
+   "question": "What is “직각삼각형” in English?",
+   "choices": [
+    "sphere",
+    "Pythagorean theorem",
+    "right triangle",
+    "hypotenuse"
+   ],
+   "explanation": "A right triangle has one right angle."
+  },
+  "pythagoras-round-solids-4": {
+   "question": "What is “빗변” in English?",
+   "choices": [
+    "right triangle",
+    "hypotenuse",
+    "Pythagorean theorem",
+    "sphere"
+   ],
+   "explanation": "The hypotenuse is the side across from the right angle."
+  },
+  "proof-congruence-1": {
+   "question": "Which one does NOT always prove that two triangles are congruent?",
+   "choices": [
+    "SSA",
+    "SAS",
+    "ASA",
+    "SSS"
+   ],
+   "explanation": "With SSA, two different triangles can be possible."
+  },
+  "proof-congruence-2": {
+   "question": "Which tools do you use for a construction?",
+   "choices": [
+    "calculator and ruler",
+    "protractor and ruler",
+    "scissors and tape",
+    "compass and straightedge"
+   ],
+   "explanation": "You do not measure with numbers in a construction."
+  },
+  "proof-congruence-3": {
+   "question": "What is “증명” in English?",
+   "choices": [
+    "construction",
+    "proof",
+    "triangle congruence criteria",
+    "theorem"
+   ],
+   "explanation": "A proof uses facts and logic to show that a statement is always true."
+  },
+  "proof-congruence-4": {
+   "question": "What is “정리” in English?",
+   "choices": [
+    "triangle congruence criteria",
+    "construction",
+    "proof",
+    "theorem"
+   ],
+   "explanation": "A theorem is an important statement that has been proved."
+  },
+  "similarity-trigonometry-1": {
+   "question": "A figure is made 3 times as long. How many times as large is its area?",
+   "choices": [
+    "27",
+    "3",
+    "9",
+    "6"
+   ],
+   "explanation": "3 × 3 = 9."
+  },
+  "similarity-trigonometry-2": {
+   "question": "Which point is the same distance from all three vertices?",
+   "choices": [
+    "midpoint of one side",
+    "centroid",
+    "circumcenter",
+    "incenter"
+   ],
+   "explanation": "It is the center of the circle through the vertices."
+  },
+  "similarity-trigonometry-3": {
+   "question": "What is “삼각비” in English?",
+   "choices": [
+    "trigonometric ratio",
+    "incenter",
+    "centroid",
+    "circumcenter"
+   ],
+   "explanation": "A trigonometric ratio compares two sides of a right triangle. Sine, cosine, and tangent are examples."
+  },
+  "similarity-trigonometry-4": {
+   "question": "What is “내심” in English?",
+   "choices": [
+    "trigonometric ratio",
+    "scale factor (similarity ratio)",
+    "centroid",
+    "incenter"
+   ],
+   "explanation": "The incenter is where the three angle bisectors of a triangle meet. It is the center of the circle that touches all three sides from inside."
+  },
+  "circle-theorems-polyhedra-1": {
+   "question": "A central angle is 80°. What is the inscribed angle for the same arc?",
+   "choices": [
+    "100°",
+    "40°",
+    "80°",
+    "160°"
+   ],
+   "explanation": "The inscribed angle is half of the central angle."
+  },
+  "circle-theorems-polyhedra-2": {
+   "question": "How many convex regular polyhedra are there?",
+   "choices": [
+    "6",
+    "5",
+    "4",
+    "20"
+   ],
+   "explanation": "They have 4, 6, 8, 12, or 20 faces."
+  },
+  "circle-theorems-polyhedra-3": {
+   "question": "What is “호” in English?",
+   "choices": [
+    "sector",
+    "arc",
+    "inscribed angle",
+    "central angle"
+   ],
+   "explanation": "An arc is a part of a circle between two points."
+  },
+  "circle-theorems-polyhedra-4": {
+   "question": "What is “현” in English?",
+   "choices": [
+    "chord",
+    "sector",
+    "inscribed angle",
+    "arc"
+   ],
+   "explanation": "A chord is a segment that joins two points on a circle."
+  },
+  "polygons-symmetry-5": {
+   "question": "A rectangle is 6 cm long and 4 cm wide. What is its area?",
+   "choices": [
+    "10 cm²",
+    "20 cm²",
+    "24 cm²",
+    "48 cm²"
+   ],
+   "explanation": "6 × 4 = 24."
+  },
+  "area-solids-5": {
+   "question": "A parallelogram has a base of 7 cm and a height of 4 cm. What is its area?",
+   "choices": [
+    "11 cm²",
+    "14 cm²",
+    "22 cm²",
+    "28 cm²"
+   ],
+   "explanation": "Base × height = 7 × 4 = 28."
+  },
+  "area-solids-6": {
+   "question": "A trapezoid has bases of 4 cm and 6 cm and a height of 3 cm. What is its area?",
+   "choices": [
+    "13 cm²",
+    "15 cm²",
+    "30 cm²",
+    "72 cm²"
+   ],
+   "explanation": "(4 + 6) × 3 ÷ 2 = 15."
+  },
+  "area-solids-7": {
+   "question": "A cube has edges of 3 cm. What is its surface area?",
+   "choices": [
+    "9 cm²",
+    "27 cm²",
+    "36 cm²",
+    "54 cm²"
+   ],
+   "explanation": "Each face is 9 cm², and 6 × 9 = 54."
+  },
+  "area-solids-8": {
+   "question": "A box is 5 cm long, 3 cm wide, and 2 cm tall. What is its volume?",
+   "choices": [
+    "10 cm³",
+    "15 cm³",
+    "30 cm³",
+    "62 cm³"
+   ],
+   "explanation": "5 × 3 × 2 = 30."
+  },
+  "area-solids-9": {
+   "question": "A pyramid has a base area of 12 cm² and a height of 5 cm. What is its volume?",
+   "choices": [
+    "17 cm³",
+    "20 cm³",
+    "30 cm³",
+    "60 cm³"
+   ],
+   "explanation": "12 × 5 ÷ 3 = 20."
+  },
+  "circles-5": {
+   "question": "A circle has a radius of 5 cm. What is its area?",
+   "choices": [
+    "5π cm²",
+    "10π cm²",
+    "20π cm²",
+    "25π cm²"
+   ],
+   "explanation": "π × 5 × 5 = 25π."
+  },
+  "circles-6": {
+   "question": "A circle has a diameter of 10 cm. About how long is its circumference?",
+   "choices": [
+    "13.1 cm",
+    "31.4 cm",
+    "62.8 cm",
+    "78.5 cm"
+   ],
+   "explanation": "3.14 × 10 = 31.4."
+  },
+  "pythagoras-round-solids-5": {
+   "question": "A cylinder has a radius of 2 cm and a height of 5 cm. What is its volume?",
+   "choices": [
+    "10π cm³",
+    "20π cm³",
+    "28π cm³",
+    "50π cm³"
+   ],
+   "explanation": "π × 2² × 5 = 20π."
+  },
+  "pythagoras-round-solids-6": {
+   "question": "You unfold a cylinder. What shape is the side?",
+   "choices": [
+    "a circle",
+    "a triangle",
+    "a rectangle",
+    "a trapezoid"
+   ],
+   "explanation": "The side opens into a rectangle. Its length is the circumference."
+  },
+  "pythagoras-round-solids-7": {
+   "question": "A cone has a radius of 3 cm and a slant height of 4 cm. What is its surface area?",
+   "choices": [
+    "12π cm²",
+    "21π cm²",
+    "24π cm²",
+    "36π cm²"
+   ],
+   "explanation": "π × 3² + π × 3 × 4 = 9π + 12π = 21π."
+  },
+  "pythagoras-round-solids-8": {
+   "question": "A sphere has a radius of 3 cm. What is its surface area?",
+   "choices": [
+    "9π cm²",
+    "12π cm²",
+    "27π cm²",
+    "36π cm²"
+   ],
+   "explanation": "4 × π × 3² = 36π."
+  },
+  "circle-theorems-polyhedra-5": {
+   "question": "A sector has a radius of 6 cm and a central angle of 60°. What is its area?",
+   "choices": [
+    "2π cm²",
+    "6π cm²",
+    "12π cm²",
+    "36π cm²"
+   ],
+   "explanation": "π × 36 × 60 ÷ 360 = 6π."
+  }
+ },
+ "links": {
+  "hydrogen": {
+   "text": "Connect the two H atoms. You get one line segment.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "carbon-dioxide": {
+   "text": "O, C, and O are in a straight line. The angle at C is 180°.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "hydrogen-cyanide": {
+   "text": "H, C, and N are in a straight line, so the angle at C is 180°.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "acetylene": {
+   "text": "All four atoms are in one straight line.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "water": {
+   "text": "The angle at O is about 104.5°, so it is obtuse. The two O-H lengths are equal, so H, O, and H make an isosceles triangle.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "ozone": {
+   "text": "Ozone is bent, not straight. Its angle is about 117°, which is obtuse.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "sulfur-dioxide": {
+   "text": "The angle at S is about 119°, so it is obtuse. Joining the three atoms makes an isosceles triangle.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "ammonia": {
+   "text": "The three H atoms make an equilateral triangle. N sits above it, like the top of a short pyramid.",
+   "accuracy": "It is a triangular pyramid, but not a regular tetrahedron."
+  },
+  "methane": {
+   "text": "The four H atoms are the corners of a regular tetrahedron. C is at its center. The angle between two bonds is about 109.5°.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "carbon-tetrachloride": {
+   "text": "The four Cl atoms are the corners of a regular tetrahedron, with C at the center.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "chloroform": {
+   "text": "The atoms around C make a tetrahedron, but it is not regular. The C-H and C-Cl lengths are different.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "formaldehyde": {
+   "text": "All four atoms are in one plane. The line through C and O is a line of symmetry.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "ethylene": {
+   "text": "All six atoms are in one plane. Join the four H atoms and you get a rectangle.",
+   "accuracy": "This uses the centers of the atoms as points."
+  },
+  "benzene": {
+   "text": "The six C atoms make a flat regular hexagon. Each angle is 120°.",
+   "accuracy": "The drawing shows single and double bonds, but the six C-C lengths are really equal."
+  },
+  "cyclopropane": {
+   "text": "The three C atoms make an equilateral triangle. Each angle is 60°.",
+   "accuracy": "This is about the C atoms only. The H atoms are above and below the triangle."
+  },
+  "cyclobutane": {
+   "text": "We often draw it as a square. The real ring is bent, so it is not a flat square.",
+   "accuracy": "Its ring angles are about 88°, not 90°."
+  },
+  "cyclopentane": {
+   "text": "We often draw it as a regular pentagon. The real ring is not flat.",
+   "accuracy": "In its common envelope shape, one C atom is out of the plane of the other four."
+  },
+  "cyclohexane": {
+   "text": "We often draw it as a hexagon, like benzene. The real ring is not flat. Its most stable shape is called a chair.",
+   "accuracy": "Only benzene has the flat regular hexagon here."
+  },
+  "buckminsterfullerene": {
+   "text": "It has 12 pentagons and 20 hexagons, like a classic soccer ball. That makes 60 corners and 90 edges.",
+   "accuracy": "It uses two kinds of faces, so it is not a regular polyhedron."
+  }
+ }
+}

@@ -1,0 +1,710 @@
+{
+ "1": {
+  "name": "Hydrogen",
+  "alt": "",
+  "use1": "Fuel for some rockets",
+  "use2": "Used to make ammonia for fertilizer"
+ },
+ "2": {
+  "name": "Helium",
+  "alt": "",
+  "use1": "Makes party balloons float",
+  "use2": "Keeps MRI machine magnets very cold"
+ },
+ "3": {
+  "name": "Lithium",
+  "alt": "",
+  "use1": "Rechargeable batteries in phones and cars",
+  "use2": "Added to some strong, heat-resistant glass"
+ },
+ "4": {
+  "name": "Beryllium",
+  "alt": "",
+  "use1": "Mirrors of the James Webb Space Telescope",
+  "use2": "Windows that let X-rays out of X-ray tubes"
+ },
+ "5": {
+  "name": "Boron",
+  "alt": "",
+  "use1": "Heat-resistant glass for cooking and labs",
+  "use2": "Borax, used in some cleaners"
+ },
+ "6": {
+  "name": "Carbon",
+  "alt": "",
+  "use1": "Graphite in pencils",
+  "use2": "Diamonds in jewelry and cutting tools"
+ },
+ "7": {
+  "name": "Nitrogen",
+  "alt": "",
+  "use1": "Fills chip bags to protect the chips",
+  "use2": "Liquid nitrogen freezes things quickly"
+ },
+ "8": {
+  "name": "Oxygen",
+  "alt": "",
+  "use1": "We breathe it to live",
+  "use2": "Helps patients breathe in hospitals"
+ },
+ "9": {
+  "name": "Fluorine",
+  "alt": "",
+  "use1": "Fluoride in toothpaste helps protect teeth",
+  "use2": "Used to make nonstick pan coatings"
+ },
+ "10": {
+  "name": "Neon",
+  "alt": "",
+  "use1": "Bright red-orange neon signs",
+  "use2": "Used in some lasers"
+ },
+ "11": {
+  "name": "Sodium",
+  "alt": "",
+  "use1": "Part of table salt",
+  "use2": "Part of baking soda"
+ },
+ "12": {
+  "name": "Magnesium",
+  "alt": "",
+  "use1": "Light metal parts for cars and laptops",
+  "use2": "Part of chlorophyll, which makes leaves green"
+ },
+ "13": {
+  "name": "Aluminum",
+  "alt": "",
+  "use1": "Foil and drink cans",
+  "use2": "Light airplane parts"
+ },
+ "14": {
+  "name": "Silicon",
+  "alt": "",
+  "use1": "Computer chips",
+  "use2": "Solar panels"
+ },
+ "15": {
+  "name": "Phosphorus",
+  "alt": "",
+  "use1": "Fertilizer that helps plants grow",
+  "use2": "Part of the striking strip on matchboxes"
+ },
+ "16": {
+  "name": "Sulfur",
+  "alt": "",
+  "use1": "Makes rubber tires stronger",
+  "use2": "Used to make sulfuric acid"
+ },
+ "17": {
+  "name": "Chlorine",
+  "alt": "",
+  "use1": "Its compounds keep pool water clean",
+  "use2": "Part of PVC plastic pipes"
+ },
+ "18": {
+  "name": "Argon",
+  "alt": "",
+  "use1": "Protects hot metal during welding",
+  "use2": "Fills the gap in some double-pane windows"
+ },
+ "19": {
+  "name": "Potassium",
+  "alt": "",
+  "use1": "Fertilizer that helps plants grow",
+  "use2": "Bananas and potatoes contain it"
+ },
+ "20": {
+  "name": "Calcium",
+  "alt": "",
+  "use1": "Helps build strong bones and teeth",
+  "use2": "Part of cement and chalk"
+ },
+ "21": {
+  "name": "Scandium",
+  "alt": "",
+  "use1": "Strong, light metal for some bikes and airplanes",
+  "use2": "Used in some very bright lamps"
+ },
+ "22": {
+  "name": "Titanium",
+  "alt": "",
+  "use1": "Artificial joints and dental implants",
+  "use2": "White color in paint and sunscreen"
+ },
+ "23": {
+  "name": "Vanadium",
+  "alt": "",
+  "use1": "Makes steel tools stronger",
+  "use2": "Used in some large batteries"
+ },
+ "24": {
+  "name": "Chromium",
+  "alt": "",
+  "use1": "Shiny coating on car and bike parts",
+  "use2": "Helps stainless steel resist rust"
+ },
+ "25": {
+  "name": "Manganese",
+  "alt": "",
+  "use1": "Makes steel stronger",
+  "use2": "Used in common AA batteries"
+ },
+ "26": {
+  "name": "Iron",
+  "alt": "",
+  "use1": "Steel for buildings and bridges",
+  "use2": "Helps red blood cells carry oxygen"
+ },
+ "27": {
+  "name": "Cobalt",
+  "alt": "",
+  "use1": "Rechargeable batteries",
+  "use2": "Deep blue color in glass and pottery"
+ },
+ "28": {
+  "name": "Nickel",
+  "alt": "",
+  "use1": "Part of the U.S. five-cent coin",
+  "use2": "Part of many stainless steels"
+ },
+ "29": {
+  "name": "Copper",
+  "alt": "",
+  "use1": "Electric wires",
+  "use2": "Water pipes"
+ },
+ "30": {
+  "name": "Zinc",
+  "alt": "",
+  "use1": "Coats steel to stop rust",
+  "use2": "Zinc oxide in some sunscreens"
+ },
+ "31": {
+  "name": "Gallium",
+  "alt": "",
+  "use1": "LED lights",
+  "use2": "Fast chips in phones"
+ },
+ "32": {
+  "name": "Germanium",
+  "alt": "",
+  "use1": "Lenses for heat-sensing cameras",
+  "use2": "Fiber-optic cables"
+ },
+ "33": {
+  "name": "Arsenic",
+  "alt": "",
+  "use1": "Used in some computer chips",
+  "use2": "Used in some LEDs and lasers"
+ },
+ "34": {
+  "name": "Selenium",
+  "alt": "",
+  "use1": "Takes away unwanted color in glass",
+  "use2": "Bodies need a tiny amount from food"
+ },
+ "35": {
+  "name": "Bromine",
+  "alt": "",
+  "use1": "Used in materials that slow down fire",
+  "use2": "Its silver compound was used in photo film"
+ },
+ "36": {
+  "name": "Krypton",
+  "alt": "",
+  "use1": "Fills some light bulbs",
+  "use2": "Used in some lasers"
+ },
+ "37": {
+  "name": "Rubidium",
+  "alt": "",
+  "use1": "Very exact atomic clocks",
+  "use2": "Used in some special glass"
+ },
+ "38": {
+  "name": "Strontium",
+  "alt": "",
+  "use1": "Red color in fireworks",
+  "use2": "Glow-in-the-dark materials"
+ },
+ "39": {
+  "name": "Yttrium",
+  "alt": "",
+  "use1": "White LED lights",
+  "use2": "Used in some lasers"
+ },
+ "40": {
+  "name": "Zirconium",
+  "alt": "",
+  "use1": "Tubes that hold fuel in nuclear power plants",
+  "use2": "Its compounds make tough ceramics, like dental crowns"
+ },
+ "41": {
+  "name": "Niobium",
+  "alt": "",
+  "use1": "Makes steel pipelines stronger",
+  "use2": "Strong magnets in MRI machines"
+ },
+ "42": {
+  "name": "Molybdenum",
+  "alt": "",
+  "use1": "Makes steel strong even when hot",
+  "use2": "Its sulfur compound is a slippery lubricant"
+ },
+ "43": {
+  "name": "Technetium",
+  "alt": "",
+  "use1": "Helps doctors take pictures inside the body",
+  "use2": "It was the first element made artificially"
+ },
+ "44": {
+  "name": "Ruthenium",
+  "alt": "",
+  "use1": "Makes electrical contacts last longer",
+  "use2": "Used in some hard drives"
+ },
+ "45": {
+  "name": "Rhodium",
+  "alt": "",
+  "use1": "Helps clean car exhaust",
+  "use2": "Shiny coating on some jewelry"
+ },
+ "46": {
+  "name": "Palladium",
+  "alt": "",
+  "use1": "Helps clean car exhaust",
+  "use2": "Part of some white gold"
+ },
+ "47": {
+  "name": "Silver",
+  "alt": "",
+  "use1": "Jewelry, spoons, and forks",
+  "use2": "Electrical parts, because it carries electricity very well"
+ },
+ "48": {
+  "name": "Cadmium",
+  "alt": "",
+  "use1": "Used in some rechargeable batteries",
+  "use2": "Yellow and red colors in some artist paints"
+ },
+ "49": {
+  "name": "Indium",
+  "alt": "",
+  "use1": "Clear layer that helps touchscreens work",
+  "use2": "Used in some solders that join metal parts"
+ },
+ "50": {
+  "name": "Tin",
+  "alt": "",
+  "use1": "Coats steel food cans",
+  "use2": "Mixed with copper to make bronze"
+ },
+ "51": {
+  "name": "Antimony",
+  "alt": "",
+  "use1": "Helps materials resist fire",
+  "use2": "Makes the lead in car batteries harder"
+ },
+ "52": {
+  "name": "Tellurium",
+  "alt": "",
+  "use1": "Used in some solar panels",
+  "use2": "Used in small coolers that run on electricity"
+ },
+ "53": {
+  "name": "Iodine",
+  "alt": "",
+  "use1": "Added to salt to keep people healthy",
+  "use2": "Used to clean skin before surgery"
+ },
+ "54": {
+  "name": "Xenon",
+  "alt": "",
+  "use1": "Very bright lamps, like some car headlights",
+  "use2": "Engines on some spacecraft"
+ },
+ "55": {
+  "name": "Cesium",
+  "alt": "",
+  "use1": "Atomic clocks that define one second",
+  "use2": "Used in some drilling fluids for oil wells"
+ },
+ "56": {
+  "name": "Barium",
+  "alt": "",
+  "use1": "A barium drink helps doctors see the stomach on X-rays",
+  "use2": "Green color in fireworks"
+ },
+ "57": {
+  "name": "Lanthanum",
+  "alt": "",
+  "use1": "Special glass for camera lenses",
+  "use2": "Batteries in some hybrid cars"
+ },
+ "58": {
+  "name": "Cerium",
+  "alt": "",
+  "use1": "Polishes glass smooth",
+  "use2": "Makes sparks in lighter flints"
+ },
+ "59": {
+  "name": "Praseodymium",
+  "alt": "",
+  "use1": "Used in some strong magnets",
+  "use2": "Gives glass and ceramics a yellow or green color"
+ },
+ "60": {
+  "name": "Neodymium",
+  "alt": "",
+  "use1": "Very strong magnets in headphones",
+  "use2": "Magnets in wind turbines"
+ },
+ "61": {
+  "name": "Promethium",
+  "alt": "",
+  "use1": "Used in a few special long-lasting batteries",
+  "use2": "It is radioactive and very rare in nature"
+ },
+ "62": {
+  "name": "Samarium",
+  "alt": "",
+  "use1": "Magnets that work even when very hot",
+  "use2": "Used in one medicine for bone pain"
+ },
+ "63": {
+  "name": "Europium",
+  "alt": "",
+  "use1": "Red and blue glow in some screens and lamps",
+  "use2": "Glowing marks on euro bills that help spot fakes"
+ },
+ "64": {
+  "name": "Gadolinium",
+  "alt": "",
+  "use1": "Makes some MRI pictures clearer",
+  "use2": "Controls reactions in some nuclear reactors"
+ },
+ "65": {
+  "name": "Terbium",
+  "alt": "",
+  "use1": "Green glow in some lamps and screens",
+  "use2": "Materials that change shape in a magnetic field"
+ },
+ "66": {
+  "name": "Dysprosium",
+  "alt": "",
+  "use1": "Helps strong magnets work at high heat",
+  "use2": "Magnets in electric car motors"
+ },
+ "67": {
+  "name": "Holmium",
+  "alt": "",
+  "use1": "Lasers used in some surgeries",
+  "use2": "Helps make very strong magnetic fields"
+ },
+ "68": {
+  "name": "Erbium",
+  "alt": "",
+  "use1": "Boosts light signals in internet cables",
+  "use2": "Gives glass a pink color"
+ },
+ "69": {
+  "name": "Thulium",
+  "alt": "",
+  "use1": "Used in some medical lasers",
+  "use2": "Used in some small portable X-ray devices"
+ },
+ "70": {
+  "name": "Ytterbium",
+  "alt": "",
+  "use1": "Strong lasers that cut metal",
+  "use2": "Some of the most exact atomic clocks"
+ },
+ "71": {
+  "name": "Lutetium",
+  "alt": "",
+  "use1": "Used in some cancer treatments",
+  "use2": "Crystals in PET scanners in hospitals"
+ },
+ "72": {
+  "name": "Hafnium",
+  "alt": "",
+  "use1": "Control rods in some nuclear reactors",
+  "use2": "Its compound is used in tiny computer chips"
+ },
+ "73": {
+  "name": "Tantalum",
+  "alt": "",
+  "use1": "Tiny parts that store charge in phones",
+  "use2": "Used for some implants in the body"
+ },
+ "74": {
+  "name": "Tungsten",
+  "alt": "",
+  "use1": "Thin wire inside old-style light bulbs",
+  "use2": "Very hard drill bits"
+ },
+ "75": {
+  "name": "Rhenium",
+  "alt": "",
+  "use1": "Parts of jet engines",
+  "use2": "Helps make high-quality gasoline"
+ },
+ "76": {
+  "name": "Osmium",
+  "alt": "",
+  "use1": "Hard tips on some fountain pens",
+  "use2": "Its compound helps show cells under a microscope"
+ },
+ "77": {
+  "name": "Iridium",
+  "alt": "",
+  "use1": "Long-lasting spark plugs",
+  "use2": "Containers for growing crystals at high heat"
+ },
+ "78": {
+  "name": "Platinum",
+  "alt": "",
+  "use1": "Jewelry",
+  "use2": "Helps clean car exhaust"
+ },
+ "79": {
+  "name": "Gold",
+  "alt": "",
+  "use1": "Jewelry and medals",
+  "use2": "Thin connections in electronics"
+ },
+ "80": {
+  "name": "Mercury",
+  "alt": "",
+  "use1": "Used in some older thermometers",
+  "use2": "A tiny amount is inside fluorescent lamps"
+ },
+ "81": {
+  "name": "Thallium",
+  "alt": "",
+  "use1": "Used in some heart scans",
+  "use2": "Used in some special glass and lenses"
+ },
+ "82": {
+  "name": "Lead",
+  "alt": "",
+  "use1": "Car batteries",
+  "use2": "Blocks X-rays at the doctor's office"
+ },
+ "83": {
+  "name": "Bismuth",
+  "alt": "",
+  "use1": "Used in some stomach medicines",
+  "use2": "Replaces lead in some solders"
+ },
+ "84": {
+  "name": "Polonium",
+  "alt": "",
+  "use1": "Used in some devices that remove static electricity",
+  "use2": "Was a heat source for some space missions"
+ },
+ "85": {
+  "name": "Astatine",
+  "alt": "",
+  "use1": "Studied as a possible cancer treatment",
+  "use2": "One of the rarest natural elements on Earth"
+ },
+ "86": {
+  "name": "Radon",
+  "alt": "",
+  "use1": "Homes are tested for it because it can harm lungs",
+  "use2": "Scientists measure it to study groundwater"
+ },
+ "87": {
+  "name": "Francium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "It is so unstable that it has no everyday use"
+ },
+ "88": {
+  "name": "Radium",
+  "alt": "",
+  "use1": "Once used to make watch hands glow",
+  "use2": "Used in some cancer treatments"
+ },
+ "89": {
+  "name": "Actinium",
+  "alt": "",
+  "use1": "Studied for cancer treatment",
+  "use2": "Used as a source of neutrons in science"
+ },
+ "90": {
+  "name": "Thorium",
+  "alt": "",
+  "use1": "Glowing mantles in old gas lamps",
+  "use2": "Studied as a fuel for nuclear power"
+ },
+ "91": {
+  "name": "Protactinium",
+  "alt": "",
+  "use1": "Used mostly in science research",
+  "use2": "Helps scientists date ocean mud"
+ },
+ "92": {
+  "name": "Uranium",
+  "alt": "",
+  "use1": "Fuel for nuclear power plants",
+  "use2": "Once used to color glass yellow-green"
+ },
+ "93": {
+  "name": "Neptunium",
+  "alt": "",
+  "use1": "Used to make plutonium for space missions",
+  "use2": "Used in some neutron detectors"
+ },
+ "94": {
+  "name": "Plutonium",
+  "alt": "",
+  "use1": "Powers some spacecraft, like Mars rovers",
+  "use2": "Used in some nuclear reactor fuel"
+ },
+ "95": {
+  "name": "Americium",
+  "alt": "",
+  "use1": "Tiny amounts in some smoke detectors",
+  "use2": "Used in some tools that measure thickness"
+ },
+ "96": {
+  "name": "Curium",
+  "alt": "",
+  "use1": "Used in tools that study rocks on Mars",
+  "use2": "Named after Marie and Pierre Curie"
+ },
+ "97": {
+  "name": "Berkelium",
+  "alt": "",
+  "use1": "Used to make heavier elements",
+  "use2": "Named after Berkeley, California"
+ },
+ "98": {
+  "name": "Californium",
+  "alt": "",
+  "use1": "Helps start some nuclear reactors",
+  "use2": "Helps find metals and oil underground"
+ },
+ "99": {
+  "name": "Einsteinium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Albert Einstein"
+ },
+ "100": {
+  "name": "Fermium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Enrico Fermi"
+ },
+ "101": {
+  "name": "Mendelevium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Dmitri Mendeleev, who made a famous periodic table"
+ },
+ "102": {
+  "name": "Nobelium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Alfred Nobel"
+ },
+ "103": {
+  "name": "Lawrencium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Ernest Lawrence"
+ },
+ "104": {
+  "name": "Rutherfordium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Ernest Rutherford"
+ },
+ "105": {
+  "name": "Dubnium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Dubna, a city in Russia"
+ },
+ "106": {
+  "name": "Seaborgium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Glenn Seaborg"
+ },
+ "107": {
+  "name": "Bohrium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Niels Bohr"
+ },
+ "108": {
+  "name": "Hassium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Hesse, a state in Germany"
+ },
+ "109": {
+  "name": "Meitnerium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Lise Meitner"
+ },
+ "110": {
+  "name": "Darmstadtium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Darmstadt, a city in Germany"
+ },
+ "111": {
+  "name": "Roentgenium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Wilhelm Röntgen, who discovered X-rays"
+ },
+ "112": {
+  "name": "Copernicium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Nicolaus Copernicus"
+ },
+ "113": {
+  "name": "Nihonium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Japan (Nihon)"
+ },
+ "114": {
+  "name": "Flerovium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after the Flerov lab in Russia"
+ },
+ "115": {
+  "name": "Moscovium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after the Moscow region"
+ },
+ "116": {
+  "name": "Livermorium",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after a lab in Livermore, California"
+ },
+ "117": {
+  "name": "Tennessine",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after the state of Tennessee"
+ },
+ "118": {
+  "name": "Oganesson",
+  "alt": "",
+  "use1": "Used only in science research",
+  "use2": "Named after Yuri Oganessian"
+ }
+}

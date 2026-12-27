@@ -1,0 +1,686 @@
+{
+ "wordSets": [
+  {
+   "id": "first",
+   "items": [
+    "e:1",
+    "e:6",
+    "e:7",
+    "e:8",
+    "e:2",
+    "e:10",
+    "e:20",
+    "e:3"
+   ]
+  },
+  {
+   "id": "metals",
+   "items": [
+    "e:26",
+    "e:29",
+    "e:79",
+    "e:47",
+    "e:30",
+    "e:82",
+    "e:13",
+    "e:50"
+   ]
+  },
+  {
+   "id": "daily",
+   "items": [
+    "m:water",
+    "m:carbon-dioxide",
+    "m:glucose",
+    "m:lactic-acid",
+    "m:ammonia",
+    "m:ozone",
+    "m:methane",
+    "m:ethanol"
+   ]
+  },
+  {
+   "id": "states",
+   "items": [
+    "w:element",
+    "w:atom",
+    "w:molecule",
+    "w:bond",
+    "w:gas",
+    "w:liquid",
+    "w:solid",
+    "w:metal"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "id": "element",
+   "hanja": "元素"
+  },
+  {
+   "id": "atom",
+   "hanja": "原子"
+  },
+  {
+   "id": "molecule",
+   "hanja": "分子"
+  },
+  {
+   "id": "bond",
+   "hanja": "結合"
+  },
+  {
+   "id": "periodic-table",
+   "hanja": "週期律表"
+  },
+  {
+   "id": "metal",
+   "hanja": "金屬"
+  },
+  {
+   "id": "nonmetal",
+   "hanja": "非金屬"
+  },
+  {
+   "id": "gas",
+   "hanja": "氣體"
+  },
+  {
+   "id": "liquid",
+   "hanja": "液體"
+  },
+  {
+   "id": "solid",
+   "hanja": "固體"
+  },
+  {
+   "id": "proton",
+   "hanja": "陽性子"
+  },
+  {
+   "id": "neutron",
+   "hanja": "中性子"
+  },
+  {
+   "id": "electron",
+   "hanja": "電子"
+  },
+  {
+   "id": "nucleus",
+   "hanja": "原子核"
+  },
+  {
+   "id": "symbol",
+   "hanja": null
+  },
+  {
+   "id": "formula",
+   "hanja": "化學式"
+  },
+  {
+   "id": "matter",
+   "hanja": "物質"
+  },
+  {
+   "id": "compound",
+   "hanja": "化合物"
+  },
+  {
+   "id": "mixture",
+   "hanja": "混合物"
+  },
+  {
+   "id": "reaction",
+   "hanja": "反應"
+  },
+  {
+   "id": "acid",
+   "hanja": "酸"
+  },
+  {
+   "id": "air",
+   "hanja": "空氣"
+  },
+  {
+   "id": "temperature",
+   "hanja": "溫度"
+  },
+  {
+   "id": "solution",
+   "hanja": "溶液"
+  },
+  {
+   "id": "melt",
+   "hanja": null
+  },
+  {
+   "id": "freeze",
+   "hanja": null
+  },
+  {
+   "id": "boil",
+   "hanja": null
+  },
+  {
+   "id": "burn",
+   "hanja": null
+  },
+  {
+   "id": "experiment",
+   "hanja": "實驗"
+  },
+  {
+   "id": "model",
+   "hanja": "模型"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "water",
+   "blank": 1,
+   "wrong": [
+    "탄소",
+    "질소",
+    "염소"
+   ]
+  },
+  {
+   "id": "rust",
+   "blank": 0,
+   "wrong": [
+    "금",
+    "네온",
+    "헬륨"
+   ]
+  },
+  {
+   "id": "balloon",
+   "blank": 0,
+   "wrong": [
+    "철",
+    "물",
+    "소금"
+   ]
+  },
+  {
+   "id": "salt",
+   "blank": 0,
+   "wrong": [
+    "설탕",
+    "얼음",
+    "식초"
+   ]
+  },
+  {
+   "id": "diamond",
+   "blank": 1,
+   "wrong": [
+    "수소",
+    "산소",
+    "질소"
+   ]
+  },
+  {
+   "id": "plants",
+   "blank": 3,
+   "wrong": [
+    "탄소",
+    "염소",
+    "수소"
+   ]
+  },
+  {
+   "id": "copper",
+   "blank": 0,
+   "wrong": [
+    "유리",
+    "고무",
+    "종이"
+   ]
+  },
+  {
+   "id": "ice",
+   "blank": 1,
+   "wrong": [
+    "액체",
+    "기체",
+    "원자"
+   ]
+  },
+  {
+   "id": "steam",
+   "blank": 1,
+   "wrong": [
+    "고체",
+    "액체",
+    "분자"
+   ]
+  },
+  {
+   "id": "bonding",
+   "blank": 2,
+   "wrong": [
+    "전자",
+    "양성자",
+    "중성자"
+   ]
+  },
+  {
+   "id": "breath",
+   "blank": 1,
+   "wrong": [
+    "탄소",
+    "염소",
+    "붕소"
+   ]
+  },
+  {
+   "id": "mercury",
+   "blank": 0,
+   "wrong": [
+    "철",
+    "금",
+    "은"
+   ]
+  },
+  {
+   "id": "bones",
+   "blank": 1,
+   "wrong": [
+    "네온",
+    "헬륨",
+    "우라늄"
+   ]
+  },
+  {
+   "id": "table",
+   "blank": 1,
+   "wrong": [
+    "분자",
+    "기체",
+    "전자"
+   ]
+  },
+  {
+   "id": "fuel",
+   "blank": 0,
+   "wrong": [
+    "물",
+    "네온",
+    "헬륨"
+   ]
+  },
+  {
+   "id": "ring",
+   "blank": 1,
+   "wrong": [
+    "상자",
+    "나무",
+    "의자"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "water-molecule"
+  },
+  {
+   "id": "air"
+  },
+  {
+   "id": "carbon"
+  },
+  {
+   "id": "rust"
+  },
+  {
+   "id": "states"
+  },
+  {
+   "id": "ozone"
+  },
+  {
+   "id": "sugar"
+  },
+  {
+   "id": "ball"
+  }
+ ],
+ "secrets": [
+  {
+   "id": "hydrogen",
+   "parts": [
+    {
+     "ko": "수",
+     "hanja": "水"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "oxygen",
+   "parts": [
+    {
+     "ko": "산",
+     "hanja": "酸"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "nitrogen",
+   "parts": [
+    {
+     "ko": "질",
+     "hanja": "窒"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "carbon",
+   "parts": [
+    {
+     "ko": "탄",
+     "hanja": "炭"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "chlorine",
+   "parts": [
+    {
+     "ko": "염",
+     "hanja": "鹽"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "boron",
+   "parts": [
+    {
+     "ko": "붕",
+     "hanja": "硼"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "mercury",
+   "parts": [
+    {
+     "ko": "수",
+     "hanja": "水"
+    },
+    {
+     "ko": "은",
+     "hanja": "銀"
+    }
+   ]
+  },
+  {
+   "id": "platinum",
+   "parts": [
+    {
+     "ko": "백",
+     "hanja": "白"
+    },
+    {
+     "ko": "금",
+     "hanja": "金"
+    }
+   ]
+  },
+  {
+   "id": "element",
+   "parts": [
+    {
+     "ko": "원",
+     "hanja": "元"
+    },
+    {
+     "ko": "소",
+     "hanja": "素"
+    }
+   ]
+  },
+  {
+   "id": "atom",
+   "parts": [
+    {
+     "ko": "원",
+     "hanja": "原"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    }
+   ]
+  },
+  {
+   "id": "molecule",
+   "parts": [
+    {
+     "ko": "분",
+     "hanja": "分"
+    },
+    {
+     "ko": "자",
+     "hanja": "子"
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "parts": [
+    {
+     "ko": "기",
+     "hanja": "氣"
+    },
+    {
+     "ko": "체",
+     "hanja": "體"
+    }
+   ]
+  },
+  {
+   "id": "liquid",
+   "parts": [
+    {
+     "ko": "액",
+     "hanja": "液"
+    },
+    {
+     "ko": "체",
+     "hanja": "體"
+    }
+   ]
+  },
+  {
+   "id": "solid",
+   "parts": [
+    {
+     "ko": "고",
+     "hanja": "固"
+    },
+    {
+     "ko": "체",
+     "hanja": "體"
+    }
+   ]
+  },
+  {
+   "id": "bond",
+   "parts": [
+    {
+     "ko": "결",
+     "hanja": "結"
+    },
+    {
+     "ko": "합",
+     "hanja": "合"
+    }
+   ]
+  },
+  {
+   "id": "carbon-dioxide",
+   "parts": [
+    {
+     "ko": "이",
+     "hanja": "二"
+    },
+    {
+     "ko": "산",
+     "hanja": "酸"
+    },
+    {
+     "ko": "화",
+     "hanja": "化"
+    },
+    {
+     "ko": "탄소",
+     "hanja": "炭素"
+    }
+   ]
+  },
+  {
+   "id": "glucose",
+   "parts": [
+    {
+     "ko": "포도",
+     "hanja": "葡萄"
+    },
+    {
+     "ko": "당",
+     "hanja": "糖"
+    }
+   ]
+  },
+  {
+   "id": "fructose",
+   "parts": [
+    {
+     "ko": "과",
+     "hanja": "果"
+    },
+    {
+     "ko": "당",
+     "hanja": "糖"
+    }
+   ]
+  },
+  {
+   "id": "lactic-acid",
+   "parts": [
+    {
+     "ko": "젖",
+     "hanja": null
+    },
+    {
+     "ko": "산",
+     "hanja": "酸"
+    }
+   ]
+  },
+  {
+   "id": "periodic-table",
+   "parts": [
+    {
+     "ko": "주기",
+     "hanja": "週期"
+    },
+    {
+     "ko": "율",
+     "hanja": "律"
+    },
+    {
+     "ko": "표",
+     "hanja": "表"
+    }
+   ]
+  }
+ ],
+ "home": [
+  {
+   "id": "kimchi",
+   "type": "molecule",
+   "ref": "lactic-acid"
+  },
+  {
+   "id": "vinegar",
+   "type": "molecule",
+   "ref": "acetic-acid"
+  },
+  {
+   "id": "seaweed",
+   "type": "element",
+   "ref": "53"
+  },
+  {
+   "id": "salt",
+   "type": "element",
+   "ref": "11"
+  },
+  {
+   "id": "soda",
+   "type": "molecule",
+   "ref": "carbon-dioxide"
+  },
+  {
+   "id": "foil",
+   "type": "element",
+   "ref": "13"
+  },
+  {
+   "id": "spoon",
+   "type": "element",
+   "ref": "47"
+  },
+  {
+   "id": "pan",
+   "type": "element",
+   "ref": "26"
+  },
+  {
+   "id": "ripe",
+   "type": "molecule",
+   "ref": "ethylene"
+  },
+  {
+   "id": "eggshell",
+   "type": "element",
+   "ref": "20"
+  },
+  {
+   "id": "sanitizer",
+   "type": "molecule",
+   "ref": "ethanol"
+  },
+  {
+   "id": "yogurt",
+   "type": "molecule",
+   "ref": "lactic-acid"
+  }
+ ]
+}

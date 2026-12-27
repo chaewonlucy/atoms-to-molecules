@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "hydrogen",
+  "level": 1,
+  "formula": "H2",
+  "display": "H2",
+  "atoms": {
+   "H": 2
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 783,
+  "smiles": "[H][H]",
+  "groups": []
+ },
+ {
+  "id": "oxygen",
+  "level": 1,
+  "formula": "O2",
+  "display": "O2",
+  "atoms": {
+   "O": 2
+  },
+  "hazards": [
+   "oxidizer"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 977,
+  "smiles": "O=O",
+  "groups": []
+ },
+ {
+  "id": "nitrogen",
+  "level": 1,
+  "formula": "N2",
+  "display": "N2",
+  "atoms": {
+   "N": 2
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 947,
+  "smiles": "N#N",
+  "groups": []
+ },
+ {
+  "id": "chlorine",
+  "level": 1,
+  "formula": "Cl2",
+  "display": "Cl2",
+  "atoms": {
+   "Cl": 2
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 24526,
+  "smiles": "ClCl",
+  "groups": []
+ },
+ {
+  "id": "bromine",
+  "level": 1,
+  "formula": "Br2",
+  "display": "Br2",
+  "atoms": {
+   "Br": 2
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 24408,
+  "smiles": "BrBr",
+  "groups": []
+ },
+ {
+  "id": "hydrogen-chloride",
+  "level": 1,
+  "formula": "HCl",
+  "display": "HCl",
+  "atoms": {
+   "H": 1,
+   "Cl": 1
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "polar",
+  "cid": 313,
+  "smiles": "Cl",
+  "groups": []
+ },
+ {
+  "id": "hydrogen-bromide",
+  "level": 1,
+  "formula": "HBr",
+  "display": "HBr",
+  "atoms": {
+   "H": 1,
+   "Br": 1
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "polar",
+  "cid": 260,
+  "smiles": "Br",
+  "groups": []
+ },
+ {
+  "id": "water",
+  "level": 1,
+  "formula": "H2O",
+  "display": "H2O",
+  "atoms": {
+   "H": 2,
+   "O": 1
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "bent",
+  "polarity": "polar",
+  "cid": 962,
+  "smiles": "O",
+  "groups": []
+ },
+ {
+  "id": "ammonia",
+  "level": 1,
+  "formula": "NH3",
+  "display": "NH3",
+  "atoms": {
+   "N": 1,
+   "H": 3
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "pyramidal",
+  "polarity": "polar",
+  "cid": 222,
+  "smiles": "N",
+  "groups": []
+ },
+ {
+  "id": "methane",
+  "level": 1,
+  "formula": "CH4",
+  "display": "CH4",
+  "atoms": {
+   "C": 1,
+   "H": 4
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "non",
+  "cid": 297,
+  "smiles": "C",
+  "groups": []
+ },
+ {
+  "id": "carbon-dioxide",
+  "level": 2,
+  "formula": "CO2",
+  "display": "CO2",
+  "atoms": {
+   "C": 1,
+   "O": 2
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 280,
+  "smiles": "O=C=O",
+  "groups": []
+ },
+ {
+  "id": "ozone",
+  "level": 2,
+  "formula": "O3",
+  "display": "O3",
+  "atoms": {
+   "O": 3
+  },
+  "hazards": [
+   "toxic",
+   "oxidizer"
+  ],
+  "resonance": true,
+  "shape": "bent",
+  "polarity": "polar",
+  "cid": 24823,
+  "smiles": "[O-][O+]=O",
+  "groups": []
+ },
+ {
+  "id": "hydrogen-peroxide",
+  "level": 2,
+  "formula": "H2O2",
+  "display": "H2O2",
+  "atoms": {
+   "H": 2,
+   "O": 2
+  },
+  "hazards": [
+   "corrosive",
+   "oxidizer"
+  ],
+  "resonance": false,
+  "shape": "bentO",
+  "polarity": "polar",
+  "cid": 784,
+  "smiles": "OO",
+  "groups": []
+ },
+ {
+  "id": "chloromethane",
+  "level": 2,
+  "formula": "CH3Cl",
+  "display": "CH3Cl",
+  "atoms": {
+   "C": 1,
+   "H": 3,
+   "Cl": 1
+  },
+  "hazards": [
+   "flammable",
+   "harmful"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "polar",
+  "cid": 6327,
+  "smiles": "CCl",
+  "groups": [
+   "haloalkane"
+  ]
+ },
+ {
+  "id": "bromomethane",
+  "level": 2,
+  "formula": "CH3Br",
+  "display": "CH3Br",
+  "atoms": {
+   "C": 1,
+   "H": 3,
+   "Br": 1
+  },
+  "hazards": [
+   "toxic"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "polar",
+  "cid": 6323,
+  "smiles": "CBr",
+  "groups": [
+   "haloalkane"
+  ]
+ },
+ {
+  "id": "dichloromethane",
+  "level": 2,
+  "formula": "CH2Cl2",
+  "display": "CH2Cl2",
+  "atoms": {
+   "C": 1,
+   "H": 2,
+   "Cl": 2
+  },
+  "hazards": [
+   "harmful"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "polar",
+  "cid": 6344,
+  "smiles": "ClCCl",
+  "groups": [
+   "haloalkane"
+  ]
+ },
+ {
+  "id": "chloroform",
+  "level": 2,
+  "formula": "CHCl3",
+  "display": "CHCl3",
+  "atoms": {
+   "C": 1,
+   "H": 1,
+   "Cl": 3
+  },
+  "hazards": [
+   "toxic"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "polar",
+  "cid": 6212,
+  "smiles": "ClC(Cl)Cl",
+  "groups": [
+   "haloalkane"
+  ]
+ },
+ {
+  "id": "carbon-tetrachloride",
+  "level": 2,
+  "formula": "CCl4",
+  "display": "CCl4",
+  "atoms": {
+   "C": 1,
+   "Cl": 4
+  },
+  "hazards": [
+   "toxic"
+  ],
+  "resonance": false,
+  "shape": "tetrahedral",
+  "polarity": "non",
+  "cid": 5943,
+  "smiles": "ClC(Cl)(Cl)Cl",
+  "groups": [
+   "haloalkane"
+  ]
+ },
+ {
+  "id": "formaldehyde",
+  "level": 2,
+  "formula": "CH2O",
+  "display": "CH2O",
+  "atoms": {
+   "C": 1,
+   "H": 2,
+   "O": 1
+  },
+  "hazards": [
+   "toxic",
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "planar",
+  "polarity": "polar",
+  "cid": 712,
+  "smiles": "C=O",
+  "groups": [
+   "aldehyde"
+  ]
+ },
+ {
+  "id": "hydrogen-cyanide",
+  "level": 2,
+  "formula": "HCN",
+  "display": "HCN",
+  "atoms": {
+   "H": 1,
+   "C": 1,
+   "N": 1
+  },
+  "hazards": [
+   "toxic",
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "polar",
+  "cid": 768,
+  "smiles": "C#N",
+  "groups": []
+ },
+ {
+  "id": "nitrous-acid",
+  "level": 2,
+  "formula": "HNO2",
+  "display": "HNO2",
+  "atoms": {
+   "H": 1,
+   "N": 1,
+   "O": 2
+  },
+  "hazards": [
+   "harmful"
+  ],
+  "resonance": false,
+  "shape": "bentN",
+  "polarity": "polar",
+  "cid": 24529,
+  "smiles": "ON=O",
+  "groups": []
+ },
+ {
+  "id": "sulfur-dioxide",
+  "level": 2,
+  "formula": "SO2",
+  "display": "SO2",
+  "atoms": {
+   "S": 1,
+   "O": 2
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": true,
+  "shape": "bent",
+  "polarity": "polar",
+  "cid": 1119,
+  "smiles": "O=S=O",
+  "groups": []
+ },
+ {
+  "id": "ethane",
+  "level": 3,
+  "formula": "C2H6",
+  "display": "C2H6",
+  "atoms": {
+   "C": 2,
+   "H": 6
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "non",
+  "cid": 6324,
+  "smiles": "CC",
+  "groups": []
+ },
+ {
+  "id": "propane",
+  "level": 3,
+  "formula": "C3H8",
+  "display": "C3H8",
+  "atoms": {
+   "C": 3,
+   "H": 8
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "near",
+  "cid": 6334,
+  "smiles": "CCC",
+  "groups": []
+ },
+ {
+  "id": "butane",
+  "level": 3,
+  "formula": "C4H10",
+  "display": "C4H10",
+  "atoms": {
+   "C": 4,
+   "H": 10
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "near",
+  "cid": 7843,
+  "smiles": "CCCC",
+  "groups": []
+ },
+ {
+  "id": "isobutane",
+  "level": 3,
+  "formula": "C4H10",
+  "display": "C4H10",
+  "atoms": {
+   "C": 4,
+   "H": 10
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "near",
+  "cid": 6360,
+  "smiles": "CC(C)C",
+  "groups": []
+ },
+ {
+  "id": "ethylene",
+  "level": 3,
+  "formula": "C2H4",
+  "display": "C2H4",
+  "atoms": {
+   "C": 2,
+   "H": 4
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "planar",
+  "polarity": "non",
+  "cid": 6325,
+  "smiles": "C=C",
+  "groups": [
+   "alkene"
+  ]
+ },
+ {
+  "id": "propylene",
+  "level": 3,
+  "formula": "C3H6",
+  "display": "C3H6",
+  "atoms": {
+   "C": 3,
+   "H": 6
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "near",
+  "cid": 8252,
+  "smiles": "CC=C",
+  "groups": [
+   "alkene"
+  ]
+ },
+ {
+  "id": "acetylene",
+  "level": 3,
+  "formula": "C2H2",
+  "display": "C2H2",
+  "atoms": {
+   "C": 2,
+   "H": 2
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "linear",
+  "polarity": "non",
+  "cid": 6326,
+  "smiles": "C#C",
+  "groups": [
+   "alkyne"
+  ]
+ },
+ {
+  "id": "propyne",
+  "level": 3,
+  "formula": "C3H4",
+  "display": "C3H4",
+  "atoms": {
+   "C": 3,
+   "H": 4
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "mixedSp",
+  "polarity": "polar",
+  "cid": 6335,
+  "smiles": "CC#C",
+  "groups": [
+   "alkyne"
+  ]
+ },
+ {
+  "id": "methanol",
+  "level": 3,
+  "formula": "CH4O",
+  "display": "CH3OH",
+  "atoms": {
+   "C": 1,
+   "H": 4,
+   "O": 1
+  },
+  "hazards": [
+   "toxic",
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 887,
+  "smiles": "CO",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "ethanol",
+  "level": 3,
+  "formula": "C2H6O",
+  "display": "C2H5OH",
+  "atoms": {
+   "C": 2,
+   "H": 6,
+   "O": 1
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 702,
+  "smiles": "CCO",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "1-propanol",
+  "level": 3,
+  "formula": "C3H8O",
+  "display": "C3H8O",
+  "atoms": {
+   "C": 3,
+   "H": 8,
+   "O": 1
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 1031,
+  "smiles": "CCCO",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "2-propanol",
+  "level": 3,
+  "formula": "C3H8O",
+  "display": "C3H8O",
+  "atoms": {
+   "C": 3,
+   "H": 8,
+   "O": 1
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 3776,
+  "smiles": "CC(C)O",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "dimethyl-ether",
+  "level": 3,
+  "formula": "C2H6O",
+  "display": "CH3OCH3",
+  "atoms": {
+   "C": 2,
+   "H": 6,
+   "O": 1
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 8254,
+  "smiles": "COC",
+  "groups": [
+   "ether"
+  ]
+ },
+ {
+  "id": "methylamine",
+  "level": 3,
+  "formula": "CH5N",
+  "display": "CH3NH2",
+  "atoms": {
+   "C": 1,
+   "H": 5,
+   "N": 1
+  },
+  "hazards": [
+   "flammable",
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 6329,
+  "smiles": "CN",
+  "groups": [
+   "amine"
+  ]
+ },
+ {
+  "id": "acetone",
+  "level": 4,
+  "formula": "C3H6O",
+  "display": "C3H6O",
+  "atoms": {
+   "C": 3,
+   "H": 6,
+   "O": 1
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 180,
+  "smiles": "CC(C)=O",
+  "groups": [
+   "ketone"
+  ]
+ },
+ {
+  "id": "acetic-acid",
+  "level": 4,
+  "formula": "C2H4O2",
+  "display": "CH3COOH",
+  "atoms": {
+   "C": 2,
+   "H": 4,
+   "O": 2
+  },
+  "hazards": [
+   "corrosive",
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 176,
+  "smiles": "CC(O)=O",
+  "groups": [
+   "carboxylicAcid"
+  ]
+ },
+ {
+  "id": "formic-acid",
+  "level": 4,
+  "formula": "CH2O2",
+  "display": "HCOOH",
+  "atoms": {
+   "C": 1,
+   "H": 2,
+   "O": 2
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "planar",
+  "polarity": "polar",
+  "cid": 284,
+  "smiles": "OC=O",
+  "groups": [
+   "carboxylicAcid"
+  ]
+ },
+ {
+  "id": "acetaldehyde",
+  "level": 4,
+  "formula": "C2H4O",
+  "display": "CH3CHO",
+  "atoms": {
+   "C": 2,
+   "H": 4,
+   "O": 1
+  },
+  "hazards": [
+   "flammable",
+   "harmful"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 177,
+  "smiles": "CC=O",
+  "groups": [
+   "aldehyde"
+  ]
+ },
+ {
+  "id": "propanal",
+  "level": 4,
+  "formula": "C3H6O",
+  "display": "C3H6O",
+  "atoms": {
+   "C": 3,
+   "H": 6,
+   "O": 1
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 527,
+  "smiles": "CCC=O",
+  "groups": [
+   "aldehyde"
+  ]
+ },
+ {
+  "id": "propionic-acid",
+  "level": 4,
+  "formula": "C3H6O2",
+  "display": "C3H6O2",
+  "atoms": {
+   "C": 3,
+   "H": 6,
+   "O": 2
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 1032,
+  "smiles": "CCC(O)=O",
+  "groups": [
+   "carboxylicAcid"
+  ]
+ },
+ {
+  "id": "methyl-acetate",
+  "level": 4,
+  "formula": "C3H6O2",
+  "display": "C3H6O2",
+  "atoms": {
+   "C": 3,
+   "H": 6,
+   "O": 2
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 6584,
+  "smiles": "COC(C)=O",
+  "groups": [
+   "ester"
+  ]
+ },
+ {
+  "id": "ethyl-acetate",
+  "level": 4,
+  "formula": "C4H8O2",
+  "display": "C4H8O2",
+  "atoms": {
+   "C": 4,
+   "H": 8,
+   "O": 2
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 8857,
+  "smiles": "CCOC(C)=O",
+  "groups": [
+   "ester"
+  ]
+ },
+ {
+  "id": "urea",
+  "level": 4,
+  "formula": "CH4N2O",
+  "display": "CO(NH2)2",
+  "atoms": {
+   "C": 1,
+   "H": 4,
+   "N": 2,
+   "O": 1
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "ureaShape",
+  "polarity": "polar",
+  "cid": 1176,
+  "smiles": "NC(N)=O",
+  "groups": [
+   "amide"
+  ]
+ },
+ {
+  "id": "glycine",
+  "level": 4,
+  "formula": "C2H5NO2",
+  "display": "C2H5NO2",
+  "atoms": {
+   "C": 2,
+   "H": 5,
+   "N": 1,
+   "O": 2
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 750,
+  "smiles": "NCC(O)=O",
+  "groups": [
+   "carboxylicAcid",
+   "amine"
+  ]
+ },
+ {
+  "id": "alanine",
+  "level": 4,
+  "formula": "C3H7NO2",
+  "display": "C3H7NO2",
+  "atoms": {
+   "C": 3,
+   "H": 7,
+   "N": 1,
+   "O": 2
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 5950,
+  "smiles": "C[C@H](N)C(O)=O",
+  "groups": [
+   "carboxylicAcid",
+   "amine"
+  ]
+ },
+ {
+  "id": "ethylene-glycol",
+  "level": 4,
+  "formula": "C2H6O2",
+  "display": "C2H6O2",
+  "atoms": {
+   "C": 2,
+   "H": 6,
+   "O": 2
+  },
+  "hazards": [
+   "toxic"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 174,
+  "smiles": "OCCO",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "glycerol",
+  "level": 4,
+  "formula": "C3H8O3",
+  "display": "C3H8O3",
+  "atoms": {
+   "C": 3,
+   "H": 8,
+   "O": 3
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 753,
+  "smiles": "OCC(O)CO",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "lactic-acid",
+  "level": 4,
+  "formula": "C3H6O3",
+  "display": "C3H6O3",
+  "atoms": {
+   "C": 3,
+   "H": 6,
+   "O": 3
+  },
+  "hazards": [
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "mixed",
+  "polarity": "polar",
+  "cid": 107689,
+  "smiles": "C[C@H](O)C(O)=O",
+  "groups": [
+   "carboxylicAcid",
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "benzene",
+  "level": 5,
+  "formula": "C6H6",
+  "display": "C6H6",
+  "atoms": {
+   "C": 6,
+   "H": 6
+  },
+  "hazards": [
+   "toxic",
+   "flammable"
+  ],
+  "resonance": true,
+  "shape": "ring",
+  "polarity": "non",
+  "cid": 241,
+  "smiles": "c1ccccc1",
+  "groups": [
+   "aromatic"
+  ]
+ },
+ {
+  "id": "toluene",
+  "level": 5,
+  "formula": "C7H8",
+  "display": "C7H8",
+  "atoms": {
+   "C": 7,
+   "H": 8
+  },
+  "hazards": [
+   "flammable",
+   "harmful"
+  ],
+  "resonance": true,
+  "shape": "ringC",
+  "polarity": "near",
+  "cid": 1140,
+  "smiles": "Cc1ccccc1",
+  "groups": [
+   "aromatic"
+  ]
+ },
+ {
+  "id": "phenol",
+  "level": 5,
+  "formula": "C6H6O",
+  "display": "C6H6O",
+  "atoms": {
+   "C": 6,
+   "H": 6,
+   "O": 1
+  },
+  "hazards": [
+   "toxic",
+   "corrosive"
+  ],
+  "resonance": true,
+  "shape": "ring",
+  "polarity": "polar",
+  "cid": 996,
+  "smiles": "Oc1ccccc1",
+  "groups": [
+   "hydroxyl",
+   "aromatic"
+  ]
+ },
+ {
+  "id": "aniline",
+  "level": 5,
+  "formula": "C6H7N",
+  "display": "C6H7N",
+  "atoms": {
+   "C": 6,
+   "H": 7,
+   "N": 1
+  },
+  "hazards": [
+   "toxic"
+  ],
+  "resonance": true,
+  "shape": "ring",
+  "polarity": "polar",
+  "cid": 6115,
+  "smiles": "Nc1ccccc1",
+  "groups": [
+   "amine",
+   "aromatic"
+  ]
+ },
+ {
+  "id": "cyclopropane",
+  "level": 5,
+  "formula": "C3H6",
+  "display": "C3H6",
+  "atoms": {
+   "C": 3,
+   "H": 6
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "strained",
+  "polarity": "non",
+  "cid": 6351,
+  "smiles": "C1CC1",
+  "groups": []
+ },
+ {
+  "id": "cyclobutane",
+  "level": 5,
+  "formula": "C4H8",
+  "display": "C4H8",
+  "atoms": {
+   "C": 4,
+   "H": 8
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "strained",
+  "polarity": "non",
+  "cid": 9250,
+  "smiles": "C1CCC1",
+  "groups": []
+ },
+ {
+  "id": "cyclopentane",
+  "level": 5,
+  "formula": "C5H10",
+  "display": "C5H10",
+  "atoms": {
+   "C": 5,
+   "H": 10
+  },
+  "hazards": [
+   "flammable"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "near",
+  "cid": 9253,
+  "smiles": "C1CCCC1",
+  "groups": []
+ },
+ {
+  "id": "cyclohexane",
+  "level": 5,
+  "formula": "C6H12",
+  "display": "C6H12",
+  "atoms": {
+   "C": 6,
+   "H": 12
+  },
+  "hazards": [
+   "flammable",
+   "irritant"
+  ],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "non",
+  "cid": 8078,
+  "smiles": "C1CCCCC1",
+  "groups": []
+ },
+ {
+  "id": "glucose",
+  "level": 5,
+  "formula": "C6H12O6",
+  "display": "C6H12O6",
+  "atoms": {
+   "C": 6,
+   "H": 12,
+   "O": 6
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 64689,
+  "smiles": "OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "fructose",
+  "level": 5,
+  "formula": "C6H12O6",
+  "display": "C6H12O6",
+  "atoms": {
+   "C": 6,
+   "H": 12,
+   "O": 6
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 439709,
+  "smiles": "OC[C@H]1O[C@](O)(CO)[C@@H](O)[C@@H]1O",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "ribose",
+  "level": 5,
+  "formula": "C5H10O5",
+  "display": "C5H10O5",
+  "atoms": {
+   "C": 5,
+   "H": 10,
+   "O": 5
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "tetraC",
+  "polarity": "polar",
+  "cid": 445894,
+  "smiles": "OC[C@H]1O[C@@H](O)[C@H](O)[C@@H]1O",
+  "groups": [
+   "hydroxyl"
+  ]
+ },
+ {
+  "id": "sulfuric-acid",
+  "level": 5,
+  "formula": "H2SO4",
+  "display": "H2SO4",
+  "atoms": {
+   "H": 2,
+   "S": 1,
+   "O": 4
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "tetraS",
+  "polarity": "polar",
+  "cid": 1118,
+  "smiles": "OS(O)(=O)=O",
+  "groups": []
+ },
+ {
+  "id": "phosphoric-acid",
+  "level": 5,
+  "formula": "H3PO4",
+  "display": "H3PO4",
+  "atoms": {
+   "H": 3,
+   "P": 1,
+   "O": 4
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "resonance": false,
+  "shape": "tetraP",
+  "polarity": "polar",
+  "cid": 1004,
+  "smiles": "OP(O)(O)=O",
+  "groups": []
+ },
+ {
+  "id": "buckminsterfullerene",
+  "level": 5,
+  "formula": "C60",
+  "display": "C60",
+  "atoms": {
+   "C": 60
+  },
+  "hazards": [],
+  "resonance": false,
+  "shape": "cage",
+  "polarity": "non",
+  "cid": 123591,
+  "smiles": "",
+  "groups": []
+ }
+]

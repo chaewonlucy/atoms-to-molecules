@@ -1,0 +1,2021 @@
+{
+ "units": [
+  {
+   "id": "lines-angles",
+   "level": 1,
+   "gradeBand": "4",
+   "termIds": [
+    "point",
+    "line-segment",
+    "line",
+    "angle",
+    "right-angle",
+    "acute-angle",
+    "obtuse-angle",
+    "perpendicular",
+    "parallel"
+   ],
+   "lessons": [
+    {
+     "id": "naming-lines",
+     "figure": null,
+     "termIds": [
+      "point",
+      "line-segment",
+      "line",
+      "perpendicular",
+      "parallel"
+     ]
+    },
+    {
+     "id": "naming-angles",
+     "figure": "angle-types",
+     "termIds": [
+      "angle",
+      "right-angle",
+      "acute-angle",
+      "obtuse-angle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triangles-quadrilaterals",
+   "level": 1,
+   "gradeBand": "4-5",
+   "termIds": [
+    "triangle",
+    "isosceles-triangle",
+    "equilateral-triangle",
+    "quadrilateral",
+    "trapezoid",
+    "parallelogram",
+    "rectangle",
+    "rhombus",
+    "square"
+   ],
+   "lessons": [
+    {
+     "id": "triangle-sides",
+     "figure": null,
+     "termIds": [
+      "triangle",
+      "isosceles-triangle",
+      "equilateral-triangle"
+     ]
+    },
+    {
+     "id": "quadrilateral-family",
+     "figure": "quadrilateral-family",
+     "termIds": [
+      "quadrilateral",
+      "trapezoid",
+      "parallelogram",
+      "rectangle",
+      "rhombus",
+      "square"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polygons-symmetry",
+   "level": 1,
+   "gradeBand": "4-5",
+   "termIds": [
+    "polygon",
+    "regular-polygon",
+    "perimeter",
+    "area",
+    "line-symmetry"
+   ],
+   "lessons": [
+    {
+     "id": "around-and-inside",
+     "figure": "rectangle-area",
+     "termIds": [
+      "perimeter",
+      "area"
+     ]
+    },
+    {
+     "id": "fold-and-match",
+     "figure": null,
+     "termIds": [
+      "polygon",
+      "regular-polygon",
+      "line-symmetry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "area-solids",
+   "level": 2,
+   "gradeBand": "5-7",
+   "termIds": [
+    "base",
+    "height",
+    "net",
+    "prism",
+    "pyramid",
+    "surface-area",
+    "volume"
+   ],
+   "lessons": [
+    {
+     "id": "parallelogram-area",
+     "figure": "parallelogram-area",
+     "termIds": [
+      "base",
+      "height"
+     ]
+    },
+    {
+     "id": "triangle-area",
+     "figure": "triangle-area",
+     "termIds": [
+      "base",
+      "height"
+     ]
+    },
+    {
+     "id": "trapezoid-area",
+     "figure": "trapezoid-area",
+     "termIds": [
+      "base",
+      "height"
+     ]
+    },
+    {
+     "id": "rhombus-area",
+     "figure": "rhombus-area",
+     "termIds": [
+      "height"
+     ]
+    },
+    {
+     "id": "unfold-a-solid",
+     "figure": "cube-net",
+     "termIds": [
+      "net",
+      "prism",
+      "pyramid",
+      "surface-area",
+      "volume"
+     ]
+    },
+    {
+     "id": "box-volume",
+     "figure": "box-volume",
+     "termIds": [
+      "prism",
+      "volume"
+     ]
+    },
+    {
+     "id": "pyramid-volume",
+     "figure": "pyramid-volume",
+     "termIds": [
+      "pyramid",
+      "volume"
+     ]
+    },
+    {
+     "id": "pyramid-surface",
+     "figure": "pyramid-net",
+     "termIds": [
+      "pyramid",
+      "net",
+      "surface-area"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "circles",
+   "level": 2,
+   "gradeBand": "7",
+   "termIds": [
+    "circle",
+    "radius",
+    "diameter",
+    "circumference",
+    "pi"
+   ],
+   "lessons": [
+    {
+     "id": "circle-parts",
+     "figure": "circle-parts",
+     "termIds": [
+      "circle",
+      "radius",
+      "diameter"
+     ]
+    },
+    {
+     "id": "meet-pi",
+     "figure": "circle-unroll",
+     "termIds": [
+      "circumference",
+      "pi"
+     ]
+    },
+    {
+     "id": "circle-area",
+     "figure": "circle-slices",
+     "termIds": [
+      "circle",
+      "radius",
+      "pi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angle-pairs-scale",
+   "level": 2,
+   "gradeBand": "6-7",
+   "termIds": [
+    "vertical-angles",
+    "complementary-angles",
+    "supplementary-angles",
+    "coordinate-plane",
+    "scale"
+   ],
+   "lessons": [
+    {
+     "id": "angle-partners",
+     "figure": null,
+     "termIds": [
+      "vertical-angles",
+      "complementary-angles",
+      "supplementary-angles"
+     ]
+    },
+    {
+     "id": "maps-and-scale",
+     "figure": null,
+     "termIds": [
+      "coordinate-plane",
+      "scale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transformations",
+   "level": 3,
+   "gradeBand": "8",
+   "termIds": [
+    "translation",
+    "reflection",
+    "rotation",
+    "congruence",
+    "similarity"
+   ],
+   "lessons": [
+    {
+     "id": "slide-flip-turn",
+     "figure": "transformations",
+     "termIds": [
+      "translation",
+      "reflection",
+      "rotation",
+      "congruence"
+     ]
+    },
+    {
+     "id": "same-shape",
+     "figure": null,
+     "termIds": [
+      "similarity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parallel-lines-angles",
+   "level": 3,
+   "gradeBand": "8",
+   "termIds": [
+    "corresponding-angles",
+    "alternate-interior-angles",
+    "interior-angle",
+    "exterior-angle"
+   ],
+   "lessons": [
+    {
+     "id": "crossing-parallel-lines",
+     "figure": "parallel-transversal",
+     "termIds": [
+      "corresponding-angles",
+      "alternate-interior-angles"
+     ]
+    },
+    {
+     "id": "polygon-angle-sum",
+     "figure": null,
+     "termIds": [
+      "interior-angle",
+      "exterior-angle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pythagoras-round-solids",
+   "level": 3,
+   "gradeBand": "8",
+   "termIds": [
+    "right-triangle",
+    "hypotenuse",
+    "pythagorean-theorem",
+    "cylinder",
+    "cone",
+    "sphere"
+   ],
+   "lessons": [
+    {
+     "id": "right-triangle-sides",
+     "figure": "pythagoras-squares",
+     "termIds": [
+      "right-triangle",
+      "hypotenuse",
+      "pythagorean-theorem"
+     ]
+    },
+    {
+     "id": "cylinder-cone-volume",
+     "figure": "cone-volume",
+     "termIds": [
+      "cylinder",
+      "cone"
+     ]
+    },
+    {
+     "id": "round-volumes",
+     "figure": "round-volumes",
+     "termIds": [
+      "cylinder",
+      "cone",
+      "sphere"
+     ]
+    },
+    {
+     "id": "cylinder-surface",
+     "figure": "cylinder-net",
+     "termIds": [
+      "cylinder"
+     ]
+    },
+    {
+     "id": "cone-surface",
+     "figure": "cone-net",
+     "termIds": [
+      "cone"
+     ]
+    },
+    {
+     "id": "sphere-surface",
+     "figure": "sphere-surface",
+     "termIds": [
+      "sphere"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proof-congruence",
+   "level": 4,
+   "gradeBand": "9-12",
+   "termIds": [
+    "proof",
+    "theorem",
+    "construction",
+    "perpendicular-bisector",
+    "congruence-criteria"
+   ],
+   "lessons": [
+    {
+     "id": "what-is-proof",
+     "figure": null,
+     "termIds": [
+      "proof",
+      "theorem"
+     ]
+    },
+    {
+     "id": "triangle-shortcuts",
+     "figure": null,
+     "termIds": [
+      "construction",
+      "perpendicular-bisector",
+      "congruence-criteria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "similarity-trigonometry",
+   "level": 4,
+   "gradeBand": "9-12",
+   "termIds": [
+    "scale-factor",
+    "trigonometric-ratio",
+    "circumcenter",
+    "incenter",
+    "centroid"
+   ],
+   "lessons": [
+    {
+     "id": "ratios-in-triangles",
+     "figure": null,
+     "termIds": [
+      "scale-factor",
+      "trigonometric-ratio"
+     ]
+    },
+    {
+     "id": "triangle-centers",
+     "figure": "triangle-centers",
+     "termIds": [
+      "circumcenter",
+      "incenter",
+      "centroid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "circle-theorems-polyhedra",
+   "level": 4,
+   "gradeBand": "9-12",
+   "termIds": [
+    "arc",
+    "chord",
+    "central-angle",
+    "inscribed-angle",
+    "tangent-line",
+    "sector",
+    "regular-polyhedron"
+   ],
+   "lessons": [
+    {
+     "id": "angles-in-circles",
+     "figure": "inscribed-angle",
+     "termIds": [
+      "arc",
+      "chord",
+      "central-angle",
+      "inscribed-angle",
+      "tangent-line",
+      "sector"
+     ]
+    },
+    {
+     "id": "sector-area",
+     "figure": "sector-area",
+     "termIds": [
+      "sector",
+      "arc",
+      "central-angle"
+     ]
+    },
+    {
+     "id": "five-solids",
+     "figure": null,
+     "termIds": [
+      "regular-polyhedron"
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "id": "point",
+   "unitId": "lines-angles",
+   "hanja": "點",
+   "wordParts": [
+    {
+     "ko": "점",
+     "hanja": "點",
+     "en": "point, dot"
+    }
+   ]
+  },
+  {
+   "id": "line-segment",
+   "unitId": "lines-angles",
+   "hanja": "線分",
+   "wordParts": [
+    {
+     "ko": "선",
+     "hanja": "線",
+     "en": "line"
+    },
+    {
+     "ko": "분",
+     "hanja": "分",
+     "en": "part"
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "unitId": "lines-angles",
+   "hanja": "直線",
+   "wordParts": [
+    {
+     "ko": "직",
+     "hanja": "直",
+     "en": "straight"
+    },
+    {
+     "ko": "선",
+     "hanja": "線",
+     "en": "line"
+    }
+   ]
+  },
+  {
+   "id": "angle",
+   "unitId": "lines-angles",
+   "hanja": "角",
+   "wordParts": [
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "corner, angle"
+    }
+   ]
+  },
+  {
+   "id": "right-angle",
+   "unitId": "lines-angles",
+   "hanja": "直角",
+   "wordParts": [
+    {
+     "ko": "직",
+     "hanja": "直",
+     "en": "straight"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "acute-angle",
+   "unitId": "lines-angles",
+   "hanja": "銳角",
+   "wordParts": [
+    {
+     "ko": "예",
+     "hanja": "銳",
+     "en": "sharp"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "obtuse-angle",
+   "unitId": "lines-angles",
+   "hanja": "鈍角",
+   "wordParts": [
+    {
+     "ko": "둔",
+     "hanja": "鈍",
+     "en": "blunt, dull"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "perpendicular",
+   "unitId": "lines-angles",
+   "hanja": "垂直",
+   "wordParts": [
+    {
+     "ko": "수",
+     "hanja": "垂",
+     "en": "hang down"
+    },
+    {
+     "ko": "직",
+     "hanja": "直",
+     "en": "straight"
+    }
+   ]
+  },
+  {
+   "id": "parallel",
+   "unitId": "lines-angles",
+   "hanja": "平行",
+   "wordParts": [
+    {
+     "ko": "평",
+     "hanja": "平",
+     "en": "flat, even"
+    },
+    {
+     "ko": "행",
+     "hanja": "行",
+     "en": "go"
+    }
+   ]
+  },
+  {
+   "id": "triangle",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "三角形",
+   "wordParts": [
+    {
+     "ko": "삼",
+     "hanja": "三",
+     "en": "three"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    },
+    {
+     "ko": "형",
+     "hanja": "形",
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "isosceles-triangle",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "二等邊三角形",
+   "wordParts": [
+    {
+     "ko": "이",
+     "hanja": "二",
+     "en": "two"
+    },
+    {
+     "ko": "등",
+     "hanja": "等",
+     "en": "equal"
+    },
+    {
+     "ko": "변",
+     "hanja": "邊",
+     "en": "side"
+    },
+    {
+     "ko": "삼각형",
+     "hanja": "三角形",
+     "en": "triangle"
+    }
+   ]
+  },
+  {
+   "id": "equilateral-triangle",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "正三角形",
+   "wordParts": [
+    {
+     "ko": "정",
+     "hanja": "正",
+     "en": "regular, exact"
+    },
+    {
+     "ko": "삼각형",
+     "hanja": "三角形",
+     "en": "triangle"
+    }
+   ]
+  },
+  {
+   "id": "quadrilateral",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "四角形",
+   "wordParts": [
+    {
+     "ko": "사",
+     "hanja": "四",
+     "en": "four"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    },
+    {
+     "ko": "형",
+     "hanja": "形",
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "trapezoid",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": null,
+   "wordParts": [
+    {
+     "ko": "사다리",
+     "hanja": null,
+     "en": "ladder"
+    },
+    {
+     "ko": "꼴",
+     "hanja": null,
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "parallelogram",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "平行四邊形",
+   "wordParts": [
+    {
+     "ko": "평행",
+     "hanja": "平行",
+     "en": "parallel"
+    },
+    {
+     "ko": "사",
+     "hanja": "四",
+     "en": "four"
+    },
+    {
+     "ko": "변",
+     "hanja": "邊",
+     "en": "side"
+    },
+    {
+     "ko": "형",
+     "hanja": "形",
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "rectangle",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "直四角形",
+   "wordParts": [
+    {
+     "ko": "직",
+     "hanja": "直",
+     "en": "straight (here, right angle)"
+    },
+    {
+     "ko": "사각형",
+     "hanja": "四角形",
+     "en": "quadrilateral"
+    }
+   ]
+  },
+  {
+   "id": "rhombus",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "square",
+   "unitId": "triangles-quadrilaterals",
+   "hanja": "正四角形",
+   "wordParts": [
+    {
+     "ko": "정",
+     "hanja": "正",
+     "en": "regular, exact"
+    },
+    {
+     "ko": "사각형",
+     "hanja": "四角形",
+     "en": "quadrilateral"
+    }
+   ]
+  },
+  {
+   "id": "polygon",
+   "unitId": "polygons-symmetry",
+   "hanja": "多角形",
+   "wordParts": [
+    {
+     "ko": "다",
+     "hanja": "多",
+     "en": "many"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    },
+    {
+     "ko": "형",
+     "hanja": "形",
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "regular-polygon",
+   "unitId": "polygons-symmetry",
+   "hanja": "正多角形",
+   "wordParts": [
+    {
+     "ko": "정",
+     "hanja": "正",
+     "en": "regular, exact"
+    },
+    {
+     "ko": "다각형",
+     "hanja": "多角形",
+     "en": "polygon"
+    }
+   ]
+  },
+  {
+   "id": "perimeter",
+   "unitId": "polygons-symmetry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "area",
+   "unitId": "polygons-symmetry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "line-symmetry",
+   "unitId": "polygons-symmetry",
+   "hanja": "線對稱",
+   "wordParts": [
+    {
+     "ko": "선",
+     "hanja": "線",
+     "en": "line"
+    },
+    {
+     "ko": "대칭",
+     "hanja": "對稱",
+     "en": "symmetry"
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "unitId": "area-solids",
+   "hanja": "밑邊",
+   "wordParts": [
+    {
+     "ko": "밑",
+     "hanja": null,
+     "en": "bottom"
+    },
+    {
+     "ko": "변",
+     "hanja": "邊",
+     "en": "side"
+    }
+   ]
+  },
+  {
+   "id": "height",
+   "unitId": "area-solids",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "net",
+   "unitId": "area-solids",
+   "hanja": "展開圖",
+   "wordParts": [
+    {
+     "ko": "전",
+     "hanja": "展",
+     "en": "spread"
+    },
+    {
+     "ko": "개",
+     "hanja": "開",
+     "en": "open"
+    },
+    {
+     "ko": "도",
+     "hanja": "圖",
+     "en": "drawing"
+    }
+   ]
+  },
+  {
+   "id": "prism",
+   "unitId": "area-solids",
+   "hanja": "角기둥",
+   "wordParts": [
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    },
+    {
+     "ko": "기둥",
+     "hanja": null,
+     "en": "pillar"
+    }
+   ]
+  },
+  {
+   "id": "pyramid",
+   "unitId": "area-solids",
+   "hanja": "角뿔",
+   "wordParts": [
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    },
+    {
+     "ko": "뿔",
+     "hanja": null,
+     "en": "horn"
+    }
+   ]
+  },
+  {
+   "id": "surface-area",
+   "unitId": "area-solids",
+   "hanja": null,
+   "wordParts": [
+    {
+     "ko": "겉",
+     "hanja": null,
+     "en": "outside"
+    },
+    {
+     "ko": "넓이",
+     "hanja": null,
+     "en": "area"
+    }
+   ]
+  },
+  {
+   "id": "volume",
+   "unitId": "area-solids",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "circle",
+   "unitId": "circles",
+   "hanja": "圓",
+   "wordParts": [
+    {
+     "ko": "원",
+     "hanja": "圓",
+     "en": "round, circle"
+    }
+   ]
+  },
+  {
+   "id": "radius",
+   "unitId": "circles",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "diameter",
+   "unitId": "circles",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "circumference",
+   "unitId": "circles",
+   "hanja": "圓周",
+   "wordParts": [
+    {
+     "ko": "원",
+     "hanja": "圓",
+     "en": "circle"
+    },
+    {
+     "ko": "주",
+     "hanja": "周",
+     "en": "around"
+    }
+   ]
+  },
+  {
+   "id": "pi",
+   "unitId": "circles",
+   "hanja": "圓周率",
+   "wordParts": [
+    {
+     "ko": "원주",
+     "hanja": "圓周",
+     "en": "circumference"
+    },
+    {
+     "ko": "율",
+     "hanja": "率",
+     "en": "rate"
+    }
+   ]
+  },
+  {
+   "id": "vertical-angles",
+   "unitId": "angle-pairs-scale",
+   "hanja": "맞꼭지角",
+   "wordParts": [
+    {
+     "ko": "맞",
+     "hanja": null,
+     "en": "facing"
+    },
+    {
+     "ko": "꼭지",
+     "hanja": null,
+     "en": "tip"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "complementary-angles",
+   "unitId": "angle-pairs-scale",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "supplementary-angles",
+   "unitId": "angle-pairs-scale",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "coordinate-plane",
+   "unitId": "angle-pairs-scale",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "scale",
+   "unitId": "angle-pairs-scale",
+   "hanja": "縮尺",
+   "wordParts": [
+    {
+     "ko": "축",
+     "hanja": "縮",
+     "en": "shrink"
+    },
+    {
+     "ko": "척",
+     "hanja": "尺",
+     "en": "ruler, measure"
+    }
+   ]
+  },
+  {
+   "id": "translation",
+   "unitId": "transformations",
+   "hanja": "平行移動",
+   "wordParts": [
+    {
+     "ko": "평행",
+     "hanja": "平行",
+     "en": "parallel"
+    },
+    {
+     "ko": "이동",
+     "hanja": "移動",
+     "en": "movement"
+    }
+   ]
+  },
+  {
+   "id": "reflection",
+   "unitId": "transformations",
+   "hanja": "對稱移動",
+   "wordParts": [
+    {
+     "ko": "대칭",
+     "hanja": "對稱",
+     "en": "symmetry"
+    },
+    {
+     "ko": "이동",
+     "hanja": "移動",
+     "en": "movement"
+    }
+   ]
+  },
+  {
+   "id": "rotation",
+   "unitId": "transformations",
+   "hanja": "回轉移動",
+   "wordParts": [
+    {
+     "ko": "회전",
+     "hanja": "回轉",
+     "en": "turning"
+    },
+    {
+     "ko": "이동",
+     "hanja": "移動",
+     "en": "movement"
+    }
+   ]
+  },
+  {
+   "id": "congruence",
+   "unitId": "transformations",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "similarity",
+   "unitId": "transformations",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "corresponding-angles",
+   "unitId": "parallel-lines-angles",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "alternate-interior-angles",
+   "unitId": "parallel-lines-angles",
+   "hanja": "엇角",
+   "wordParts": [
+    {
+     "ko": "엇",
+     "hanja": null,
+     "en": "crossed, staggered"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "interior-angle",
+   "unitId": "parallel-lines-angles",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "exterior-angle",
+   "unitId": "parallel-lines-angles",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "right-triangle",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "直角三角形",
+   "wordParts": [
+    {
+     "ko": "직각",
+     "hanja": "直角",
+     "en": "right angle"
+    },
+    {
+     "ko": "삼각형",
+     "hanja": "三角形",
+     "en": "triangle"
+    }
+   ]
+  },
+  {
+   "id": "hypotenuse",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "빗邊",
+   "wordParts": [
+    {
+     "ko": "빗",
+     "hanja": null,
+     "en": "slanted"
+    },
+    {
+     "ko": "변",
+     "hanja": "邊",
+     "en": "side"
+    }
+   ]
+  },
+  {
+   "id": "pythagorean-theorem",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "피타고라스 定理",
+   "wordParts": [
+    {
+     "ko": "피타고라스",
+     "hanja": null,
+     "en": "Pythagoras"
+    },
+    {
+     "ko": "정",
+     "hanja": "定",
+     "en": "settled"
+    },
+    {
+     "ko": "리",
+     "hanja": "理",
+     "en": "principle"
+    }
+   ]
+  },
+  {
+   "id": "cylinder",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "圓기둥",
+   "wordParts": [
+    {
+     "ko": "원",
+     "hanja": "圓",
+     "en": "circle"
+    },
+    {
+     "ko": "기둥",
+     "hanja": null,
+     "en": "pillar"
+    }
+   ]
+  },
+  {
+   "id": "cone",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "圓뿔",
+   "wordParts": [
+    {
+     "ko": "원",
+     "hanja": "圓",
+     "en": "circle"
+    },
+    {
+     "ko": "뿔",
+     "hanja": null,
+     "en": "horn"
+    }
+   ]
+  },
+  {
+   "id": "sphere",
+   "unitId": "pythagoras-round-solids",
+   "hanja": "球",
+   "wordParts": [
+    {
+     "ko": "구",
+     "hanja": "球",
+     "en": "ball"
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "unitId": "proof-congruence",
+   "hanja": "證明",
+   "wordParts": [
+    {
+     "ko": "증",
+     "hanja": "證",
+     "en": "evidence"
+    },
+    {
+     "ko": "명",
+     "hanja": "明",
+     "en": "clear, bright"
+    }
+   ]
+  },
+  {
+   "id": "theorem",
+   "unitId": "proof-congruence",
+   "hanja": "定理",
+   "wordParts": [
+    {
+     "ko": "정",
+     "hanja": "定",
+     "en": "settled"
+    },
+    {
+     "ko": "리",
+     "hanja": "理",
+     "en": "principle"
+    }
+   ]
+  },
+  {
+   "id": "construction",
+   "unitId": "proof-congruence",
+   "hanja": "作圖",
+   "wordParts": [
+    {
+     "ko": "작",
+     "hanja": "作",
+     "en": "make"
+    },
+    {
+     "ko": "도",
+     "hanja": "圖",
+     "en": "drawing"
+    }
+   ]
+  },
+  {
+   "id": "perpendicular-bisector",
+   "unitId": "proof-congruence",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "congruence-criteria",
+   "unitId": "proof-congruence",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "scale-factor",
+   "unitId": "similarity-trigonometry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "trigonometric-ratio",
+   "unitId": "similarity-trigonometry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "circumcenter",
+   "unitId": "similarity-trigonometry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "incenter",
+   "unitId": "similarity-trigonometry",
+   "hanja": null,
+   "wordParts": []
+  },
+  {
+   "id": "centroid",
+   "unitId": "similarity-trigonometry",
+   "hanja": "무게中心",
+   "wordParts": [
+    {
+     "ko": "무게",
+     "hanja": null,
+     "en": "weight"
+    },
+    {
+     "ko": "중심",
+     "hanja": "中心",
+     "en": "center"
+    }
+   ]
+  },
+  {
+   "id": "arc",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "弧",
+   "wordParts": [
+    {
+     "ko": "호",
+     "hanja": "弧",
+     "en": "bow"
+    }
+   ]
+  },
+  {
+   "id": "chord",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "弦",
+   "wordParts": [
+    {
+     "ko": "현",
+     "hanja": "弦",
+     "en": "bowstring"
+    }
+   ]
+  },
+  {
+   "id": "central-angle",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "中心角",
+   "wordParts": [
+    {
+     "ko": "중심",
+     "hanja": "中心",
+     "en": "center"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "inscribed-angle",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "圓周角",
+   "wordParts": [
+    {
+     "ko": "원주",
+     "hanja": "圓周",
+     "en": "circumference"
+    },
+    {
+     "ko": "각",
+     "hanja": "角",
+     "en": "angle"
+    }
+   ]
+  },
+  {
+   "id": "tangent-line",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "接線",
+   "wordParts": [
+    {
+     "ko": "접",
+     "hanja": "接",
+     "en": "touch"
+    },
+    {
+     "ko": "선",
+     "hanja": "線",
+     "en": "line"
+    }
+   ]
+  },
+  {
+   "id": "sector",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": null,
+   "wordParts": [
+    {
+     "ko": "부채",
+     "hanja": null,
+     "en": "fan"
+    },
+    {
+     "ko": "꼴",
+     "hanja": null,
+     "en": "shape"
+    }
+   ]
+  },
+  {
+   "id": "regular-polyhedron",
+   "unitId": "circle-theorems-polyhedra",
+   "hanja": "正多面體",
+   "wordParts": [
+    {
+     "ko": "정",
+     "hanja": "正",
+     "en": "regular, exact"
+    },
+    {
+     "ko": "다",
+     "hanja": "多",
+     "en": "many"
+    },
+    {
+     "ko": "면",
+     "hanja": "面",
+     "en": "face"
+    },
+    {
+     "ko": "체",
+     "hanja": "體",
+     "en": "solid, body"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "lines-angles-1",
+   "unitId": "lines-angles",
+   "termId": "obtuse-angle",
+   "answerIndex": 3
+  },
+  {
+   "id": "lines-angles-2",
+   "unitId": "lines-angles",
+   "termId": "line",
+   "answerIndex": 1
+  },
+  {
+   "id": "lines-angles-3",
+   "unitId": "lines-angles",
+   "termId": "point",
+   "answerIndex": 2
+  },
+  {
+   "id": "lines-angles-4",
+   "unitId": "lines-angles",
+   "termId": "line-segment",
+   "answerIndex": 3
+  },
+  {
+   "id": "triangles-quadrilaterals-1",
+   "unitId": "triangles-quadrilaterals",
+   "termId": "square",
+   "answerIndex": 2
+  },
+  {
+   "id": "triangles-quadrilaterals-2",
+   "unitId": "triangles-quadrilaterals",
+   "termId": "equilateral-triangle",
+   "answerIndex": 2
+  },
+  {
+   "id": "triangles-quadrilaterals-3",
+   "unitId": "triangles-quadrilaterals",
+   "termId": "triangle",
+   "answerIndex": 3
+  },
+  {
+   "id": "triangles-quadrilaterals-4",
+   "unitId": "triangles-quadrilaterals",
+   "termId": "isosceles-triangle",
+   "answerIndex": 0
+  },
+  {
+   "id": "polygons-symmetry-1",
+   "unitId": "polygons-symmetry",
+   "termId": "perimeter",
+   "answerIndex": 3
+  },
+  {
+   "id": "polygons-symmetry-2",
+   "unitId": "polygons-symmetry",
+   "termId": "line-symmetry",
+   "answerIndex": 0
+  },
+  {
+   "id": "polygons-symmetry-3",
+   "unitId": "polygons-symmetry",
+   "termId": "polygon",
+   "answerIndex": 0
+  },
+  {
+   "id": "polygons-symmetry-4",
+   "unitId": "polygons-symmetry",
+   "termId": "regular-polygon",
+   "answerIndex": 2
+  },
+  {
+   "id": "area-solids-1",
+   "unitId": "area-solids",
+   "termId": "base",
+   "answerIndex": 0
+  },
+  {
+   "id": "area-solids-2",
+   "unitId": "area-solids",
+   "termId": "net",
+   "answerIndex": 0
+  },
+  {
+   "id": "area-solids-3",
+   "unitId": "area-solids",
+   "termId": "height",
+   "answerIndex": 0
+  },
+  {
+   "id": "area-solids-4",
+   "unitId": "area-solids",
+   "termId": "prism",
+   "answerIndex": 2
+  },
+  {
+   "id": "circles-1",
+   "unitId": "circles",
+   "termId": "radius",
+   "answerIndex": 3
+  },
+  {
+   "id": "circles-2",
+   "unitId": "circles",
+   "termId": "pi",
+   "answerIndex": 0
+  },
+  {
+   "id": "circles-3",
+   "unitId": "circles",
+   "termId": "circle",
+   "answerIndex": 1
+  },
+  {
+   "id": "circles-4",
+   "unitId": "circles",
+   "termId": "diameter",
+   "answerIndex": 0
+  },
+  {
+   "id": "angle-pairs-scale-1",
+   "unitId": "angle-pairs-scale",
+   "termId": "supplementary-angles",
+   "answerIndex": 1
+  },
+  {
+   "id": "angle-pairs-scale-2",
+   "unitId": "angle-pairs-scale",
+   "termId": "scale",
+   "answerIndex": 3
+  },
+  {
+   "id": "angle-pairs-scale-3",
+   "unitId": "angle-pairs-scale",
+   "termId": "vertical-angles",
+   "answerIndex": 1
+  },
+  {
+   "id": "angle-pairs-scale-4",
+   "unitId": "angle-pairs-scale",
+   "termId": "complementary-angles",
+   "answerIndex": 2
+  },
+  {
+   "id": "transformations-1",
+   "unitId": "transformations",
+   "termId": "reflection",
+   "answerIndex": 2
+  },
+  {
+   "id": "transformations-2",
+   "unitId": "transformations",
+   "termId": "similarity",
+   "answerIndex": 1
+  },
+  {
+   "id": "transformations-3",
+   "unitId": "transformations",
+   "termId": "translation",
+   "answerIndex": 3
+  },
+  {
+   "id": "transformations-4",
+   "unitId": "transformations",
+   "termId": "rotation",
+   "answerIndex": 1
+  },
+  {
+   "id": "parallel-lines-angles-1",
+   "unitId": "parallel-lines-angles",
+   "termId": "interior-angle",
+   "answerIndex": 2
+  },
+  {
+   "id": "parallel-lines-angles-2",
+   "unitId": "parallel-lines-angles",
+   "termId": "corresponding-angles",
+   "answerIndex": 3
+  },
+  {
+   "id": "parallel-lines-angles-3",
+   "unitId": "parallel-lines-angles",
+   "termId": "alternate-interior-angles",
+   "answerIndex": 0
+  },
+  {
+   "id": "parallel-lines-angles-4",
+   "unitId": "parallel-lines-angles",
+   "termId": "exterior-angle",
+   "answerIndex": 2
+  },
+  {
+   "id": "pythagoras-round-solids-1",
+   "unitId": "pythagoras-round-solids",
+   "termId": "pythagorean-theorem",
+   "answerIndex": 3
+  },
+  {
+   "id": "pythagoras-round-solids-2",
+   "unitId": "pythagoras-round-solids",
+   "termId": "cone",
+   "answerIndex": 1
+  },
+  {
+   "id": "pythagoras-round-solids-3",
+   "unitId": "pythagoras-round-solids",
+   "termId": "right-triangle",
+   "answerIndex": 2
+  },
+  {
+   "id": "pythagoras-round-solids-4",
+   "unitId": "pythagoras-round-solids",
+   "termId": "hypotenuse",
+   "answerIndex": 1
+  },
+  {
+   "id": "proof-congruence-1",
+   "unitId": "proof-congruence",
+   "termId": "congruence-criteria",
+   "answerIndex": 0
+  },
+  {
+   "id": "proof-congruence-2",
+   "unitId": "proof-congruence",
+   "termId": "construction",
+   "answerIndex": 3
+  },
+  {
+   "id": "proof-congruence-3",
+   "unitId": "proof-congruence",
+   "termId": "proof",
+   "answerIndex": 1
+  },
+  {
+   "id": "proof-congruence-4",
+   "unitId": "proof-congruence",
+   "termId": "theorem",
+   "answerIndex": 3
+  },
+  {
+   "id": "similarity-trigonometry-1",
+   "unitId": "similarity-trigonometry",
+   "termId": "scale-factor",
+   "answerIndex": 2
+  },
+  {
+   "id": "similarity-trigonometry-2",
+   "unitId": "similarity-trigonometry",
+   "termId": "circumcenter",
+   "answerIndex": 2
+  },
+  {
+   "id": "similarity-trigonometry-3",
+   "unitId": "similarity-trigonometry",
+   "termId": "trigonometric-ratio",
+   "answerIndex": 0
+  },
+  {
+   "id": "similarity-trigonometry-4",
+   "unitId": "similarity-trigonometry",
+   "termId": "incenter",
+   "answerIndex": 3
+  },
+  {
+   "id": "circle-theorems-polyhedra-1",
+   "unitId": "circle-theorems-polyhedra",
+   "termId": "inscribed-angle",
+   "answerIndex": 1
+  },
+  {
+   "id": "circle-theorems-polyhedra-2",
+   "unitId": "circle-theorems-polyhedra",
+   "termId": "regular-polyhedron",
+   "answerIndex": 1
+  },
+  {
+   "id": "circle-theorems-polyhedra-3",
+   "unitId": "circle-theorems-polyhedra",
+   "termId": "arc",
+   "answerIndex": 1
+  },
+  {
+   "id": "circle-theorems-polyhedra-4",
+   "unitId": "circle-theorems-polyhedra",
+   "termId": "chord",
+   "answerIndex": 0
+  },
+  {
+   "id": "polygons-symmetry-5",
+   "unitId": "polygons-symmetry",
+   "termId": "area",
+   "answerIndex": 2
+  },
+  {
+   "id": "area-solids-5",
+   "unitId": "area-solids",
+   "termId": "base",
+   "answerIndex": 3
+  },
+  {
+   "id": "area-solids-6",
+   "unitId": "area-solids",
+   "termId": "height",
+   "answerIndex": 1
+  },
+  {
+   "id": "area-solids-7",
+   "unitId": "area-solids",
+   "termId": "surface-area",
+   "answerIndex": 3
+  },
+  {
+   "id": "area-solids-8",
+   "unitId": "area-solids",
+   "termId": "volume",
+   "answerIndex": 2
+  },
+  {
+   "id": "area-solids-9",
+   "unitId": "area-solids",
+   "termId": "pyramid",
+   "answerIndex": 1
+  },
+  {
+   "id": "circles-5",
+   "unitId": "circles",
+   "termId": "pi",
+   "answerIndex": 3
+  },
+  {
+   "id": "circles-6",
+   "unitId": "circles",
+   "termId": "circumference",
+   "answerIndex": 1
+  },
+  {
+   "id": "pythagoras-round-solids-5",
+   "unitId": "pythagoras-round-solids",
+   "termId": "cylinder",
+   "answerIndex": 1
+  },
+  {
+   "id": "pythagoras-round-solids-6",
+   "unitId": "pythagoras-round-solids",
+   "termId": "cylinder",
+   "answerIndex": 2
+  },
+  {
+   "id": "pythagoras-round-solids-7",
+   "unitId": "pythagoras-round-solids",
+   "termId": "cone",
+   "answerIndex": 1
+  },
+  {
+   "id": "pythagoras-round-solids-8",
+   "unitId": "pythagoras-round-solids",
+   "termId": "sphere",
+   "answerIndex": 3
+  },
+  {
+   "id": "circle-theorems-polyhedra-5",
+   "unitId": "circle-theorems-polyhedra",
+   "termId": "sector",
+   "answerIndex": 1
+  }
+ ],
+ "links": [
+  {
+   "moleculeId": "hydrogen",
+   "termIds": [
+    "line-segment"
+   ]
+  },
+  {
+   "moleculeId": "carbon-dioxide",
+   "termIds": [
+    "line",
+    "angle"
+   ]
+  },
+  {
+   "moleculeId": "hydrogen-cyanide",
+   "termIds": [
+    "line",
+    "angle"
+   ]
+  },
+  {
+   "moleculeId": "acetylene",
+   "termIds": [
+    "line",
+    "angle"
+   ]
+  },
+  {
+   "moleculeId": "water",
+   "termIds": [
+    "obtuse-angle",
+    "isosceles-triangle",
+    "line-symmetry"
+   ]
+  },
+  {
+   "moleculeId": "ozone",
+   "termIds": [
+    "obtuse-angle",
+    "isosceles-triangle"
+   ]
+  },
+  {
+   "moleculeId": "sulfur-dioxide",
+   "termIds": [
+    "obtuse-angle",
+    "isosceles-triangle"
+   ]
+  },
+  {
+   "moleculeId": "ammonia",
+   "termIds": [
+    "pyramid",
+    "equilateral-triangle"
+   ]
+  },
+  {
+   "moleculeId": "methane",
+   "termIds": [
+    "regular-polyhedron",
+    "equilateral-triangle"
+   ]
+  },
+  {
+   "moleculeId": "carbon-tetrachloride",
+   "termIds": [
+    "regular-polyhedron"
+   ]
+  },
+  {
+   "moleculeId": "chloroform",
+   "termIds": [
+    "regular-polyhedron",
+    "pyramid"
+   ]
+  },
+  {
+   "moleculeId": "formaldehyde",
+   "termIds": [
+    "line-symmetry",
+    "isosceles-triangle"
+   ]
+  },
+  {
+   "moleculeId": "ethylene",
+   "termIds": [
+    "rectangle",
+    "line-symmetry"
+   ]
+  },
+  {
+   "moleculeId": "benzene",
+   "termIds": [
+    "regular-polygon",
+    "interior-angle"
+   ]
+  },
+  {
+   "moleculeId": "cyclopropane",
+   "termIds": [
+    "equilateral-triangle"
+   ]
+  },
+  {
+   "moleculeId": "cyclobutane",
+   "termIds": [
+    "square",
+    "quadrilateral"
+   ]
+  },
+  {
+   "moleculeId": "cyclopentane",
+   "termIds": [
+    "polygon",
+    "regular-polygon"
+   ]
+  },
+  {
+   "moleculeId": "cyclohexane",
+   "termIds": [
+    "polygon",
+    "regular-polygon"
+   ]
+  },
+  {
+   "moleculeId": "buckminsterfullerene",
+   "termIds": [
+    "regular-polygon",
+    "polygon"
+   ]
+  }
+ ]
+}

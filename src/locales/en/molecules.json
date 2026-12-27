@@ -1,0 +1,322 @@
+{
+ "hydrogen": {
+  "name": "Hydrogen",
+  "alt": "",
+  "desc": "Hydrogen is the lightest gas. Two hydrogen atoms hold on to each other with one bond. It burns and makes water."
+ },
+ "oxygen": {
+  "name": "Oxygen",
+  "alt": "",
+  "desc": "Oxygen is a gas in the air. People and animals need it to breathe. Its two atoms share a double bond."
+ },
+ "nitrogen": {
+  "name": "Nitrogen",
+  "alt": "",
+  "desc": "Most of the air around us is nitrogen. Its two atoms share a very strong triple bond, so it does not react easily."
+ },
+ "chlorine": {
+  "name": "Chlorine",
+  "alt": "",
+  "desc": "Chlorine is a yellow-green gas with a strong smell. It is used to make plastics and to clean water."
+ },
+ "bromine": {
+  "name": "Bromine",
+  "alt": "",
+  "desc": "Bromine is a red-brown liquid at room temperature. Only two elements are liquid at room temperature: bromine and mercury."
+ },
+ "hydrogen-chloride": {
+  "name": "Hydrogen chloride",
+  "alt": "",
+  "desc": "Hydrogen chloride is a gas. When it dissolves in water, it makes hydrochloric acid. Your stomach also makes this acid."
+ },
+ "hydrogen-bromide": {
+  "name": "Hydrogen bromide",
+  "alt": "",
+  "desc": "Hydrogen bromide is a gas with no color. When it dissolves in water, it makes a strong acid."
+ },
+ "water": {
+  "name": "Water",
+  "alt": "",
+  "desc": "Water has two hydrogen atoms and one oxygen atom. The molecule is bent, not straight. All living things need water."
+ },
+ "ammonia": {
+  "name": "Ammonia",
+  "alt": "",
+  "desc": "Ammonia is a gas with a very sharp smell. It is used to make fertilizer, which helps plants grow."
+ },
+ "methane": {
+  "name": "Methane",
+  "alt": "",
+  "desc": "Methane is the main part of natural gas. People burn it to cook and to heat homes. One carbon atom holds four hydrogen atoms."
+ },
+ "carbon-dioxide": {
+  "name": "Carbon dioxide",
+  "alt": "",
+  "desc": "We breathe out carbon dioxide. Plants use it to make food. It also makes the bubbles in soda."
+ },
+ "ozone": {
+  "name": "Ozone",
+  "alt": "",
+  "desc": "Ozone is made of three oxygen atoms. High in the sky, it blocks harmful sunlight. Near the ground, it can hurt our lungs."
+ },
+ "hydrogen-peroxide": {
+  "name": "Hydrogen peroxide",
+  "alt": "",
+  "desc": "Hydrogen peroxide looks like water, but it has one more oxygen atom. It slowly breaks down into water and oxygen."
+ },
+ "chloromethane": {
+  "name": "Chloromethane",
+  "alt": "methyl chloride",
+  "desc": "Chloromethane is like methane, but one hydrogen atom is replaced by chlorine. It is a gas used in factories. The ocean makes some, too."
+ },
+ "bromomethane": {
+  "name": "Bromomethane",
+  "alt": "methyl bromide",
+  "desc": "Bromomethane has one bromine atom and one carbon atom. It was used to kill pests on farms. Most uses were stopped because it harms the ozone layer."
+ },
+ "dichloromethane": {
+  "name": "Dichloromethane",
+  "alt": "methylene chloride",
+  "desc": "Dichloromethane has two chlorine atoms. It is a liquid that dissolves many things. Some labs and factories use it."
+ },
+ "chloroform": {
+  "name": "Chloroform",
+  "alt": "trichloromethane",
+  "desc": "Chloroform has three chlorine atoms. Doctors used it long ago to make patients sleep. It is not used that way now because it can be harmful."
+ },
+ "carbon-tetrachloride": {
+  "name": "Carbon tetrachloride",
+  "alt": "tetrachloromethane",
+  "desc": "Carbon tetrachloride has four chlorine atoms around one carbon atom. It was once used in fire extinguishers. Most uses were stopped because it is toxic."
+ },
+ "formaldehyde": {
+  "name": "Formaldehyde",
+  "alt": "methanal",
+  "desc": "Formaldehyde is a gas with a strong smell. It is used to make some glues for wood. Fresh air helps lower it indoors."
+ },
+ "hydrogen-cyanide": {
+  "name": "Hydrogen cyanide",
+  "alt": "",
+  "desc": "Hydrogen cyanide is a small, straight molecule. It is very poisonous. Astronomers have found it in space."
+ },
+ "nitrous-acid": {
+  "name": "Nitrous acid",
+  "alt": "",
+  "desc": "Nitrous acid is a weak acid. It breaks down easily, so it is not kept as a pure liquid. It is found in water solutions and in air."
+ },
+ "sulfur-dioxide": {
+  "name": "Sulfur dioxide",
+  "alt": "",
+  "desc": "Sulfur dioxide is a gas with a sharp smell. Volcanoes give it off. It can cause acid rain."
+ },
+ "ethane": {
+  "name": "Ethane",
+  "alt": "",
+  "desc": "Ethane is found in natural gas. Two carbon atoms share one single bond. Factories change it into ethylene to make plastic."
+ },
+ "propane": {
+  "name": "Propane",
+  "alt": "",
+  "desc": "Propane is a fuel sold in metal tanks. Many people use it for barbecue grills. It has three carbon atoms in a chain."
+ },
+ "butane": {
+  "name": "Butane",
+  "alt": "",
+  "desc": "Butane is a fuel used in lighters and small camping stoves. Its four carbon atoms make one chain."
+ },
+ "isobutane": {
+  "name": "Isobutane",
+  "alt": "2-methylpropane",
+  "desc": "Isobutane has the same atoms as butane, but its carbon chain has a branch. Many refrigerators use it for cooling."
+ },
+ "ethylene": {
+  "name": "Ethylene",
+  "alt": "ethene",
+  "desc": "Ethylene is a gas that helps fruit ripen. Two carbon atoms share a double bond. It is used to make plastic bags and bottles."
+ },
+ "propylene": {
+  "name": "Propylene",
+  "alt": "propene",
+  "desc": "Propylene has three carbon atoms and one double bond. Factories use it to make a strong plastic for food containers."
+ },
+ "acetylene": {
+  "name": "Acetylene",
+  "alt": "ethyne",
+  "desc": "Acetylene is a straight molecule. Its two carbon atoms share a triple bond. It burns with a very hot flame, so people use it to weld metal."
+ },
+ "propyne": {
+  "name": "Propyne",
+  "alt": "methylacetylene",
+  "desc": "Propyne has three carbon atoms and one triple bond. It is a gas that can be used as a welding fuel."
+ },
+ "methanol": {
+  "name": "Methanol",
+  "alt": "methyl alcohol",
+  "desc": "Methanol is the simplest alcohol. It is used as a fuel and to make other chemicals. It is poisonous to drink."
+ },
+ "ethanol": {
+  "name": "Ethanol",
+  "alt": "ethyl alcohol",
+  "desc": "Ethanol is in many hand sanitizers because it kills germs. It is also mixed into gasoline for cars."
+ },
+ "1-propanol": {
+  "name": "1-Propanol",
+  "alt": "propan-1-ol",
+  "desc": "1-Propanol has an OH group at the end of its carbon chain. It is used as a liquid that dissolves other things."
+ },
+ "2-propanol": {
+  "name": "2-Propanol",
+  "alt": "isopropyl alcohol",
+  "desc": "2-Propanol is the main part of rubbing alcohol. Its OH group is on the middle carbon atom. It has the same atoms as 1-propanol."
+ },
+ "dimethyl-ether": {
+  "name": "Dimethyl ether",
+  "alt": "methoxymethane",
+  "desc": "Dimethyl ether has the same atoms as ethanol, but they are joined in a different way. It is a gas used in some spray cans."
+ },
+ "methylamine": {
+  "name": "Methylamine",
+  "alt": "methanamine",
+  "desc": "Methylamine is like ammonia, but one hydrogen atom is replaced by a carbon group. It smells like fish."
+ },
+ "acetone": {
+  "name": "Acetone",
+  "alt": "propanone",
+  "desc": "Acetone is used in many nail polish removers. It dries quickly and has a strong smell. Its middle carbon has a double bond to oxygen."
+ },
+ "acetic-acid": {
+  "name": "Acetic acid",
+  "alt": "ethanoic acid",
+  "desc": "Acetic acid gives vinegar its sour taste. Vinegar is mostly water with a little acetic acid."
+ },
+ "formic-acid": {
+  "name": "Formic acid",
+  "alt": "methanoic acid",
+  "desc": "Some ants use formic acid to protect themselves. Its name comes from the Latin word for ant."
+ },
+ "acetaldehyde": {
+  "name": "Acetaldehyde",
+  "alt": "ethanal",
+  "desc": "Acetaldehyde is found in ripe fruit and coffee in tiny amounts. It is used to make other chemicals."
+ },
+ "propanal": {
+  "name": "Propanal",
+  "alt": "propionaldehyde",
+  "desc": "Propanal has the same atoms as acetone, but the oxygen is on the end carbon. It is a liquid with a sharp, fruity smell."
+ },
+ "propionic-acid": {
+  "name": "Propionic acid",
+  "alt": "propanoic acid",
+  "desc": "Propionic acid is made by bacteria in Swiss cheese. It helps stop mold, so it is used to keep food and animal feed fresh."
+ },
+ "methyl-acetate": {
+  "name": "Methyl acetate",
+  "alt": "methyl ethanoate",
+  "desc": "Methyl acetate is a liquid with a pleasant, fruity smell. It is used in some glues and paints."
+ },
+ "ethyl-acetate": {
+  "name": "Ethyl acetate",
+  "alt": "ethyl ethanoate",
+  "desc": "Ethyl acetate has a sweet, fruity smell. It is used in some nail polish removers and glues."
+ },
+ "urea": {
+  "name": "Urea",
+  "alt": "",
+  "desc": "Our bodies make urea to get rid of extra nitrogen. It leaves the body in urine. Farmers use urea as fertilizer."
+ },
+ "glycine": {
+  "name": "Glycine",
+  "alt": "",
+  "desc": "Glycine is the smallest amino acid in our proteins. Amino acids are the building blocks of proteins."
+ },
+ "alanine": {
+  "name": "Alanine",
+  "alt": "",
+  "desc": "Alanine is an amino acid. Our bodies can make it. It is part of many proteins, such as those in muscle."
+ },
+ "ethylene-glycol": {
+  "name": "Ethylene glycol",
+  "alt": "ethane-1,2-diol",
+  "desc": "Ethylene glycol keeps the water in car engines from freezing. It tastes sweet but is poisonous, so keep it away from people and pets."
+ },
+ "glycerol": {
+  "name": "Glycerol",
+  "alt": "glycerin",
+  "desc": "Glycerol is a thick, sweet liquid. It helps keep skin soft, so it is used in soap and lotion."
+ },
+ "lactic-acid": {
+  "name": "Lactic acid",
+  "alt": "2-hydroxypropanoic acid",
+  "desc": "Lactic acid gives yogurt and kimchi some of their sour taste. Helpful bacteria make it from sugar."
+ },
+ "benzene": {
+  "name": "Benzene",
+  "alt": "",
+  "desc": "Benzene is a flat ring of six carbon atoms. Many plastics and medicines are made from it. It can cause cancer."
+ },
+ "toluene": {
+  "name": "Toluene",
+  "alt": "methylbenzene",
+  "desc": "Toluene is a benzene ring with one extra carbon group. It is used in some paints and is part of gasoline."
+ },
+ "phenol": {
+  "name": "Phenol",
+  "alt": "",
+  "desc": "Phenol is a benzene ring with an OH group. It is used to make plastics. It can burn skin."
+ },
+ "aniline": {
+  "name": "Aniline",
+  "alt": "phenylamine",
+  "desc": "Aniline is a benzene ring with an NH₂ group. It is used to make dyes, such as the blue in jeans."
+ },
+ "cyclopropane": {
+  "name": "Cyclopropane",
+  "alt": "",
+  "desc": "Cyclopropane is the smallest carbon ring. Its three carbon atoms make a triangle. The tight corners make the ring easy to open."
+ },
+ "cyclobutane": {
+  "name": "Cyclobutane",
+  "alt": "",
+  "desc": "Cyclobutane is a ring of four carbon atoms. It looks like a square that is slightly bent."
+ },
+ "cyclopentane": {
+  "name": "Cyclopentane",
+  "alt": "",
+  "desc": "Cyclopentane is a ring of five carbon atoms. It is used to make foam that keeps refrigerators cold."
+ },
+ "cyclohexane": {
+  "name": "Cyclohexane",
+  "alt": "",
+  "desc": "Cyclohexane is a ring of six carbon atoms. The ring is not flat. Its shape is called a \"chair.\" It is used to make nylon."
+ },
+ "glucose": {
+  "name": "Glucose",
+  "alt": "",
+  "desc": "Glucose is a sugar that gives our bodies energy. Plants make it from sunlight, water, and carbon dioxide. This model shows its ring form."
+ },
+ "fructose": {
+  "name": "Fructose",
+  "alt": "fruit sugar",
+  "desc": "Fructose is a very sweet sugar found in fruit and honey. It has the same atoms as glucose in a different arrangement. This model shows one of its ring forms."
+ },
+ "ribose": {
+  "name": "Ribose",
+  "alt": "",
+  "desc": "Ribose is a sugar in RNA. RNA helps cells build proteins. This model shows one of its ring forms."
+ },
+ "sulfuric-acid": {
+  "name": "Sulfuric acid",
+  "alt": "",
+  "desc": "Sulfuric acid is a very strong acid. It is inside many car batteries. Factories use a lot of it to make fertilizer."
+ },
+ "phosphoric-acid": {
+  "name": "Phosphoric acid",
+  "alt": "",
+  "desc": "Phosphoric acid is used to make fertilizer. A small amount is in some colas and gives them a sharp taste."
+ },
+ "buckminsterfullerene": {
+  "name": "Buckminsterfullerene",
+  "alt": "buckyball",
+  "desc": "This molecule has 60 carbon atoms in the shape of a soccer ball. It has 12 pentagons and 20 hexagons. Scientists discovered it in 1985."
+ }
+}
