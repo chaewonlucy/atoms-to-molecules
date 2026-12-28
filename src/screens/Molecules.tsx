@@ -124,7 +124,7 @@ export function MoleculeDetail({ id }: { id: string }) {
   const isomers = isomersOf(m), secret = secretFor(m.name.ko), geo = geometryLinks.get(id)
   const home = homeItems.filter((h) => h.type === 'molecule' && h.ref === id)
   return (
-    <Page title={m.full} back="#/molecules" side={<Speak ko={m.name.ko} pair />}>
+    <Page title={m.full} back="#/molecules" side={<Speak ko={m.name.ko} en={m.name.en} />}>
       <Roman ko={m.name.ko} />
       <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-5 lg:grid-cols-2">
         <div className="grid gap-4 lg:sticky lg:top-4">

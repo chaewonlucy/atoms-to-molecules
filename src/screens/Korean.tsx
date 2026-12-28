@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { glossaryParts, homeItems, elementByNumber, moleculeById, secrets, sentences, stories, t, wordSets, words, type Bi, type Reading, type UiKey } from '../lib/content'
 import { letters } from '../lib/hangul'
 import { go } from '../lib/route'
-import { update, useStore } from '../lib/store'
 import { B, KnowButton, Page, Roman, RomanSwitch, Speak, T, Tabs, VoiceNotice } from '../components/ui'
 import { RootList } from './Roots'
 import { GlossText, WordParts } from '../components/Reading'
@@ -12,18 +11,12 @@ type Tab = (typeof TABS)[number]
 
 export default function Korean({ tab, focus }: { tab?: string; focus?: string }) {
   const here: Tab = TABS.includes(tab as Tab) ? (tab as Tab) : 'roots'
-  const slow = useStore((s) => s.slow)
   useEffect(() => { if (focus) document.getElementById(`item-${focus}`)?.scrollIntoView({ block: 'center' }) }, [focus, here])
   return (
     <Page title={t('ko.title')}>
       <VoiceNotice />
       <Tabs label={t('ko.title')} value={here} onChange={(x) => go(`/korean/${x}`)} items={TABS.map((x) => ({ id: x, label: t(`ko.${x}`) }))} />
-      <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-        <div className="flex items-center gap-2 font-bold"><T k="voice.speed" />
-          <Tabs label={t('voice.speed')} value={slow ? 'slow' : 'normal'} onChange={(v) => update(() => ({ slow: v === 'slow' }))} items={[{ id: 'normal', label: t('voice.normal') }, { id: 'slow', label: t('common.slow') }]} />
-        </div>
-        <RomanSwitch />
-      </div>
+      <RomanSwitch />
       <p className="text-lg"><T k={`ko.${here}Hint`} /></p>
       {here === 'l1' && wordSets.map((set) => (
         <section key={set.id}>
@@ -38,9 +31,9 @@ export default function Korean({ tab, focus }: { tab?: string; focus?: string })
         <div className="grid gap-4 lg:grid-cols-2">
           {secrets.map((s) => (
             <article key={s.id} id={`item-${s.id}`} className={`card grid content-start gap-3 ${focus === s.id ? '!border-navy' : ''}`}>
-              <div className="flex items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2 className="text-3xl"><span lang="ko">{s.word.ko}</span> <span lang="en" className="text-xl font-bold text-soft">{s.word.en}</span></h2>
-                <Speak ko={s.word.ko} />
+                <Speak ko={s.word.ko} en={s.word.en} />
               </div>
               <Roman ko={s.word.ko} />
               <WordParts parts={s.parts.map((p) => ({ ko: p.ko, hanja: p.hanja, en: p.meaning.en }))} />
@@ -55,7 +48,7 @@ export default function Korean({ tab, focus }: { tab?: string; focus?: string })
             const link = h.type === 'element' ? elementByNumber.get(Number(h.ref))! : moleculeById.get(h.ref)!
             return (
               <article key={h.id} className="card grid content-start gap-3">
-                <div className="flex items-start justify-between gap-3"><h2 className="text-xl leading-snug"><B v={h.text} /></h2><Speak ko={h.text.ko} /></div>
+                <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="text-xl leading-snug"><B v={h.text} /></h2><Speak ko={h.text.ko} en={h.text.en} /></div>
                 <Roman ko={h.text.ko} />
                 <p className="text-lg"><B v={h.more} /></p>
                 <a className="btn justify-self-start" href={`#/${h.type === 'element' ? 'elements' : 'molecules'}/${h.ref}`}><B v={link.name} /></a>
@@ -68,17 +61,17 @@ export default function Korean({ tab, focus }: { tab?: string; focus?: string })
         <div className="grid gap-4 md:grid-cols-2">
           {words.map((w) => (
             <article key={w.id} id={`item-${w.id}`} className="card grid content-start gap-2">
-              <div className="flex items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2 className="text-3xl"><span lang="ko">{w.word.ko}</span> {w.hanja && <span lang="zh-Hant" className="text-xl font-medium text-soft">{w.hanja}</span>}</h2>
-                <Speak ko={w.word.ko} pair />
+                <Speak ko={w.word.ko} en={w.word.en} />
               </div>
               <Roman ko={w.word.ko} />
               <p className="text-lg"><b lang="en">{w.word.en}</b></p>
               <p><B v={w.meaning} /></p>
               {glossaryParts(w).length > 1 && <WordParts parts={glossaryParts(w).map((p) => ({ ko: p.ko, hanja: p.hanja, en: p.meaning.en }))} />}
-              <div className="flex items-start justify-between gap-3 rounded-2xl bg-page p-3">
+              <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-page p-3">
                 <div><span className="text-sm text-soft"><T k="ko.example" /></span><p lang="ko" className="text-lg font-bold">{w.example.ko}</p><Roman ko={w.example.ko} /><p lang="en">{w.example.en}</p></div>
-                <Speak ko={w.example.ko} />
+                <Speak ko={w.example.ko} en={w.example.en} />
               </div>
               <div><KnowButton topic="words" id={w.id} /></div>
             </article>
@@ -102,7 +95,8 @@ function WordCard({ name, href }: { name: Bi; href: string | null }) {
         ))}
       </div>
       <Roman ko={name.ko} />
-      <Speak ko={name.ko} pair />
+      {/* The English sound would give the meaning away, so it comes with it. */}
+      <Speak ko={name.ko} en={open ? name.en : undefined} />
       <button type="button" className="btn" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <span lang="en">{name.en}</span> : <T k="common.showMeaning" />}</button>
       {open && href && <a href={href} className="min-h-11 content-center font-bold text-navy underline"><T k="cards.more" /></a>}
     </article>
@@ -117,7 +111,7 @@ function ReadingCard({ r, long = false }: { r: Reading; long?: boolean }) {
       <Roman ko={r.ko} />
       {open && <p lang="en" className="text-lg">{r.en}</p>}
       <div className="flex flex-wrap gap-2">
-        <Speak ko={r.ko} pair />
+        <Speak ko={r.ko} en={open ? r.en : undefined} />
         <button type="button" className="btn" aria-expanded={open} onClick={() => setOpen(!open)}><T k={open ? 'ko.hideEnglish' : 'ko.showEnglish'} /></button>
       </div>
     </article>

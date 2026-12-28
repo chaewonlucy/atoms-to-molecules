@@ -92,7 +92,7 @@ function Ask({ q, onFirst, onNext, last }: { q: Question; onFirst: (right: boole
         {done && (
           <div className="grid gap-3 rounded-2xl bg-[#dff6e8] p-4">
             <p className="text-lg font-bold"><T k={missedOnce ? 'quiz.rightRetry' : 'quiz.right'} /></p>
-            <div className="flex items-start justify-between gap-3"><p className="text-lg"><B v={q.explain} /></p>{q.say && <Speak ko={q.say} />}</div>
+            <div className="flex flex-wrap items-center justify-between gap-3"><p className="text-lg"><B v={q.explain} /></p>{q.say && <Speak {...q.say} />}</div>
           </div>
         )}
       </div>
@@ -107,7 +107,7 @@ function Look({ v, filled }: { v: Visual; filled: string | null }) {
     case 'name': return <p className="py-3 text-center text-4xl font-extrabold text-navy"><B v={v.name} /></p>
     case 'formula': return <p className="py-3 text-center text-6xl font-extrabold text-navy"><Formula f={v.formula} /></p>
     case 'model': return <Model3D id={v.id} hideName height="h-64" />
-    case 'audio': return <div className="flex justify-center gap-3 py-3"><button type="button" className="btn btn-main !min-h-20 !px-8 text-xl" onClick={() => speak(v.ko, false)}><Icon name="sound" size={34} /><T k="quiz.play" /></button><button type="button" className="btn !min-h-20" onClick={() => speak(v.ko, true)}><T k="common.slow" /></button></div>
+    case 'audio': return <div className="flex justify-center gap-3 py-3"><button type="button" className="btn btn-main !min-h-20 !px-8 text-xl" onClick={() => speak(v.ko)}><Icon name="sound" size={34} /><T k="quiz.play" /></button></div>
     case 'sentence': return <div className="grid gap-2 py-2"><p lang="ko" className="text-2xl font-bold leading-relaxed">{v.before}<span className="mx-1 inline-block min-w-20 border-b-4 border-navy text-center text-navy">{filled ?? '\u00a0'}</span>{v.after}</p><p lang="en" className="text-lg text-soft">{v.en}</p></div>
   }
 }

@@ -81,9 +81,9 @@ function TermCard({ term, on }: { term: Term; on: boolean }) {
   const mols = [...geometryLinks.values()].filter((l) => l.termIds.includes(term.id)).map((l) => moleculeById.get(l.moleculeId)!)
   return (
     <article id={`term-${term.id}`} className={`card grid content-start gap-3 ${on ? '!border-navy' : ''}`}>
-      <div className="flex items-start justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <h3 className="text-2xl"><span lang="en" className="block">{term.word.en}</span><span lang="ko" className="block text-xl text-navy">{term.word.ko}</span></h3>
-        <Speak ko={term.word.ko} pair />
+        <Speak ko={term.word.ko} en={term.word.en} />
       </div>
       <Roman ko={term.word.ko} />
       <TermFigure term={term} />
