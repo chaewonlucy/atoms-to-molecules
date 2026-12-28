@@ -141,7 +141,7 @@ function GroupPanel({ g }: { g: ElementGroup }) {
     <Panel id={g.id} label={label(name)} close="/elements" prev={to(CATEGORIES[at - 1])} next={to(CATEGORIES[at + 1])}>
       <div className="flex flex-wrap items-center gap-4 rounded-3xl border-2 p-4" style={{ background: s.bg, borderColor: s.edge }}>
         <div className="min-w-0 flex-1 basis-48"><h2 className="text-3xl"><B v={name} /></h2><Roman ko={name.ko} /></div>
-        <Speak ko={name.ko} pair />
+        <Speak ko={name.ko} en={name.en} />
         <p className="w-full text-xl font-bold"><B v={g.summary} /></p>
       </div>
       <section><h3 className="text-xl"><T k="grp.traits" /></h3><Points items={g.traits} /></section>
@@ -199,7 +199,7 @@ function ElementPanel({ e }: { e: Element }) {
         <div className="min-w-0 flex-1 basis-48">
           <h2 className="text-3xl"><B v={e.full} /></h2><Roman ko={e.name.ko} />
         </div>
-        <Speak ko={e.name.ko} pair />
+        <Speak ko={e.name.ko} en={e.name.en} />
       </div>
       <dl className="grid grid-cols-2 gap-3">
         <Fact k="el.number">{e.n}</Fact>

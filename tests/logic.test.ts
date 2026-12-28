@@ -1,3 +1,4 @@
+import { pickVoice } from '../src/lib/speech'
 import { describe, expect, it } from 'vitest'
 import { fill, withJosa } from '../src/lib/josa'
 import { letters, romanize } from '../src/lib/hangul'
@@ -64,5 +65,20 @@ describe('saved progress', () => {
     expect(parseState('not json').lang).toBe('both')
     expect(parseState('{"lang":"xx","known":{"elements":[1,"2","2"]},"scores":{"science":{"right":5,"total":2}},"missed":[{"a":1}]}'))
       .toMatchObject({ lang: 'both', known: { elements: ['2'], molecules: [] }, scores: { science: { right: 0, total: 0 } }, missed: [] })
+  })
+})
+
+describe('voices', () => {
+  const v = (name: string, lang: string) => ({ name, lang, localService: true, default: false })
+  it('picks one voice per language and avoids joke voices', () => {
+    const list = [v('Albert', 'en-US'), v('Daniel', 'en-GB'), v('Samantha', 'en-US'), v('Yuna', 'ko-KR')]
+    expect(pickVoice(list, 'en')?.name).toBe('Samantha')
+    expect(pickVoice(list, 'ko')?.name).toBe('Yuna')
+    expect(pickVoice([v('Daniel', 'en-GB')], 'en')?.name).toBe('Daniel')
+    expect(pickVoice([v('Yuna', 'ko-KR')], 'en')).toBeNull()
+  })
+  it('gives Korean syllable questions no English sound', () => {
+    expect(makeQuestion({ type: 'root', id: '水' })!.say!.en).toBeUndefined()
+    expect(makeQuestion({ type: 'sym2name', id: '11' })!.say!.en).toBe('Sodium')
   })
 })

@@ -81,7 +81,7 @@ function Flip({ e, mode, flipped, setFlipped }: { e: Element; mode: 'sym' | 'nam
           <span className="text-5xl font-extrabold leading-tight" lang="en">{e.full.en}</span>
           <span className="text-2xl font-bold" lang="ko">{e.full.ko}</span>
           <Roman ko={e.name.ko} />
-          <Speak ko={e.name.ko} pair />
+          <Speak ko={e.name.ko} en={e.name.en} />
           <span className="text-left font-bold"><Flame id={e.flame} /></span>
           <a href={`#/elements/${e.n}`} className="min-h-11 content-center font-bold text-navy underline" onClick={(ev) => ev.stopPropagation()}><T k="cards.more" /></a>
         </div>

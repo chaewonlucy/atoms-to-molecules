@@ -28,10 +28,10 @@ export default function Atoms() {
             const w = wordById.get(p.id)!
             return (
               <article key={p.id} className="card grid content-start gap-3">
-                <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center gap-3">
                   <AtomBall color={p.color} size={48}>{p.sign}</AtomBall>
-                  <h3 className="flex-1 text-2xl"><B v={w.word} /></h3>
-                  <Speak ko={w.word.ko} />
+                  <h3 className="flex-1 basis-28 text-2xl"><B v={w.word} /></h3>
+                  <Speak ko={w.word.ko} en={w.word.en} />
                 </div>
                 <Roman ko={w.word.ko} />
                 <p className="font-bold"><T k={`atom.charge.${p.id}` as UiKey} /></p>
@@ -99,7 +99,7 @@ export default function Atoms() {
             const s = secret(id)
             return (
               <article key={id} className="card grid content-start gap-3">
-                <div className="flex items-start justify-between gap-3"><h3 className="text-2xl"><B v={s.word} /></h3><Speak ko={s.word.ko} /></div>
+                <div className="flex flex-wrap items-center justify-between gap-3"><h3 className="text-2xl"><B v={s.word} /></h3><Speak ko={s.word.ko} en={s.word.en} /></div>
                 <p><B v={s.text} /></p>
                 <SecretParts s={s} />
               </article>

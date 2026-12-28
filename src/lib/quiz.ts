@@ -11,7 +11,7 @@ export type Visual =
   | { kind: 'big'; text: string } | { kind: 'name'; name: Bi } | { kind: 'formula'; formula: string } | { kind: 'model'; id: string }
   | { kind: 'audio'; ko: string } | { kind: 'sentence'; en: string; before: string; after: string }
 export interface Option { key: string; label: Bi; formula?: boolean; korean?: boolean }
-interface Base { type: string; id: string; subject: Subject; prompt: Bi; visual?: Visual; explain: Bi; say?: string; learn?: { topic: Topic; id: string } }
+interface Base { type: string; id: string; subject: Subject; prompt: Bi; visual?: Visual; explain: Bi; say?: { ko: string; en?: string }; learn?: { topic: Topic; id: string } }
 export type Question = Base & (
   | { kind: 'choice'; options: Option[]; answer: string }
   | { kind: 'build'; target: Record<string, number>; tray: string[]; formula: string }
@@ -42,35 +42,35 @@ const el = (id: string) => elementByNumber.get(Number(id))
 const mo = (id: string) => moleculeById.get(id)
 
 const makers: Record<string, (id: string) => Question | null> = {
-  sym2name: (id) => { const e = el(id); return e ? { type: 'sym2name', id, subject: 'science', prompt: t('quiz.sym2name'), visual: { kind: 'big', text: e.symbol }, explain: elExplain(e), say: e.name.ko, learn: elLearn(e), ...choice([e, ...near(e, elements)].map(elName)) } : null },
+  sym2name: (id) => { const e = el(id); return e ? { type: 'sym2name', id, subject: 'science', prompt: t('quiz.sym2name'), visual: { kind: 'big', text: e.symbol }, explain: elExplain(e), say: e.name, learn: elLearn(e), ...choice([e, ...near(e, elements)].map(elName)) } : null },
   name2sym: (id) => {
     const e = el(id); if (!e) return null
     const alike = elements.filter((x) => x.n !== e.n && x.symbol[0] === e.symbol[0])
     const wrong = pick(alike, 3); while (wrong.length < 3) { const x = near(e, elements).find((y) => !wrong.includes(y)); if (x) wrong.push(x) }
-    return { type: 'name2sym', id, subject: 'science', prompt: t('quiz.name2sym'), visual: { kind: 'name', name: e.name }, explain: elExplain(e), say: e.name.ko, learn: elLearn(e), ...choice([e, ...wrong].map((x) => ({ key: String(x.n), label: same(x.symbol) }))) }
+    return { type: 'name2sym', id, subject: 'science', prompt: t('quiz.name2sym'), visual: { kind: 'name', name: e.name }, explain: elExplain(e), say: e.name, learn: elLearn(e), ...choice([e, ...wrong].map((x) => ({ key: String(x.n), label: same(x.symbol) }))) }
   },
-  num2el: (id) => { const e = el(id); return e ? { type: 'num2el', id, subject: 'science', prompt: t('quiz.num2el'), visual: { kind: 'big', text: id }, explain: elExplain(e), say: e.name.ko, learn: elLearn(e), ...choice([e, ...near(e, elements)].map(elName)) } : null },
+  num2el: (id) => { const e = el(id); return e ? { type: 'num2el', id, subject: 'science', prompt: t('quiz.num2el'), visual: { kind: 'big', text: id }, explain: elExplain(e), say: e.name, learn: elLearn(e), ...choice([e, ...near(e, elements)].map(elName)) } : null },
   category: (id) => {
     const e = el(id); if (!e || e.predicted) return null
     const cats = [e.category, ...pick(CATEGORIES.filter((c) => c !== e.category), 3)]
-    return { type: 'category', id, subject: 'science', prompt: t('quiz.category'), visual: { kind: 'name', name: e.name }, explain: t('ex.category', { name: e.name, cat: t(`cat.${e.category}`) }), say: e.name.ko, ...choice(cats.map((c) => ({ key: c, label: t(`cat.${c}`) }))) }
+    return { type: 'category', id, subject: 'science', prompt: t('quiz.category'), visual: { kind: 'name', name: e.name }, explain: t('ex.category', { name: e.name, cat: t(`cat.${e.category}`) }), say: e.name, ...choice(cats.map((c) => ({ key: c, label: t(`cat.${c}`) }))) }
   },
   valence: (id) => {
     const e = el(id); if (!e?.valence) return null
     const nums = [e.valence, ...pick([1, 2, 3, 4, 5, 6, 7, 8].filter((x) => x !== e.valence), 3)]
     const c = choice(nums.map((x) => ({ key: String(x), label: same(x) })))
     c.options.sort((a, b) => Number(a.key) - Number(b.key))
-    return { type: 'valence', id, subject: 'science', prompt: t('quiz.valence'), visual: { kind: 'name', name: e.name }, explain: t('ex.valence', { name: e.name, n: e.valence }), say: e.name.ko, ...c }
+    return { type: 'valence', id, subject: 'science', prompt: t('quiz.valence'), visual: { kind: 'name', name: e.name }, explain: t('ex.valence', { name: e.name, n: e.valence }), say: e.name, ...c }
   },
   model2name: (id) => {
     const m = mo(id); if (!m) return null
     const wrong = pick(molecules.filter((x) => x.id !== id).sort((a, b) => Math.abs(a.level - m.level) - Math.abs(b.level - m.level) || Math.abs(a.total - m.total) - Math.abs(b.total - m.total)).slice(0, 8), 3)
-    return { type: 'model2name', id, subject: 'science', prompt: t('quiz.model2name'), visual: { kind: 'model', id }, explain: molExplain(m), say: m.name.ko, learn: molLearn(m), ...choice([m, ...wrong].map((x) => ({ key: x.id, label: x.name }))) }
+    return { type: 'model2name', id, subject: 'science', prompt: t('quiz.model2name'), visual: { kind: 'model', id }, explain: molExplain(m), say: m.name, learn: molLearn(m), ...choice([m, ...wrong].map((x) => ({ key: x.id, label: x.name }))) }
   },
   formula2name: (id) => {
     const m = mo(id); if (!m || isomersOf(m).length) return null // isomers share a formula, so the formula alone cannot name them
     const wrong = pick(molecules.filter((x) => x.id !== id && Math.abs(x.level - m.level) <= 1), 3)
-    return { type: 'formula2name', id, subject: 'science', prompt: t('quiz.formula2name'), visual: { kind: 'formula', formula: m.display }, explain: molExplain(m), say: m.name.ko, learn: molLearn(m), ...choice([m, ...wrong].map((x) => ({ key: x.id, label: x.name }))) }
+    return { type: 'formula2name', id, subject: 'science', prompt: t('quiz.formula2name'), visual: { kind: 'formula', formula: m.display }, explain: molExplain(m), say: m.name, learn: molLearn(m), ...choice([m, ...wrong].map((x) => ({ key: x.id, label: x.name }))) }
   },
   atomCount: (id) => {
     const m = mo(id); if (!m) return null
@@ -80,34 +80,34 @@ const makers: Record<string, (id: string) => Question | null> = {
     c.options.sort((a, b) => Number(a.key) - Number(b.key))
     const atom = elements.find((x) => x.symbol === s)!.name
     const atomBi = { en: atom.en.toLowerCase(), ko: atom.ko }
-    return { type: 'atomCount', id, subject: 'science', prompt: t('quiz.atomCount', { atom: atomBi }), visual: { kind: 'model', id }, explain: t('ex.atomCount', { f: m.display, n, atom: atomBi }), say: m.name.ko, ...c }
+    return { type: 'atomCount', id, subject: 'science', prompt: t('quiz.atomCount', { atom: atomBi }), visual: { kind: 'model', id }, explain: t('ex.atomCount', { f: m.display, n, atom: atomBi }), say: m.name, ...c }
   },
   build: (id) => {
     const m = mo(id); if (!m || m.total > BUILD_MAX) return null
     const need = Object.keys(m.atoms)
     const extra = pick(TRAY.filter((s) => !need.includes(s)), 2)
     const tray = TRAY.filter((s) => need.includes(s) || extra.includes(s))
-    return { type: 'build', id, subject: 'science', kind: 'build', prompt: t('quiz.build', { name: { en: m.name.en.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase()), ko: m.name.ko } }), explain: molExplain(m), say: m.name.ko, learn: molLearn(m), target: m.atoms, tray, formula: m.display }
+    return { type: 'build', id, subject: 'science', kind: 'build', prompt: t('quiz.build', { name: { en: m.name.en.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase()), ko: m.name.ko } }), explain: molExplain(m), say: m.name, learn: molLearn(m), target: m.atoms, tray, formula: m.display }
   },
   shape: (id) => {
     const m = mo(id); if (!m || !SHAPES.includes(m.shape)) return null
     const label = (s: string) => t(`shapeShort.${s}` as UiKey)
-    return { type: 'shape', id, subject: 'science', prompt: t('quiz.shape'), visual: { kind: 'model', id }, explain: t('ex.shape', { name: m.name, shape: label(m.shape) }), say: m.name.ko, ...choice([m.shape, ...pick(SHAPES.filter((s) => s !== m.shape), 3)].map((s) => ({ key: s, label: label(s) }))) }
+    return { type: 'shape', id, subject: 'science', prompt: t('quiz.shape'), visual: { kind: 'model', id }, explain: t('ex.shape', { name: m.name, shape: label(m.shape) }), say: m.name, ...choice([m.shape, ...pick(SHAPES.filter((s) => s !== m.shape), 3)].map((s) => ({ key: s, label: label(s) }))) }
   },
   polarity: (id) => {
     const m = mo(id); if (!m || m.polarity === 'near') return null
     const p = m.polarity, other = p === 'polar' ? 'non' : 'polar'
-    return { type: 'polarity', id, subject: 'science', prompt: t('quiz.polarity'), visual: { kind: 'model', id }, explain: t('ex.polarity', { name: m.name, p: t(`polarShort.${p}`) }), say: m.name.ko, ...choice([p, other].map((x) => ({ key: x, label: t(`polarShort.${x as 'polar'}`) }))) }
+    return { type: 'polarity', id, subject: 'science', prompt: t('quiz.polarity'), visual: { kind: 'model', id }, explain: t('ex.polarity', { name: m.name, p: t(`polarShort.${p}`) }), say: m.name, ...choice([p, other].map((x) => ({ key: x, label: t(`polarShort.${x as 'polar'}`) }))) }
   },
   group: (id) => {
     const m = mo(id); if (!m?.groups.length) return null
     const all = [...new Set(molecules.flatMap((x) => x.groups))]
     const g = m.groups[0], label = (x: string) => t(`group.${x}` as UiKey)
-    return { type: 'group', id, subject: 'science', prompt: t('quiz.group'), visual: { kind: 'model', id }, explain: t('ex.group', { name: m.name, g: label(g) }), say: m.name.ko, ...choice([g, ...pick(all.filter((x) => !m.groups.includes(x)), 3)].map((x) => ({ key: x, label: label(x) }))) }
+    return { type: 'group', id, subject: 'science', prompt: t('quiz.group'), visual: { kind: 'model', id }, explain: t('ex.group', { name: m.name, g: label(g) }), say: m.name, ...choice([g, ...pick(all.filter((x) => !m.groups.includes(x)), 3)].map((x) => ({ key: x, label: label(x) }))) }
   },
   listen: (id) => {
     const e = el(id); if (!e) return null
-    return { type: 'listen', id, subject: 'korean', prompt: t('quiz.listen'), visual: { kind: 'audio', ko: e.name.ko }, explain: t('ex.word', { ko: e.name.ko, en: e.name.en }), say: e.name.ko, learn: elLearn(e), ...choice([e, ...near(e, elements)].map((x) => ({ key: String(x.n), label: same(`${x.name.en} (${x.symbol})`) }))) }
+    return { type: 'listen', id, subject: 'korean', prompt: t('quiz.listen'), visual: { kind: 'audio', ko: e.name.ko }, explain: t('ex.word', { ko: e.name.ko, en: e.name.en }), say: e.name, learn: elLearn(e), ...choice([e, ...near(e, elements)].map((x) => ({ key: String(x.n), label: same(`${x.name.en} (${x.symbol})`) }))) }
   },
   blocks: (ref) => {
     const [kind, id] = ref.split(':')
@@ -115,7 +115,7 @@ const makers: Record<string, (id: string) => Question | null> = {
     if (!w || w.ko.length < 2) return null
     const parts = [...w.ko]
     const extra = pick([...new Set(['소', '산', '물', '금', '체', '자', '수', '기', '리', '탄', '분', '늄'])].filter((x) => !parts.includes(x)), 2)
-    return { type: 'blocks', id: ref, subject: 'korean', kind: 'blocks', prompt: t('quiz.blocks'), visual: { kind: 'big', text: w.en }, explain: t('ex.word', { ...w }), say: w.ko, answer: w.ko, blocks: shuffle([...parts, ...extra]), ...(kind === 'w' ? { learn: { topic: 'words' as const, id } } : {}) }
+    return { type: 'blocks', id: ref, subject: 'korean', kind: 'blocks', prompt: t('quiz.blocks'), visual: { kind: 'big', text: w.en }, explain: t('ex.word', { ...w }), say: w, answer: w.ko, blocks: shuffle([...parts, ...extra]), ...(kind === 'w' ? { learn: { topic: 'words' as const, id } } : {}) }
   },
   match: (id) => {
     const list = id.split(',').map((x) => wordById.get(x))
@@ -132,14 +132,14 @@ const makers: Record<string, (id: string) => Question | null> = {
       const plain = part.replace(/[[\]]/g, '')
       if (hit) after += plain; else before += plain
     }
-    return { type: 'blank', id, subject: 'korean', prompt: t('quiz.blank'), visual: { kind: 'sentence', en: s.en, before, after }, explain: { en: s.en, ko: s.ko.replace(/[[\]]/g, '') }, say: s.ko, ...choice([answer, ...s.wrong].map((x) => ({ key: x, label: same(x), korean: true }))) }
+    return { type: 'blank', id, subject: 'korean', prompt: t('quiz.blank'), visual: { kind: 'sentence', en: s.en, before, after }, explain: { en: s.en, ko: s.ko.replace(/[[\]]/g, '') }, say: { ko: s.ko, en: s.en }, ...choice([answer, ...s.wrong].map((x) => ({ key: x, label: same(x), korean: true }))) }
   },
   // "What does 수 mean in 수영, 홍수, 생수?"
   root: (id) => {
     const r = rootByChar.get(id); if (!r) return null
     const s = r.readings[0], shown = pick(r.words.filter((w) => w.parts.some((p) => p.hanja === id && p.ko === s)), 3).map((w) => w.ko).join(', ')
     const wrong = pick(roots.filter((x) => x.char !== id && !r.words.some((w) => w.hanja.includes(x.char))), 3)
-    return { type: 'root', id, subject: 'korean', prompt: t('quiz.root', { s }), visual: { kind: 'big', text: shown }, explain: t('ex.root', { s, c: id, m: r.meaning }), say: shown, learn: { topic: 'roots', id }, ...choice([r, ...wrong].map((x) => ({ key: x.char, label: x.meaning }))) }
+    return { type: 'root', id, subject: 'korean', prompt: t('quiz.root', { s }), visual: { kind: 'big', text: shown }, explain: t('ex.root', { s, c: id, m: r.meaning }), say: { ko: shown }, learn: { topic: 'roots', id }, ...choice([r, ...wrong].map((x) => ({ key: x.char, label: x.meaning }))) }
   },
   // "water + swim + place": which word is it?
   rootWord: (id) => {
@@ -149,7 +149,7 @@ const makers: Record<string, (id: string) => Question | null> = {
     const close = pick(others.filter((x) => [...x.hanja].some((c) => w.hanja.includes(c))), 2)
     const wrong = [...close, ...pick(others.filter((x) => !close.includes(x)), 3 - close.length)]
     const sum = (l: 'en' | 'ko') => w.parts.map((p) => p.meaning[l]).join(' + ')
-    return { type: 'rootWord', id, subject: 'korean', prompt: t('quiz.rootWord'), visual: { kind: 'name', name: { en: sum('en'), ko: sum('ko') } }, explain: { en: `${w.ko} (${w.hanja}): ${w.meaning.en}`, ko: `${w.ko}(${w.hanja}): ${w.meaning.ko}` }, say: w.ko, ...choice([w, ...wrong].map((x) => ({ key: x.ko, label: same(x.ko), korean: true }))) }
+    return { type: 'rootWord', id, subject: 'korean', prompt: t('quiz.rootWord'), visual: { kind: 'name', name: { en: sum('en'), ko: sum('ko') } }, explain: { en: `${w.ko} (${w.hanja}): ${w.meaning.en}`, ko: `${w.ko}(${w.hanja}): ${w.meaning.ko}` }, say: { ko: w.ko }, ...choice([w, ...wrong].map((x) => ({ key: x.ko, label: same(x.ko), korean: true }))) }
   },
   geo: (id) => {
     const q = geometryQuiz.find((x) => x.id === id); if (!q) return null

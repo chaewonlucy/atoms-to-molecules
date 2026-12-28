@@ -9,7 +9,6 @@ interface Score { right: number; total: number }
 export interface AppState {
   lang: LangMode
   roman: boolean
-  slow: boolean
   deep: boolean
   known: Record<Topic, string[]>
   tricky: string[]
@@ -19,7 +18,7 @@ export interface AppState {
 
 const KEY = 'atoms-to-molecules/v1'
 const fresh = (): AppState => ({
-  lang: 'both', roman: false, slow: false, deep: false,
+  lang: 'both', roman: false, deep: false,
   known: { elements: [], molecules: [], words: [], terms: [], roots: [] },
   tricky: [], missed: [],
   scores: { science: { right: 0, total: 0 }, korean: { right: 0, total: 0 }, math: { right: 0, total: 0 } },
@@ -35,7 +34,6 @@ export function parseState(raw: string | null): AppState {
     const s = JSON.parse(raw) as Partial<AppState>
     if (s.lang === 'en' || s.lang === 'both' || s.lang === 'ko') base.lang = s.lang
     base.roman = s.roman === true
-    base.slow = s.slow === true
     base.deep = s.deep === true
     for (const k of Object.keys(base.known) as Topic[]) base.known[k] = strings(s.known?.[k])
     base.tricky = strings(s.tricky)
@@ -80,4 +78,4 @@ export const setMissed = (q: SavedQuestion, on: boolean) =>
     const rest = s.missed.filter((m) => m.type !== q.type || m.id !== q.id)
     return { missed: on ? [...rest, { type: q.type, id: q.id }] : rest }
   })
-export const resetRecord = () => update(({ lang, roman, slow, deep }) => ({ ...fresh(), lang, roman, slow, deep }))
+export const resetRecord = () => update(({ lang, roman, deep }) => ({ ...fresh(), lang, roman, deep }))

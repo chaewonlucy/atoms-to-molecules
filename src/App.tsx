@@ -104,7 +104,7 @@ export default function App() {
       </main>
       {warn && (
         <div role="alert" className="fixed inset-x-3 bottom-24 z-50 mx-auto flex max-w-xl items-center gap-3 rounded-2xl bg-ink p-4 text-white lg:bottom-6">
-          <T k="voice.none" className="flex-1" />
+          <T k={warn === 'en' ? 'voice.noneEn' : 'voice.none'} className="flex-1" />
           <button type="button" className="btn !px-3" aria-label={label(t('common.close'))} onClick={dismissVoiceWarning}><Icon name="close" /></button>
         </div>
       )}

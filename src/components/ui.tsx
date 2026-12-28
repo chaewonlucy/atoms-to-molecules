@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { t, type Bi, type UiKey } from '../lib/content'
 import { useStore, setKnown, update, type Topic } from '../lib/store'
 import { romanize } from '../lib/hangul'
-import { speak, useVoiceStatus } from '../lib/speech'
+import { speak, useVoiceStatus, type SpeechLang } from '../lib/speech'
 
 /** Shows a text in the chosen language mode. */
 export function B({ v, className = '' }: { v: Bi; className?: string }) {
@@ -52,22 +52,15 @@ export const Icon = ({ name, size = 22 }: { name: IconName; size?: number }) => 
   <svg aria-hidden="true" width={(size * (WIDE[name] ?? 24)) / 24} height={size} viewBox={`0 0 ${WIDE[name] ?? 24} 24`} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0">{PATHS[name]}</svg>
 )
 
-/** Speaker button. With pair, a second button reads slowly. */
-export function Speak({ ko, pair = false }: { ko: string; pair?: boolean }) {
+/** Speaker buttons: one reads Korean and, when there is an English text, one reads English. */
+export function Speak({ ko, en }: { ko: string; en?: string }) {
   const label = useLabel()
-  const plain = ko.replace(/[[\]]/g, '')
-  return (
-    <span className="inline-flex shrink-0 gap-2">
-      <button type="button" className="btn !px-3 text-navy" aria-label={`${label(t('common.listen'))}: ${plain}`} onClick={(e) => { e.stopPropagation(); speak(ko, pair ? false : undefined) }}>
-        <Icon name="sound" size={24} />
-      </button>
-      {pair && (
-        <button type="button" className="btn !px-3 text-sm text-navy" aria-label={`${label(t('common.slow'))}: ${plain}`} onClick={(e) => { e.stopPropagation(); speak(ko, true) }}>
-          <T k="common.slow" />
-        </button>
-      )}
-    </span>
+  const button = (lang: SpeechLang, name: string, text: string) => (
+    <button type="button" className="btn !gap-1.5 !px-3 text-sm text-navy" aria-label={`${name}, ${label(t('common.listen'))}: ${text.replace(/[[\]]/g, '')}`} onClick={(e) => { e.stopPropagation(); speak(text, lang) }}>
+      <Icon name="sound" size={20} /><span lang={lang}>{name}</span>
+    </button>
   )
+  return <span className="inline-flex shrink-0 gap-2">{button('ko', '한국어', ko)}{en && button('en', 'English', en)}</span>
 }
 
 export function Roman({ ko }: { ko: string }) {
