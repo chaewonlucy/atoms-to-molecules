@@ -144,7 +144,7 @@ describe('languages', () => {
     const allowed = /^\/(chlorine|element|atom|molecule|gas|liquid|solid|bond|lactic-acid)/
     for (const f of files) {
       for (const [p, v] of leaves(load('en', f))) if (f !== 'geometry.json' /* it teaches Korean words inside English text */ && !(f === 'ui.json' && ['/root.how', '/root.sameSoundText', '/root.sameMeaningText'].includes(p)) && !(f === 'korean.json' && allowed.test(p.replace('/secrets', '')))) expect(/[가-힣]/.test(String(v)), `${f} ${p}`).toBe(false)
-      for (const [p, v] of leaves(load('ko', f))) if (f !== 'geometry.json' && String(v).length > 12 && !/^[\d\s().,°×+=/·:πr²³V-]+$/.test(String(v))) expect(/[가-힣]/.test(String(v)), `${f} ${p}: ${v}`).toBe(true)
+      for (const [p, v] of leaves(load('ko', f))) if (f !== 'geometry.json' && p !== '/app.name' /* the brand name is the same in both languages */ && String(v).length > 12 && !/^[\d\s().,°×+=/·:πr²³V-]+$/.test(String(v))) expect(/[가-힣]/.test(String(v)), `${f} ${p}: ${v}`).toBe(true)
     }
   })
   it('uses the same slots in both languages', () => {
