@@ -7,7 +7,7 @@ const SECTIONS: { title: UiKey; text: UiKey; more?: UiKey }[] = [
   { title: 'teacher.why', text: 'teacher.whyText', more: 'teacher.whyText2' },
   { title: 'teacher.studied', text: 'teacher.studiedText' },
   { title: 'teacher.taught', text: 'teacher.taughtText' },
-  { title: 'teacher.us', text: 'teacher.usText' },
+  { title: 'teacher.us', text: 'teacher.usText', more: 'teacher.usText2' },
   { title: 'teacher.korea', text: 'teacher.koreaText' },
   { title: 'teacher.made', text: 'teacher.madeText' },
 ]
