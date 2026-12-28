@@ -18,7 +18,7 @@ export default function Teacher() {
     <Page title={t('teacher.title')} back="#/">
       <section className="card grid max-w-3xl gap-5 text-lg">
         <div className="grid items-center gap-5 sm:grid-cols-[15rem_minmax(0,1fr)]">
-          <img src={photo} alt={label(t('teacher.photoAlt'))} width={640} height={640} className="aspect-square w-full max-w-60 justify-self-center rounded-3xl object-cover" />
+          <img src={photo} alt={label(t('teacher.photoAlt'))} width={960} height={540} className="h-auto w-full max-w-60 justify-self-center rounded-2xl" />
           <div className="grid gap-3">
             <p className="text-xl font-bold"><T k="teacher.tagline" /></p>
             <ul className="grid gap-1">
