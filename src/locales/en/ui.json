@@ -290,6 +290,7 @@
  "quiz.build": "Build {name}!",
  "quiz.buildHint": "Pick the atoms you need.",
  "quiz.showFormula": "Show the formula",
+ "quiz.showEnglish": "Show the English hint",
  "quiz.shape": "What shape is this molecule?",
  "quiz.polarity": "Is this molecule polar?",
  "quiz.group": "Which functional group does it have?",
