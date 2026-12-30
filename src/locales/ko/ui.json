@@ -290,6 +290,7 @@
  "quiz.build": "{name|을/를} 만들어 보세요!",
  "quiz.buildHint": "필요한 원자를 골라 보세요.",
  "quiz.showFormula": "화학식 보기",
+ "quiz.showEnglish": "영어 힌트 보기",
  "quiz.shape": "이 분자는 어떤 모양일까요?",
  "quiz.polarity": "이 분자는 극성일까요?",
  "quiz.group": "어떤 작용기가 있을까요?",

@@ -108,8 +108,14 @@ function Look({ v, filled }: { v: Visual; filled: string | null }) {
     case 'formula': return <p className="py-3 text-center text-6xl font-extrabold text-navy"><Formula f={v.formula} /></p>
     case 'model': return <Model3D id={v.id} hideName height="h-64" />
     case 'audio': return <div className="flex justify-center gap-3 py-3"><button type="button" className="btn btn-main !min-h-20 !px-8 text-xl" onClick={() => speak(v.ko)}><Icon name="sound" size={34} /><T k="quiz.play" /></button></div>
-    case 'sentence': return <div className="grid gap-2 py-2"><p lang="ko" className="text-2xl font-bold leading-relaxed">{v.before}<span className="mx-1 inline-block min-w-20 border-b-4 border-navy text-center text-navy">{filled ?? '\u00a0'}</span>{v.after}</p><p lang="en" className="text-lg text-soft">{v.en}</p></div>
+    case 'sentence': return <div className="grid gap-3 py-2"><p lang="ko" className="text-2xl font-bold leading-relaxed">{v.before}<span className="mx-1 inline-block min-w-20 border-b-4 border-navy text-center text-navy">{filled ?? '\u00a0'}</span>{v.after}</p><EnglishHint text={v.en} show={filled !== null} /></div>
   }
+}
+/** The English sentence contains the answer, so it stays hidden until the learner asks for it or gets it right. */
+function EnglishHint({ text, show }: { text: string; show: boolean }) {
+  const [open, setOpen] = useState(false)
+  if (open || show) return <p lang="en" className="text-lg text-soft">{text}</p>
+  return <button type="button" data-hint className="btn justify-self-start" onClick={() => setOpen(true)}><T k="quiz.showEnglish" /></button>
 }
 interface Play<K extends Question['kind']> { q: Extract<Question, { kind: K }>; done: boolean; attempt: (right: boolean) => void }
 

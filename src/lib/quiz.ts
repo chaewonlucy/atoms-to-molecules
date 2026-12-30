@@ -27,6 +27,12 @@ export function shuffle<T>(list: readonly T[], rnd = Math.random): T[] {
 const pick = <T,>(list: readonly T[], n: number) => shuffle(list).slice(0, n)
 const near = (e: Element, pool: Element[]) => pick(pool.filter((x) => x.n !== e.n).sort((a, b) => Math.abs(a.n - e.n) - Math.abs(b.n - e.n)).slice(0, 12), 3)
 
+/** Wrong names for a symbol question. Some start with the symbol's letter, so the English first letter does not give the answer away. */
+const wrongNames = (e: Element) => {
+  const alike = elements.filter((x) => x.n !== e.n && x.name.en[0] === e.symbol[0]).sort((a, b) => Math.abs(a.n - e.n) - Math.abs(b.n - e.n)).slice(0, 2)
+  return [...alike, ...near(e, elements.filter((x) => !alike.includes(x)))].slice(0, 3)
+}
+
 // ---------- one maker per question type ----------
 const elName = (e: Element): Option => ({ key: String(e.n), label: e.name })
 const elExplain = (e: Element) => t('ex.element', { sym: e.symbol, name: e.name, n: e.n })
@@ -42,7 +48,7 @@ const el = (id: string) => elementByNumber.get(Number(id))
 const mo = (id: string) => moleculeById.get(id)
 
 const makers: Record<string, (id: string) => Question | null> = {
-  sym2name: (id) => { const e = el(id); return e ? { type: 'sym2name', id, subject: 'science', prompt: t('quiz.sym2name'), visual: { kind: 'big', text: e.symbol }, explain: elExplain(e), say: e.name, learn: elLearn(e), ...choice([e, ...near(e, elements)].map(elName)) } : null },
+  sym2name: (id) => { const e = el(id); return e ? { type: 'sym2name', id, subject: 'science', prompt: t('quiz.sym2name'), visual: { kind: 'big', text: e.symbol }, explain: elExplain(e), say: e.name, learn: elLearn(e), ...choice([e, ...wrongNames(e)].map(elName)) } : null },
   name2sym: (id) => {
     const e = el(id); if (!e) return null
     const alike = elements.filter((x) => x.n !== e.n && x.symbol[0] === e.symbol[0])
