@@ -14,6 +14,15 @@ describe('atoms', () => {
     }
     expect(shells(el('O'))).toEqual([2, 6]); expect(shells(el('Ca'))).toEqual([2, 8, 8, 2]); expect(shells(el('Br'))).toEqual([2, 8, 18, 7])
   })
+  it('keeps the elements that break the simple filling order', () => {
+    const known: Record<string, string> = {
+      Cr: '2,8,13,1', Cu: '2,8,18,1', Nb: '2,8,18,12,1', Mo: '2,8,18,13,1', Ru: '2,8,18,15,1', Rh: '2,8,18,16,1', Pd: '2,8,18,18', Ag: '2,8,18,18,1',
+      La: '2,8,18,18,9,2', Ce: '2,8,18,19,9,2', Gd: '2,8,18,25,9,2', Pt: '2,8,18,32,17,1', Au: '2,8,18,32,18,1', Ac: '2,8,18,32,18,9,2', Th: '2,8,18,32,18,10,2',
+      Pa: '2,8,18,32,20,9,2', U: '2,8,18,32,21,9,2', Np: '2,8,18,32,22,9,2', Cm: '2,8,18,32,25,9,2', Lr: '2,8,18,32,32,8,3',
+      Ds: '2,8,18,32,32,16,2', Rg: '2,8,18,32,32,17,2', // calculated, arXiv:1910.01414
+    }
+    for (const [s, list] of Object.entries(known)) expect(shells(el(s)).join(), s).toBe(list)
+  })
   it('has a neutron count for every element', () => {
     for (const e of elements) {
       expect(neutrons(e), e.symbol).toBeGreaterThanOrEqual(0)

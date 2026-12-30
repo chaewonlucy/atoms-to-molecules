@@ -53,6 +53,7 @@ export function AtomFacts({ e }: { e: Element }) {
         <Count k="atom.electrons" n={e.n} color="#2b62d9" />
       </dl>
       <p className="text-sm text-soft"><T k={e.massNumberOnly ? 'atom.neutronsKnown' : 'atom.neutronsNatural'} vars={{ name: e.name, a: massNumber(e) }} /></p>
+      {e.n >= 109 && <p className="text-sm text-soft"><T k="shell.calculated" /></p>}
       <dl className="grid gap-2 rounded-2xl bg-page p-4">
         <div className="flex items-center justify-between gap-3"><dt><T k="shell.each" /></dt><dd className="max-w-[50%] shrink-0 text-right text-lg font-bold tabular-nums">{list.join(', ')}</dd></div>
         <div className="flex items-center justify-between gap-3"><dt><T k="shell.outer" /></dt><dd className="text-lg font-bold tabular-nums">{list.at(-1)}</dd></div>

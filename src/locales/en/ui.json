@@ -513,5 +513,6 @@
  "lv.why.polyol": "It has {n} OH parts on its carbon chain.",
  "lv.why.ring": "Its atoms join in a closed ring, not just a chain.",
  "lv.why.center": "One {name} atom in the center makes {n} bonds.",
- "home.atomsHint": "See protons, neutrons, electrons, and shells"
+ "home.atomsHint": "See protons, neutrons, electrons, and shells",
+ "shell.calculated": "Scientists worked out these shells with calculations. No one has measured them yet."
 }
