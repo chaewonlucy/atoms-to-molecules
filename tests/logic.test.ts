@@ -58,6 +58,16 @@ describe('quiz', () => {
     expect(t('ex.element', { sym: 'Fe', name: elements[25].name, n: 26 }).ko).toBe('Fe의 이름은 철이에요. 원자 번호는 26번이에요.')
     expect(molarMass(moleculeById.get('water')!)).toBe('18.02')
   })
+  it('mixes in names that start with the symbol letter, so English does not give the answer away', () => {
+    for (const e of elements) {
+      const q = makeQuestion({ type: 'sym2name', id: String(e.n) })!
+      if (q.kind !== 'choice') throw new Error('expected choices')
+      expect(new Set(q.options.map((o) => o.key)).size, e.symbol).toBe(4)
+      const wrong = q.options.filter((o) => o.key !== q.answer)
+      const possible = elements.some((x) => x.n !== e.n && x.name.en[0] === e.symbol[0])
+      expect(wrong.some((o) => o.label.en[0] === e.symbol[0]), e.symbol).toBe(possible)
+    }
+  })
 })
 
 describe('saved progress', () => {
