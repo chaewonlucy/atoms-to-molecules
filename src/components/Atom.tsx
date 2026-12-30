@@ -1,5 +1,5 @@
 import { elementBySymbol, t, type Element } from '../lib/content'
-import { dotDrawing, emptyPlaces, massNumber, neutrons, shells } from '../lib/atoms'
+import { dotDrawing, emptyPlaces, massNumber, neutrons, shells, shellSlots } from '../lib/atoms'
 import { polar, INK } from './drawing'
 import { B, T, useLabel } from './ui'
 
@@ -15,15 +15,15 @@ export function AtomShells({ e, className = 'w-full max-w-72' }: { e: Element; c
     <svg viewBox="0 0 264 264" role="img" data-atom={e.n} className={`mx-auto block ${className}`} aria-label={label(t('atom.picture', { name: e.name, n: e.n, list: list.join(', ') }))}>
       {list.map((n, i) => {
         const r = core + 4 + gap * (i + 1), outer = i === list.length - 1
-        const slots = n + (outer ? empty : 0), dot = slots > 18 ? 3.6 : 5.5
+        const slots = shellSlots(n, outer ? empty : 0, i === 0), dot = slots.length > 18 ? 3.6 : 5.5
         return (
           <g key={i}>
             <circle cx="132" cy="132" r={r} fill="none" stroke={outer ? '#2b62d9' : '#9fb2c9'} strokeWidth={outer ? 2.2 : 1.4} />
-            {Array.from({ length: slots }, (_, k) => {
-              const [x, y] = polar([132, 132], r, 90 - (k * 360) / slots)
-              return k < n
-                ? <circle key={k} cx={x} cy={y} r={dot} fill={outer ? '#2b62d9' : '#5b6b7f'} />
-                : <circle key={k} cx={x} cy={y} r={dot + 1} fill="#fff" stroke="#c8412b" strokeWidth="1.8" strokeDasharray="3 2.4" />
+            {slots.map(({ deg, filled }) => {
+              const [x, y] = polar([132, 132], r, deg)
+              return filled
+                ? <circle key={deg} cx={x} cy={y} r={dot} fill={outer ? '#2b62d9' : '#5b6b7f'} />
+                : <circle key={deg} cx={x} cy={y} r={dot + 1} fill="#fff" stroke="#c8412b" strokeWidth="1.8" strokeDasharray="3 2.4" />
             })}
           </g>
         )

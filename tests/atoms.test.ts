@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { elementBySymbol, elements, moleculeById, molecules } from '../src/lib/content'
-import { bondsOf, dotDrawing, emptyPlaces, extraBonds, levelReason, massNumber, neutrons, shells } from '../src/lib/atoms'
+import { bondsOf, dotDrawing, emptyPlaces, extraBonds, levelReason, massNumber, neutrons, shells, shellSlots } from '../src/lib/atoms'
 
 const el = (s: string) => elementBySymbol.get(s)!
 
@@ -25,6 +25,35 @@ describe('atoms', () => {
   it('counts the empty places that make bonds', () => {
     expect(['H', 'C', 'N', 'O', 'Cl', 'Br', 'P', 'S', 'He', 'Ne'].map((s) => emptyPlaces(el(s)))).toEqual([1, 4, 3, 2, 1, 1, 3, 2, 0, 0])
     expect(emptyPlaces(el('Na'))).toBeNull(); expect(emptyPlaces(el('Og'))).toBeNull()
+  })
+})
+
+describe('where electrons are drawn', () => {
+  it('draws every electron and empty place of every element once', () => {
+    for (const e of elements) shells(e).forEach((n, i, all) => {
+      const empty = i === all.length - 1 ? emptyPlaces(e) ?? 0 : 0, slots = shellSlots(n, empty, i === 0)
+      expect(slots.filter((s) => s.filled), e.symbol).toHaveLength(n)
+      expect(slots.filter((s) => !s.filled), e.symbol).toHaveLength(empty)
+      expect(new Set(slots.map((s) => s.deg)).size, e.symbol).toBe(n + empty)
+    })
+  })
+  it('puts each empty place next to its own single electron', () => {
+    for (const e of elements.filter((x) => emptyPlaces(x))) {
+      const list = shells(e), slots = shellSlots(list.at(-1)!, emptyPlaces(e)!, list.length === 1)
+      for (let i = 0; i < slots.length; i += 2) { expect(slots[i].filled, e.symbol).toBe(true); expect(slots[i].deg - slots[i + 1].deg, e.symbol).toBe(18) }
+    }
+  })
+  it('keeps shared electrons in the overlap of exactly two atoms, and unshared pairs outside every other atom', () => {
+    for (const m of molecules) {
+      const d = dotDrawing(m.id)
+      if (!d) continue
+      for (const p of d.shared) expect(d.atoms.filter((a) => Math.hypot(p.x - a.x, p.y - a.y) < a.r), m.id).toHaveLength(2)
+      d.atoms.forEach((a, i) => a.lone.forEach((deg) => {
+        const x = a.x + a.r * Math.cos((deg * Math.PI) / 180), y = a.y - a.r * Math.sin((deg * Math.PI) / 180)
+        d.atoms.forEach((b, j) => { if (j !== i) expect(Math.hypot(x - b.x, y - b.y), m.id).toBeGreaterThan(b.r + 8) })
+      }))
+    }
+    expect(dotDrawing('ammonia')!.atoms[0].lone).toEqual([90])
   })
 })
 

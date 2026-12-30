@@ -27,6 +27,26 @@ export function emptyPlaces(e: Element): number | null {
   return e.category === 'nonmetal' || e.category === 'halogen' ? 8 - shells(e).at(-1)! : null
 }
 
+export interface Slot { deg: number; filled: boolean }
+/**
+ * Where the electrons of one shell are drawn. Places come in pairs, at the top, bottom, right and left. The first shell has just one pair.
+ * Each pair gets one electron before any gets two, so an empty place is always next to a single electron: the one that will be shared.
+ */
+export function shellSlots(electrons: number, empty = 0, first = false): Slot[] {
+  const total = electrons + empty
+  if (total > 8) return Array.from({ length: total }, (_, k) => ({ deg: 90 - (k * 360) / total, filled: k < electrons }))
+  const spots = first ? [90] : [90, 270, 0, 180]
+  const single = spots.slice(0, Math.min(electrons, spots.length))
+  const double = (first ? spots : [90, 180, 270, 0]).slice(0, Math.max(0, electrons - spots.length))
+  const out: Slot[] = []
+  for (const deg of single) {
+    const two = double.includes(deg)
+    if (!two && !empty) { out.push({ deg, filled: true }); continue }
+    out.push({ deg: deg + 9, filled: true }, { deg: deg - 9, filled: two })
+  }
+  return out
+}
+
 /** How many bonds one atom makes in the model. A double bond counts as two. */
 export const bondsOf = (id: string, atom: number) => all[id].bonds.reduce((s, [a, b, o]) => s + (a === atom || b === atom ? o : 0), 0)
 /** Elements that make more bonds than they have empty places, such as S in sulfuric acid. */
@@ -98,7 +118,9 @@ export function dotDrawing(id: string): DotDrawing | null {
   if (center >= 0 && atoms.length <= 5) {
     at[center] = [0, 0]
     const bent = moleculeById.get(id)!.shape === 'bent'
-    const angles = [[0], bent ? [218, 322] : [180, 0], [90, 210, 330], [90, 180, 270, 0]][atoms.length - 2]
+    // Ammonia keeps the top free for its unshared pair.
+    const three = moleculeById.get(id)!.shape === 'pyramidal' ? [180, 270, 0] : [90, 210, 330]
+    const angles = [[0], bent ? [218, 322] : [180, 0], three, [90, 180, 270, 0]][atoms.length - 2]
     next(center).forEach((i, k) => put(i, center, angles[k]))
   } else if (atoms.length === 4 && atoms.every((_, i) => next(i).length <= 2)) {
     let here = atoms.findIndex((_, i) => next(i).length === 1), last = -1
